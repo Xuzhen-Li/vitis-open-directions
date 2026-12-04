@@ -22,7 +22,7 @@
 |---|---|
 | [examples/vitis/data/](examples/vitis/data/) | DS01 到 DS23：每个文件夹一个公开数据集，写登录号、大小、许可、下载和质控 |
 | [examples/vitis/analyses/](examples/vitis/analyses/) | AM01 到 AM26：可复用的分析步骤，写工具、命令、输出和大致资源 |
-| [examples/vitis/projects/](examples/vitis/projects/) | 26 个项目，每个一个文件夹：README（方案）和 STATUS（现状）；项目 23 至 26 目前只有 STATUS |
+| [examples/vitis/projects/](examples/vitis/projects/) | 27 个项目，每个一个文件夹：README（方案）和 STATUS（现状）；项目 23 至 26 目前只有 STATUS；项目 27 两者都有 |
 | [examples/vitis/](examples/vitis/) | 排序、索引、预注册模板、作业模板、证据日志模板、未收入清单 |
 
 ## 各项目状态
@@ -57,6 +57,7 @@
 | 24 | [系谱与连锁不平衡重组图谱](examples/vitis/projects/24-recombination-maps/STATUS.md) | 方案已定 | 设计已写、未运行；系谱量和 LD 量分开；公开路线用已发表图谱和公开面板 |
 | 25 | [TE 注释方法、整理与自动化](examples/vitis/projects/25-te-annotation-methods/STATUS.md) | 方案已定 | 方法调查提纲已写；本仓库尚无文稿；与项目 14、vitis-te 的分工在 docs/DEFAULTS.md 有默认 |
 | 26 | [线粒体基因组、核内线粒体插入与异质](examples/vitis/projects/26-mitochondrial-genomes/STATUS.md) | 未开始 | 已列出拟定的起步设计和公开输入；决定项目走向的问题还没定 |
+| 27 | [基于模型的转座元件与串联重复](examples/vitis/projects/27-model-based-te-and-tandem-repeats/STATUS.md) | 未开始 | 方案已写、未运行；157 个组装的表和文献文件在项目目录；预注册还没填 |
 
 ## 建议的重启顺序
 
@@ -111,6 +112,8 @@
 
 状态补记，2026-11-21（UTC+8）：新增项目 23 至 26，只写到方法层面。待定事项的默认选项见 [examples/vitis/DEFAULTS.md](examples/vitis/DEFAULTS.md)（英文）。四条方法线见 [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md)（英文）。STATUS 页只指向 README 的那些项目，其核对过的来源见 [examples/vitis/SOURCES_CHECKED_20261121.md](examples/vitis/SOURCES_CHECKED_20261121.md)。本补记与上文旧句子不一致处（例如项目数量），以本补记为准。
 
+状态补记，2026-12-04（UTC+8）：新增项目 27，有方案和 STATUS。它不是方法线，也没有打分。
+
 ## 2026-11-21 起的目录结构和阅读顺序
 
 2026-11-21 起，葡萄内容移到 [examples/vitis/](examples/vitis/)，通用模板移到 [templates/](templates/)，并在 [framework/](framework/) 新增了适用于任何物种的方法。本页链接已更新。纯文本路径如 `projects/NN-.../README.md` 现在指 `examples/vitis/projects/NN-.../README.md`。上面目录结构表里 `examples/vitis/` 那一行对应原来的 `docs/` 文件夹：排序、索引和未收入清单在 `examples/vitis/`，预注册、作业和证据日志模板在 `templates/`。
@@ -118,6 +121,6 @@
 读完 [README.zh.md](README.zh.md) 和本页之后，按任务分两条路：
 
 - **A. 换一个物种。** 读 [framework/GAP_FRAMEWORK.zh.md](framework/GAP_FRAMEWORK.zh.md) 和 [framework/EVALUATION_RUBRIC.zh.md](framework/EVALUATION_RUBRIC.zh.md)，再按 [framework/SPECIES_TRANSFER_GUIDE.zh.md](framework/SPECIES_TRANSFER_GUIDE.zh.md) 使用 [templates/](templates/) 里的模板。没有外网时，所有没有实测的登录号和 DOI 标 [待确认]，并按指南写出可在登录节点运行的查询命令。
-- **B. 做一个葡萄项目。** 按 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 里「怎样开始一个葡萄项目」的步骤走。项目 23 到 26 没有 README，也没有分数：读 [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md) 和该项目的 STATUS。
+- **B. 做一个葡萄项目。** 按 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 里「怎样开始一个葡萄项目」的步骤走。项目 23 到 26 没有 README，也没有分数：读 [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md) 和该项目的 STATUS。项目 27 有 README 和 STATUS，没有打分。
 
-[examples/vitis/EARLIER_LINES.md](examples/vitis/EARLIER_LINES.md) 主要用于追溯项目来历。把项目 01 到 26 放进六个维度的映射表（建议的合并和降级标 [待确认]）在 [examples/vitis/README.zh.md](examples/vitis/README.zh.md)。
+[examples/vitis/EARLIER_LINES.md](examples/vitis/EARLIER_LINES.md) 主要用于追溯项目来历。把项目 01 到 27 放进六个维度的映射表（建议的合并和降级标 [待确认]）在 [examples/vitis/README.zh.md](examples/vitis/README.zh.md)。

@@ -10,7 +10,7 @@ Instead of presenting a static wish list of ideas, this repository defines a six
 |---|---|---|
 | [framework/](framework/) | The six-dimension method ([GAP_FRAMEWORK.md](framework/GAP_FRAMEWORK.md)), scoring rules ([EVALUATION_RUBRIC.md](framework/EVALUATION_RUBRIC.md)) and steps for another species ([SPECIES_TRANSFER_GUIDE.md](framework/SPECIES_TRANSFER_GUIDE.md)), in English and Chinese | new |
 | [templates/](templates/) | Blank templates: preregistration, evidence log, data preparation, cluster jobs, gap audit, species intake checklist | `docs/` (the first four) |
-| [examples/vitis/](examples/vitis/) | The grapevine example: datasets, analysis steps, 26 projects, index, ranking, defaults, not-kept list and checks, with a map of the projects onto the six dimensions; start with [examples/vitis/README.md](examples/vitis/README.md) | `data/`, `analyses/`, `projects/`, `docs/`, `CHECK.md` |
+| [examples/vitis/](examples/vitis/) | The grapevine example: datasets, analysis steps, 27 projects, index, ranking, defaults, not-kept list and checks, with a map of the projects onto the six dimensions; start with [examples/vitis/README.md](examples/vitis/README.md) | `data/`, `analyses/`, `projects/`, `docs/`, `CHECK.md` |
 
 Plain-text paths in older pages (for example `docs/RANKING.md` or `data/DOWNLOADS.md`) refer to the earlier layout: `data/`, `analyses/` and `projects/` are now under `examples/vitis/`; `CHECK.md` and the grapevine pages of `docs/` are in `examples/vitis/`; `docs/PREREGISTRATION.md`, `docs/EVIDENCE_LOG_TEMPLATE.md`, `docs/DATA_PREP.md` and `docs/HPC_JOBS.md` are in `templates/`. All links were updated.
 
@@ -73,6 +73,7 @@ Ranked by the sum of public-data feasibility, novelty, and effort scores (see do
 | 24 | [Pedigree and linkage-disequilibrium recombination maps in grape](examples/vitis/projects/24-recombination-maps/STATUS.md) | [to confirm] | [to confirm] | continued |
 | 25 | [Transposable-element annotation methods, library curation and automation](examples/vitis/projects/25-te-annotation-methods/STATUS.md) | [to confirm] | [to confirm] | continued |
 | 26 | [Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy](examples/vitis/projects/26-mitochondrial-genomes/STATUS.md) | [to confirm] | [to confirm] | new |
+| 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](examples/vitis/projects/27-model-based-te-and-tandem-repeats/STATUS.md) | [to confirm] | [to confirm] | new |
 
 ## Scope
 
@@ -87,3 +88,5 @@ Text and tables: [CC BY 4.0](LICENSE). Datasets keep the licences stated in each
 **New here?** See [START_HERE.md](START_HERE.md) for the status of every project, a suggested restart order and the working rules. [中文](START_HERE.zh.md)
 
 Status addendum, 2026-11-21 (UTC+8): projects 23 to 26 were added at method level and are listed in the table above. They cover parentage checks, recombination maps, TE annotation methods and mitochondrial genomes, which the Scope section above describes as handled elsewhere; see [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md). Defaults for open items: [examples/vitis/DEFAULTS.md](examples/vitis/DEFAULTS.md). Current status of every project: [START_HERE.md](START_HERE.md), as of 2026-11-21. Scores in the ranking page are unchanged and were not set for projects 23 to 26.
+
+Status addendum, 2026-12-04 (UTC+8): project 27 (model-based TE and tandem repeats across Vitaceae) was added with a plan and a STATUS page and is listed in the table above. It is not scored on the ranking page.

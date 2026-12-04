@@ -43,6 +43,7 @@ Added 2026-11-26. Each project page now has a section "Risks and how to handle t
 | 24 Recombination maps | Demography produces false hotspots in LD-based maps. | [24](projects/24-recombination-maps/README.md#risks-and-how-to-handle-them) |
 | 25 TE annotation methods | General surveys and benchmarks exist; keep to a grape case study. | [25](projects/25-te-annotation-methods/README.md#risks-and-how-to-handle-them) |
 | 26 Mitochondria | NUMT reads bias heteroplasmy calls; the maternal phylogeny option is largely covered. | [26](projects/26-mitochondrial-genomes/README.md#risks-and-how-to-handle-them) |
+| 27 TE and tandem repeats | Homology between splits can inflate model scores; public CENH3 and methylomes cover *V. vinifera* only. | [27](projects/27-model-based-te-and-tandem-repeats/README.md#risks-and-how-to-handle-them) |
 
 ## Projects to narrow or keep demoted
 
