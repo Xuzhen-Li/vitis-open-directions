@@ -1,0 +1,620 @@
+catalogue_id	species	sample_or_cultivar	haplotype	source_lib	accession	level	t2t_declared	size_Mb	gff_declared	protein_declared	catalogue_flags	ncbi_status	ncbi_size_Mb	drop_reasons
+P0011	Ampelopsis glandulosa	Ampelopsis_glandulosa		2025yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0004	Muscadinia rotundifolia	V026.hap2	hap2	GCA	GCA_964661255.1	Chromosome	否	436.27	否	否	文件名与编号不符	current	436.27	文件名与编号不符：fasta 编号 GCA_051623935 ≠ GCA_964661255.1
+V0124	Muscadinia rotundifolia	V028.hap1_v1.0	hap1	GCA	GCA_044591425.1	Chromosome	否	453.52	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	453.52	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591425.1；GWH未查到：GWHFHDO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHDO00000000 ↔ GCA_044591425.1：未查到（GWH 记录不可得）
+V0128	Muscadinia rotundifolia	V028.hap2_v1.0	hap2	GCA	GCA_044591405.1	Chromosome	否	447.19	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	447.19	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591405.1；GWH未查到：GWHFHAU00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAU00000000 ↔ GCA_044591405.1：未查到（GWH 记录不可得）
+V0129	Muscadinia rotundifolia	V027.hap2_v1.0	hap2	GCA	GCA_044591435.1	Chromosome	否	435.86	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	435.86	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591435.1；GWH未查到：GWHFHAT00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAT00000000 ↔ GCA_044591435.1：未查到（GWH 记录不可得）
+V0130	Muscadinia rotundifolia	V024.hap2_v1.0	hap2	GCA	GCA_044591465.1	Chromosome	否	444.6	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	444.6	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591465.1；GWH未查到：GWHFHAR00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAR00000000 ↔ GCA_044591465.1：未查到（GWH 记录不可得）
+V0374	Muscadinia rotundifolia	V026.hap1	hap1	GWH	GWHFHDM00000000.1	Chromosome	否	447.66	否	否	GWH未查到			GWH未查到：GWHFHDM00000000 在 GWH public API 返回空记录
+V0375	Muscadinia rotundifolia	V027.hap1	hap1	GWH	GWHFHDN00000000.1	Chromosome	否	440.57	否	否	GWH未查到			GWH未查到：GWHFHDN00000000 在 GWH public API 返回空记录
+V0436	Muscadinia rotundifolia	VITMroTrayshed_v2.0		GrapeGenomics	grapegenomics:VITMroTrayshed_v2.0		否	833.4	是	是				无权威记录：编号为 grapegenomics:VITMroTrayshed_v2.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对
+V0437	Muscadinia rotundifolia	VITMroTrayshed_v1.1		GrapeGenomics	grapegenomics:VITMroTrayshed_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITMroTrayshed_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+F0001	Nekemias grossedentata	LY_species1		Figshare	figshare:30136549:LY_species1.sort.fa.gz		否		是	否	缺统计			无权威记录：编号为 figshare:30136549:LY_species1.sort.fa.gz，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+F0002	Nekemias grossedentata	HY_species2		Figshare	figshare:30136549:HY_species2.sort.fa.gz		否		是	否	缺统计			无权威记录：编号为 figshare:30136549:HY_species2.sort.fa.gz，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0012	Parthenocissus tricuspidata	Parthenocissus_tricuspidata		2025yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+F0003	Tetrastigma hemsleyanum	syq_hap1	hap1	Figshare	figshare:28695884:syq_hap1.fasta		否		是	否	缺统计；路径重复			路径重复：fasta_path 被 2 行共用；无权威记录：编号为 figshare:28695884:syq_hap1.fasta，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+F0004	Tetrastigma hemsleyanum	syq_hap2	hap2	Figshare	figshare:28695884:syq_hap2.fasta		否		是	否	缺统计；路径重复			路径重复：fasta_path 被 2 行共用；无权威记录：编号为 figshare:28695884:syq_hap2.fasta，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0450	Vitis Interspecific cross - 07744-094	VITVix07744-094_v1.0		GrapeGenomics	grapegenomics:VITVix07744-094_v1.0		否		否	否	目录无序列；缺统计			目录无序列：sequence_status=dir_without_fasta；无权威记录：编号为 grapegenomics:VITVix07744-094_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0451	Vitis Interspecific cross - 101-14 Mgt	VITVix101-14Mgt_v1.0		GrapeGenomics	grapegenomics:VITVix101-14Mgt_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVix101-14Mgt_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0001	Vitis acerifolia	Vacer	primary	10_final_fa					否	否	单倍型写法；无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0438	Vitis acerifolia	VITVac9018_v1.0		GrapeGenomics	grapegenomics:VITVac9018_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVac9018_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0002	Vitis adenoclada	Vaden	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0003	Vitis adenoclada	Vaden	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0004	Vitis aestivalis	Vaest	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0005	Vitis aestivalis	Vaest	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0439	Vitis aestivalis	VITVaeT52_v1.0		GrapeGenomics	grapegenomics:VITVaeT52_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVaeT52_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0006	Vitis amurensis	Vamur	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0007	Vitis amurensis	Vamur	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0017	Vitis amurensis	V013		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260615.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0002	Vitis amurensis	ASM5674832v1		GCA	GCA_056748325.1	Complete Genome	是	504.94	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	504.94	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748325.1；GWH未查到：GWHHLQL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQL00000000 ↔ GCA_056748325.1：未查到（GWH 记录不可得）
+V0069	Vitis amurensis	ASM5674830v1		GCA	GCA_056748305.1	Complete Genome	是	497.35	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	497.35	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748305.1；GWH未查到：GWHHLQM00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQM00000000 ↔ GCA_056748305.1：未查到（GWH 记录不可得）
+V0072	Vitis amurensis	ASM5674838v1		GCA	GCA_056748385.1	Chromosome	否	505.31	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	505.31	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748385.1；GWH未查到：GWHHLQQ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQQ00000000 ↔ GCA_056748385.1：未查到（GWH 记录不可得）
+V0073	Vitis amurensis	ASM5674834v1		GCA	GCA_056748345.1	Chromosome	否	503.08	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	503.08	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748345.1；GWH未查到：GWHHLQS00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQS00000000 ↔ GCA_056748345.1：未查到（GWH 记录不可得）
+V0074	Vitis amurensis	ASM5674839v1		GCA	GCA_056748395.1	Chromosome	否	501.92	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	501.92	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748395.1；GWH未查到：GWHHLQP00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQP00000000 ↔ GCA_056748395.1：未查到（GWH 记录不可得）
+V0075	Vitis amurensis	ASM5674842v1		GCA	GCA_056748425.1	Chromosome	否	506.51	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	506.51	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748425.1；GWH未查到：GWHHLQN00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQN00000000 ↔ GCA_056748425.1：未查到（GWH 记录不可得）
+V0076	Vitis amurensis	ASM5674846v1		GCA	GCA_056748465.1	Chromosome	否	512.02	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	512.02	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748465.1；GWH未查到：GWHHLQO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQO00000000 ↔ GCA_056748465.1：未查到（GWH 记录不可得）
+V0077	Vitis amurensis	ASM5674836v1		GCA	GCA_056748365.1	Chromosome	否	503.04	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	503.04	文件名与编号不符：fasta 是 GWH，accession 是 GCA_056748365.1；GWH未查到：GWHHLQR00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHHLQR00000000 ↔ GCA_056748365.1：未查到（GWH 记录不可得）
+V0460	Vitis amurensis	Zuoshan_No.1		TCMPG	TCMPG20325	Chromosome	否	522.28	是	是				无权威记录：编号为 TCMPG20325，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对
+O0008	Vitis arizonica	Variz	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0009	Vitis arizonica	Variz	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0440	Vitis arizonica	VITVarB40-14_v2.0		GrapeGenomics	grapegenomics:VITVarB40-14_v2.0	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVarB40-14_v2.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0441	Vitis arizonica	VITVarB40-14_v1.1	primary	GrapeGenomics	grapegenomics:VITVarB40-14_v1.1		否	941.8099999999999	是	是	单倍型写法			无权威记录：编号为 grapegenomics:VITVarB40-14_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对
+O0010	Vitis baihuashanensis	Vbaih	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0011	Vitis baihuashanensis	Vbaih	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0012	Vitis balanseana	Vbala	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0013	Vitis balanseana	Vbala	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0014	Vitis bashanica	Vbash	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0015	Vitis bashanica	Vbash	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0016	Vitis bellula	Vbell	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0017	Vitis bellula	Vbell	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0035	Vitis bellula	V121		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260635.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0018	Vitis berlandieri	Vberl	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0019	Vitis berlandieri	Vberl	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0027	Vitis berlandieri	V046		2025yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0442	Vitis berlandieri	VITVbe9031_v1.0		GrapeGenomics	grapegenomics:VITVbe9031_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVbe9031_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0038	Vitis berlandieri x Vitis riparia x Vitis labrusca	V036.hap1_v1.0	hap1	GCA	GCA_044591225.1	Chromosome	否	518.95	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	518.95	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591225.1；GWH未查到：GWHFHDU00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHDU00000000 ↔ GCA_044591225.1：未查到（GWH 记录不可得）
+V0215	Vitis berlandieri x Vitis riparia x Vitis labrusca	V036.hap2_v1.0	hap2	GCA	GCA_044591235.1	Chromosome	否	500.21	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	500.21	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591235.1；GWH未查到：GWHFHBA00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBA00000000 ↔ GCA_044591235.1：未查到（GWH 记录不可得）
+O0020	Vitis betulifolia	Vbetu	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0021	Vitis betulifolia	Vbetu	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0046	Vitis betulifolia	V015	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592315.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0047	Vitis betulifolia	V015	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592175.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0136	Vitis betulifolia	V081	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589735.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0137	Vitis betulifolia	V081	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589745.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0160	Vitis betulifolia	V106	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588675.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0161	Vitis betulifolia	V106	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588595.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0019	Vitis betulifolia	V016		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260605.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0022	Vitis betulifolia	V107.hap2_v1.0	hap2	GCA	GCA_044588575.1	Chromosome	否	534.64	否	否	目录无序列	current	534.64	目录无序列：sequence_status=dir_without_fasta
+V0187	Vitis betulifolia	V107.hap1_v1.0	hap1	GCA	GCA_044588585.1	Chromosome	否	518.11	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	518.11	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588585.1；GWH未查到：GWHFHFL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFL00000000 ↔ GCA_044588585.1：未查到（GWH 记录不可得）
+V0190	Vitis betulifolia	V081.hap1_v1.0	hap1	GCA	GCA_044589735.1	Chromosome	否	510.75	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	510.75	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589735.1；GWH未查到：GWHFHEY00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEY00000000 ↔ GCA_044589735.1：未查到（GWH 记录不可得）
+V0193	Vitis betulifolia	V015.hap2_v1.0	hap2	GCA	GCA_044592175.1	Chromosome	否	512.28	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	512.28	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044592175.1；GWH未查到：GWHFHAL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAL00000000 ↔ GCA_044592175.1：未查到（GWH 记录不可得）
+V0196	Vitis betulifolia	V015.hap1_v1.0	hap1	GCA	GCA_044592315.1	Chromosome	否	525.3	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	525.3	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044592315.1；GWH未查到：GWHFHDF00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHDF00000000 ↔ GCA_044592315.1：未查到（GWH 记录不可得）
+V0198	Vitis betulifolia	V108.hap2_v1.0	hap2	GCA	GCA_044588555.1	Chromosome	否	523.6900000000001	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	523.6900000000001	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588555.1；GWH未查到：GWHFHCS00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCS00000000 ↔ GCA_044588555.1：未查到（GWH 记录不可得）
+V0200	Vitis betulifolia	V081.hap2_v1.0	hap2	GCA	GCA_044589745.1	Chromosome	否	522.62	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	522.62	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589745.1；GWH未查到：GWHFHCE00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCE00000000 ↔ GCA_044589745.1：未查到（GWH 记录不可得）
+V0204	Vitis betulifolia	V108.hap1_v1.0	hap1	GCA	GCA_044588565.1	Chromosome	否	538.77	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	538.77	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588565.1；GWH未查到：GWHFHFM00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFM00000000 ↔ GCA_044588565.1：未查到（GWH 记录不可得）
+V0363	Vitis betulifolia	V106.hap2	hap2	GWH	GWHFHCQ00000000.1	Chromosome	否	535.97	否	否	GWH未查到			GWH未查到：GWHFHCQ00000000 在 GWH public API 返回空记录
+V0398	Vitis betulifolia	V106.hap1	hap1	GWH	GWHFHFK00000000.1	Chromosome	否	519.1799999999999	否	否	GWH未查到			GWH未查到：GWHFHFK00000000 在 GWH public API 返回空记录
+O0022	Vitis bryoniifolia	Vbryo	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0023	Vitis bryoniifolia	Vbryo	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0158	Vitis bryoniifolia var. bryoniifolia	V105	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044645295.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0159	Vitis bryoniifolia var. bryoniifolia	V105	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588655.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0178	Vitis bryoniifolia var. bryoniifolia	V126	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588265.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0179	Vitis bryoniifolia var. bryoniifolia	V126	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588245.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0022	Vitis bryoniifolia var. bryoniifolia	V029		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260775.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0362	Vitis bryoniifolia var. bryoniifolia	V105.hap2	hap2	GWH	GWHFHCP00000000.1	Chromosome	否	546.23	否	否	GWH未查到			GWH未查到：GWHFHCP00000000 在 GWH public API 返回空记录
+V0366	Vitis bryoniifolia var. bryoniifolia	V126.hap2	hap2	GWH	GWHFHCZ00000000.1	Chromosome	否	533.4	否	否	GWH未查到			GWH未查到：GWHFHCZ00000000 在 GWH public API 返回空记录
+V0397	Vitis bryoniifolia var. bryoniifolia	V105.hap1	hap1	GWH	GWHFHFJ00000000.1	Chromosome	否	526.29	否	否	GWH未查到			GWH未查到：GWHFHFJ00000000 在 GWH public API 返回空记录
+V0401	Vitis bryoniifolia var. bryoniifolia	V126.hap1	hap1	GWH	GWHFHFT00000000.1	Chromosome	否	520.51	否	否	GWH未查到			GWH未查到：GWHFHFT00000000 在 GWH public API 返回空记录
+O0024	Vitis californica	Vcali	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0025	Vitis californica	Vcali	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0024	Vitis candicans × Vitis rupestris	V042		2025yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0028	Vitis chunganensis	Vchunga	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0029	Vitis chunganensis	Vchunga	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0018	Vitis chunganensis	V014		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260585.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0030	Vitis chungii	Vchungi	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0031	Vitis chungii	Vchungi	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0076	Vitis cinerea	V036	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591225.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0077	Vitis cinerea	V036	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591235.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0211	Vitis cinerea var. helleri x Vitis riparia	V043.hap2_v1.0	hap2	GCA	GCA_044591055.1	Chromosome	否	501.49	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	501.49	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591055.1；GWH未查到：GWHFHBF00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBF00000000 ↔ GCA_044591055.1：未查到（GWH 记录不可得）
+V0216	Vitis cinerea var. helleri x Vitis riparia	V053.hap1_v1.0	hap1	GCA	GCA_044590835.1	Chromosome	否	516.6799999999999	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	516.6799999999999	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590835.1；GWH未查到：GWHFHEF00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEF00000000 ↔ GCA_044590835.1：未查到（GWH 记录不可得）
+V0218	Vitis cinerea var. helleri x Vitis riparia	V052.hap2_v1.0	hap2	GCA	GCA_044590855.1	Chromosome	否	518.49	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	518.49	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590855.1；GWH未查到：GWHFHBK00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBK00000000 ↔ GCA_044590855.1：未查到（GWH 记录不可得）
+V0220	Vitis cinerea var. helleri x Vitis riparia	V052.hap1_v1.0	hap1	GCA	GCA_044590865.1	Chromosome	否	505.97	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	505.97	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590865.1；GWH未查到：GWHFHEE00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEE00000000 ↔ GCA_044590865.1：未查到（GWH 记录不可得）
+V0223	Vitis cinerea var. helleri x Vitis riparia	V053.hap2_v1.0	hap2	GCA	GCA_044590805.1	Chromosome	否	499.77	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	499.77	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590805.1；GWH未查到：GWHFHBL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBL00000000 ↔ GCA_044590805.1：未查到（GWH 记录不可得）
+V0147	Vitis cinerea var. helleri x Vitis rupestris	V040.hap2_v1.0	hap2	GCA	GCA_044591105.1	Chromosome	否	511.91	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	511.91	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591105.1；GWH未查到：GWHFHBD00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBD00000000 ↔ GCA_044591105.1：未查到（GWH 记录不可得）
+V0149	Vitis cinerea var. helleri x Vitis rupestris	V022.hap2_v1.0	hap2	GCA	GCA_044591645.1	Chromosome	否	500.55	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	500.55	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591645.1；GWH未查到：GWHFHAP00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAP00000000 ↔ GCA_044591645.1：未查到（GWH 记录不可得）
+V0151	Vitis cinerea var. helleri x Vitis rupestris	V041.hap2_v1.0	hap2	GCA	GCA_044591075.1	Chromosome	否	504.84	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	504.84	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591075.1；GWH未查到：GWHFHBE00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBE00000000 ↔ GCA_044591075.1：未查到（GWH 记录不可得）
+P0126	Vitis cinerea var. helleri x Vitis vinifera	V072	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623435.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0127	Vitis cinerea var. helleri x Vitis vinifera	V072	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623425.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0214	Vitis cinerea var. helleri x Vitis vinifera	V072.hap2_v1.0	hap2	GCA	GCA_051623425.1	Chromosome	否	499.39	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	499.39	文件名与编号不符：fasta 是 GWH，accession 是 GCA_051623425.1；GWH未查到：GWHFHBZ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBZ00000000 ↔ GCA_051623425.1：未查到（GWH 记录不可得）
+V0390	Vitis cinerea var. helleri x Vitis vinifera	V072.hap1	hap1	GWH	GWHFHET00000000.1	Chromosome	否	530.1	否	否	GWH未查到			GWH未查到：GWHFHET00000000 在 GWH public API 返回空记录
+P0056	Vitis cinerea x Vitis riparia	V023	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591635.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0057	Vitis cinerea x Vitis riparia	V023	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591625.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0070	Vitis cinerea x Vitis riparia	V032	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623855.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0071	Vitis cinerea x Vitis riparia	V032	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623735.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0072	Vitis cinerea x Vitis riparia	V033	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623745.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0073	Vitis cinerea x Vitis riparia	V033	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623655.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0074	Vitis cinerea x Vitis riparia	V034	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591295.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0075	Vitis cinerea x Vitis riparia	V034	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591305.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0086	Vitis cinerea x Vitis riparia	V043	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591065.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0087	Vitis cinerea x Vitis riparia	V043	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591055.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0096	Vitis cinerea x Vitis riparia	V052	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590865.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0097	Vitis cinerea x Vitis riparia	V052	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590855.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0098	Vitis cinerea x Vitis riparia	V053	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590835.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0099	Vitis cinerea x Vitis riparia	V053	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590805.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0347	Vitis cinerea x Vitis riparia	V023.hap2	hap2	GWH	GWHFHAQ00000000.1	Chromosome	否	510.02	否	否	GWH未查到			GWH未查到：GWHFHAQ00000000 在 GWH public API 返回空记录
+V0350	Vitis cinerea x Vitis riparia	V032.hap2	hap2	GWH	GWHFHAX00000000.1	Chromosome	否	517.1799999999999	否	否	GWH未查到			GWH未查到：GWHFHAX00000000 在 GWH public API 返回空记录
+V0351	Vitis cinerea x Vitis riparia	V033.hap2	hap2	GWH	GWHFHAY00000000.1	Chromosome	否	535.28	否	否	GWH未查到			GWH未查到：GWHFHAY00000000 在 GWH public API 返回空记录
+V0352	Vitis cinerea x Vitis riparia	V034.hap2	hap2	GWH	GWHFHAZ00000000.1	Chromosome	否	515.17	否	否	GWH未查到			GWH未查到：GWHFHAZ00000000 在 GWH public API 返回空记录
+V0373	Vitis cinerea x Vitis riparia	V023.hap1	hap1	GWH	GWHFHDK00000000.1	Chromosome	否	511.79	否	否	GWH未查到			GWH未查到：GWHFHDK00000000 在 GWH public API 返回空记录
+V0378	Vitis cinerea x Vitis riparia	V032.hap1	hap1	GWH	GWHFHDR00000000.1	Chromosome	否	514.54	否	否	GWH未查到			GWH未查到：GWHFHDR00000000 在 GWH public API 返回空记录
+V0379	Vitis cinerea x Vitis riparia	V033.hap1	hap1	GWH	GWHFHDS00000000.1	Chromosome	否	651.1900000000001	否	否	GWH未查到			GWH未查到：GWHFHDS00000000 在 GWH public API 返回空记录
+V0380	Vitis cinerea x Vitis riparia	V034.hap1	hap1	GWH	GWHFHDT00000000.1	Chromosome	否	490.92	否	否	GWH未查到			GWH未查到：GWHFHDT00000000 在 GWH public API 返回空记录
+V0384	Vitis cinerea x Vitis riparia	V043.hap1	hap1	GWH	GWHFHDZ00000000.1	Chromosome	否	516.6799999999999	否	否	GWH未查到			GWH未查到：GWHFHDZ00000000 在 GWH public API 返回空记录
+P0050	Vitis cinerea x Vitis rupestris	V019	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592005.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0051	Vitis cinerea x Vitis rupestris	V019	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592015.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0052	Vitis cinerea x Vitis rupestris	V020	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591955.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0053	Vitis cinerea x Vitis rupestris	V020	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591755.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0054	Vitis cinerea x Vitis rupestris	V022	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591675.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0055	Vitis cinerea x Vitis rupestris	V022	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591645.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0082	Vitis cinerea x Vitis rupestris	V040	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591135.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0083	Vitis cinerea x Vitis rupestris	V040	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591105.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0084	Vitis cinerea x Vitis rupestris	V041	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591085.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0085	Vitis cinerea x Vitis rupestris	V041	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591075.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0345	Vitis cinerea x Vitis rupestris	V019.hap2	hap2	GWH	GWHFHAN00000000.1	Chromosome	否	517.04	否	否	GWH未查到			GWH未查到：GWHFHAN00000000 在 GWH public API 返回空记录
+V0346	Vitis cinerea x Vitis rupestris	V020.hap2	hap2	GWH	GWHFHAO00000000.1	Chromosome	否	510.68	否	否	GWH未查到			GWH未查到：GWHFHAO00000000 在 GWH public API 返回空记录
+V0371	Vitis cinerea x Vitis rupestris	V019.hap1	hap1	GWH	GWHFHDH00000000.1	Chromosome	否	507.05	否	否	GWH未查到			GWH未查到：GWHFHDH00000000 在 GWH public API 返回空记录
+V0372	Vitis cinerea x Vitis rupestris	V020.hap1	hap1	GWH	GWHFHDI00000000.1	Chromosome	否	513.36	否	否	GWH未查到			GWH未查到：GWHFHDI00000000 在 GWH public API 返回空记录
+V0382	Vitis cinerea x Vitis rupestris	V040.hap1	hap1	GWH	GWHFHDX00000000.1	Chromosome	否	512.02	否	否	GWH未查到			GWH未查到：GWHFHDX00000000 在 GWH public API 返回空记录
+V0383	Vitis cinerea x Vitis rupestris	V041.hap1	hap1	GWH	GWHFHDY00000000.1	Chromosome	否	511.5	否	否	GWH未查到			GWH未查到：GWHFHDY00000000 在 GWH public API 返回空记录
+O0032	Vitis cinerea(Engelm.)	Vcine	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0033	Vitis cinerea(Engelm.)	Vcine	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0034	Vitis coignetiae	Vcoig	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0035	Vitis coignetiae	Vcoig	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0036	Vitis davidi(Rom.Caill.)	Vdavi	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0037	Vitis davidi(Rom.Caill.)	Vdavi	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0166	Vitis davidii	V112	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588525.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0167	Vitis davidii	V112	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588485.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0032	Vitis davidii	V110		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260745.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0016	Vitis davidii	V112.hap2_v1.0	hap2	GCA	GCA_044588485.1	Chromosome	否	543.01	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	543.01	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588485.1；GWH未查到：GWHFHCT00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCT00000000 ↔ GCA_044588485.1：未查到（GWH 记录不可得）
+V0399	Vitis davidii	V112.hap1	hap1	GWH	GWHFHFN00000000.1	Chromosome	否	530.22	否	否	GWH未查到			GWH未查到：GWHFHFN00000000 在 GWH public API 返回空记录
+V0461	Vitis davidii	Vd_hap1	hap1	Zenodo	zenodo:12671741:Vd_hap1	Chromosome	是		是	否	缺统计			无权威记录：编号为 zenodo:12671741:Vd_hap1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0462	Vitis davidii	Vd_hap2	hap2	Zenodo	zenodo:12671741:Vd_hap2	Chromosome	是	513.3	是	否				无权威记录：编号为 zenodo:12671741:Vd_hap2，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对
+O0038	Vitis erythrophylla	Veryt	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0039	Vitis erythrophylla	Veryt	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0040	Vitis ficifolia	Vfici2	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0041	Vitis ficifolia	Vfici2	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0046	Vitis flexuosa	Vhanc	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0047	Vitis flexuosa	Vhanc	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0031	Vitis flexuosa	V104		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260655.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0044	Vitis girdiana	Vgrid	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0045	Vitis girdiana	Vgrid	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0443	Vitis girdiana	VITVgdSC2_v1.0		GrapeGenomics	grapegenomics:VITVgdSC2_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVgdSC2_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0042	Vitis hancockii	Vflex	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0043	Vitis hancockii	Vflex	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0034	Vitis hancockii	V119		2025yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0048	Vitis heyneana	VheynR2	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0049	Vitis heyneana	VheynR2	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0050	Vitis heyneana	VheynY	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0051	Vitis heyneana	VheynY	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0052	Vitis heyneana	VheynZ	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0053	Vitis heyneana	VheynZ	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0040	Vitis heyneana	V007	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592535.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0041	Vitis heyneana	V007	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592525.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0042	Vitis heyneana	V008	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592375.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0043	Vitis heyneana	V008	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592335.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0044	Vitis heyneana	V012	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592435.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0045	Vitis heyneana	V012	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592385.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0150	Vitis heyneana	V098	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588925.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0151	Vitis heyneana	V098	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588895.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0152	Vitis heyneana	V099	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588875.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0153	Vitis heyneana	V099	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588865.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0154	Vitis heyneana	V100	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044645315.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0155	Vitis heyneana	V100	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044645475.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0162	Vitis heyneana	V107	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588585.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0163	Vitis heyneana	V107	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588575.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0164	Vitis heyneana	V108	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588565.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0165	Vitis heyneana	V108	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588555.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0014	Vitis heyneana	V002		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260595.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0163	Vitis heyneana	V098.hap2_v1.0	hap2	GCA	GCA_044588895.1	Chromosome	否	517.7	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	517.7	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588895.1；GWH未查到：GWHFHCL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCL00000000 ↔ GCA_044588895.1：未查到（GWH 记录不可得）
+V0168	Vitis heyneana	V099.hap1_v1.0	hap1	GCA	GCA_044588875.1	Chromosome	否	517.62	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	517.62	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588875.1；GWH未查到：GWHFHFG00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFG00000000 ↔ GCA_044588875.1：未查到（GWH 记录不可得）
+V0169	Vitis heyneana	V099.hap2_v1.0	hap2	GCA	GCA_044588865.1	Chromosome	否	529.77	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	529.77	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588865.1；GWH未查到：GWHFHCM00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCM00000000 ↔ GCA_044588865.1：未查到（GWH 记录不可得）
+V0170	Vitis heyneana	V008.hap1_v1.0	hap1	GCA	GCA_044592375.1	Chromosome	否	515.85	否	否	目录无序列	current	515.85	目录无序列：sequence_status=dir_without_fasta
+V0342	Vitis heyneana	V007.hap2	hap2	GWH	GWHFHAI00000000.1	Chromosome	否	518.28	否	否	GWH未查到			GWH未查到：GWHFHAI00000000 在 GWH public API 返回空记录
+V0343	Vitis heyneana	V008.hap2	hap2	GWH	GWHFHAJ00000000.1	Chromosome	否	518.6	否	否	GWH未查到			GWH未查到：GWHFHAJ00000000 在 GWH public API 返回空记录
+V0344	Vitis heyneana	V012.hap2	hap2	GWH	GWHFHAK00000000.1	Chromosome	否	525.53	否	否	GWH未查到			GWH未查到：GWHFHAK00000000 在 GWH public API 返回空记录
+V0361	Vitis heyneana	V100.hap2	hap2	GWH	GWHFHCN00000000.1	Chromosome	否	518.3200000000001	否	否	GWH未查到			GWH未查到：GWHFHCN00000000 在 GWH public API 返回空记录
+V0368	Vitis heyneana	V007.hap1	hap1	GWH	GWHFHDC00000000.1	Chromosome	否	549.4	否	否	GWH未查到			GWH未查到：GWHFHDC00000000 在 GWH public API 返回空记录
+V0369	Vitis heyneana	V008.hap1	hap1	GWH	GWHFHDD00000000.1	Chromosome	否	518.22	否	否	GWH未查到			GWH未查到：GWHFHDD00000000 在 GWH public API 返回空记录
+V0370	Vitis heyneana	V012.hap1	hap1	GWH	GWHFHDE00000000.1	Chromosome	否	524.6900000000001	否	否	GWH未查到			GWH未查到：GWHFHDE00000000 在 GWH public API 返回空记录
+V0394	Vitis heyneana	V098.hap1	hap1	GWH	GWHFHFF00000000.1	Chromosome	否	516.6	否	否	GWH未查到			GWH未查到：GWHFHFF00000000 在 GWH public API 返回空记录
+V0395	Vitis heyneana	V100.hap1	hap1	GWH	GWHFHFH00000000.1	Chromosome	否	518.39	否	否	GWH未查到			GWH未查到：GWHFHFH00000000 在 GWH public API 返回空记录
+V0452	Vitis interspecific cross - 110R	VITVix110R_v1.0		GrapeGenomics	grapegenomics:VITVix110R_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVix110R_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0456	Vitis interspecific cross - Kober 5BB	VITVixKober5BB_v1.0		GrapeGenomics	grapegenomics:VITVixKober5BB_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVixKober5BB_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0457	Vitis interspecific cross - Rubired cl. FPS02	VITVixRubiredFPS02_v1.0		GrapeGenomics	grapegenomics:VITVixRubiredFPS02_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVixRubiredFPS02_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0453	Vitis interspecific cross - b42-26	VITVixB4226_v1.0		GrapeGenomics	grapegenomics:VITVixB4226_v1.0		否		否	否	目录无序列；缺统计			目录无序列：sequence_status=dir_without_fasta；无权威记录：编号为 grapegenomics:VITVixB4226_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0454	Vitis interspecific cross - b43-17	VITVixB4317_v1.0		GrapeGenomics	grapegenomics:VITVixB4317_v1.0		否		否	否	目录无序列；缺统计			目录无序列：sequence_status=dir_without_fasta；无权威记录：编号为 grapegenomics:VITVixB4317_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0455	Vitis interspecific cross - b46-43	VITVixB4643_v1.0		GrapeGenomics	grapegenomics:VITVixB4643_v1.0		否		否	否	目录无序列；缺统计			目录无序列：sequence_status=dir_without_fasta；无权威记录：编号为 grapegenomics:VITVixB4643_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0054	Vitis labrusca	Vlab	primary	10_final_fa					否	否	单倍型写法；无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0132	Vitis labrusca	V077	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589845.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0133	Vitis labrusca	V077	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589825.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0023	Vitis labrusca	V035		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260725.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0359	Vitis labrusca	V077.hap2	hap2	GWH	GWHFHCC00000000.1	Chromosome	否	536.59	否	否	GWH未查到			GWH未查到：GWHFHCC00000000 在 GWH public API 返回空记录
+V0392	Vitis labrusca	V077.hap1	hap1	GWH	GWHFHEW00000000.1	Chromosome	否	514.0700000000001	否	否	GWH未查到			GWH未查到：GWHFHEW00000000 在 GWH public API 返回空记录
+V0444	Vitis labrusca	VITVlaGREM4_v1.0	primary	GrapeGenomics	grapegenomics:VITVlaGREM4_v1.0		否		是	是	单倍型写法；缺统计			无权威记录：编号为 grapegenomics:VITVlaGREM4_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0078	Vitis labrusca x Vitis riparia	V037	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591195.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0079	Vitis labrusca x Vitis riparia	V037	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591215.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0353	Vitis labrusca x Vitis riparia	V037.hap2	hap2	GWH	GWHFHBB00000000.1	Chromosome	否	504.74	否	否	GWH未查到			GWH未查到：GWHFHBB00000000 在 GWH public API 返回空记录
+V0381	Vitis labrusca x Vitis riparia	V037.hap1	hap1	GWH	GWHFHDV00000000.1	Chromosome	否	490.64	否	否	GWH未查到			GWH未查到：GWHFHDV00000000 在 GWH public API 返回空记录
+P0130	Vitis labrusca x Vitis vinifera	V076	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589835.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0131	Vitis labrusca x Vitis vinifera	V076	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589855.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0148	Vitis labrusca x Vitis vinifera	V096	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588995.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0149	Vitis labrusca x Vitis vinifera	V096	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589095.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0139	Vitis labrusca x Vitis vinifera	V076.hap2_v1.0	hap2	GCA	GCA_044589855.1	Chromosome	否	487.58	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	487.58	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589855.1；GWH未查到：GWHFHCB00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCB00000000 ↔ GCA_044589855.1：未查到（GWH 记录不可得）
+V0140	Vitis labrusca x Vitis vinifera	V096.hap2_v1.0	hap2	GCA	GCA_044589095.1	Chromosome	否	473.3	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	473.3	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589095.1；GWH未查到：GWHFHCK00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCK00000000 ↔ GCA_044589095.1：未查到（GWH 记录不可得）
+V0141	Vitis labrusca x Vitis vinifera	V096.hap1_v1.0	hap1	GCA	GCA_044588995.1	Chromosome	否	504	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	504	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588995.1；GWH未查到：GWHFHFE00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFE00000000 ↔ GCA_044588995.1：未查到（GWH 记录不可得）
+O0055	Vitis lanceolatifoliosa	Vlanc	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0056	Vitis lanceolatifoliosa	Vlanc	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0030	Vitis lanceolatifoliosa	V103		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260705.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0057	Vitis menghaiensis	Vmeng1	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0058	Vitis menghaiensis	Vmeng1	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0059	Vitis menghaiensis	Vmeng2	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0060	Vitis menghaiensis	Vmeng2	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0061	Vitis monticola	Vmont	primary	10_final_fa					否	否	单倍型写法；无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0445	Vitis monticola	VITVmoTX6703_v1.0		GrapeGenomics	grapegenomics:VITVmoTX6703_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVmoTX6703_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0062	Vitis mustangensis	Vmust	primary	10_final_fa					否	否	单倍型写法；无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0048	Vitis mustangensis	V018	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592045.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0049	Vitis mustangensis	V018	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592055.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0446	Vitis mustangensis	VITVmuC114-96_v1.0		GrapeGenomics	grapegenomics:VITVmuC114-96_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVmuC114-96_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0040	Vitis mustangensis x V. labrusca x V. rupestris x V. riparia x V. vinifera	V018.hap2_v1.0	hap2	GCA	GCA_044592055.1	Chromosome	否	490.84	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	490.84	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044592055.1；GWH未查到：GWHFHAM00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAM00000000 ↔ GCA_044592055.1：未查到（GWH 记录不可得）
+V0221	Vitis mustangensis x V. labrusca x V. rupestris x V. riparia x V. vinifera	V018.hap1_v1.0	hap1	GCA	GCA_044592045.1	Chromosome	否	495.94	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	495.94	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044592045.1；GWH未查到：GWHFHDG00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHDG00000000 ↔ GCA_044592045.1：未查到（GWH 记录不可得）
+O0063	Vitis nesbittiana	Vnesb	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0064	Vitis nesbittiana	Vnesb	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0065	Vitis palmata	Vpalm	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0066	Vitis palmata	Vpalm	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0067	Vitis piasezkii	Vpias	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0068	Vitis piasezkii	Vpias	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0168	Vitis piasezkii	V117	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044646525.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0169	Vitis piasezkii	V117	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588455.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0170	Vitis piasezkii	V120	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588435.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0171	Vitis piasezkii	V120	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588445.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0033	Vitis piasezkii	V118		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260785.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0015	Vitis piasezkii	V120.hap1_v1.0	hap1	GCA	GCA_044588435.1	Chromosome	否	522.72	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	522.72	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588435.1；GWH未查到：GWHFHFP00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFP00000000 ↔ GCA_044588435.1：未查到（GWH 记录不可得）
+V0156	Vitis piasezkii	V120.hap2_v1.0	hap2	GCA	GCA_044588445.1	Chromosome	否	507.88	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	507.88	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588445.1；GWH未查到：GWHFHCV00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCV00000000 ↔ GCA_044588445.1：未查到（GWH 记录不可得）
+V0158	Vitis piasezkii	V117.hap2_v1.0	hap2	GCA	GCA_044588455.1	Chromosome	否	554.05	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	554.05	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588455.1；GWH未查到：GWHFHCU00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCU00000000 ↔ GCA_044588455.1：未查到（GWH 记录不可得）
+V0159	Vitis piasezkii	V117.hap1_v1.0	hap1	GCA	GCA_044646525.1	Chromosome	否	510.4	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	510.4	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044646525.1；GWH未查到：GWHFHFO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFO00000000 ↔ GCA_044646525.1：未查到（GWH 记录不可得）
+V0447	Vitis piasezkii	VITVpiDVIT2027_v1.0		GrapeGenomics	grapegenomics:VITVpiDVIT2027_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVpiDVIT2027_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0069	Vitis pseudoreticulata	VpseuT	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0070	Vitis pseudoreticulata	VpseuT	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0071	Vitis pseudoreticulata	Vpseu	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0072	Vitis pseudoreticulata	Vpseu	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0172	Vitis pseudoreticulata	V123	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588415.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0173	Vitis pseudoreticulata	V123	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588405.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0174	Vitis pseudoreticulata	V124	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623315.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0175	Vitis pseudoreticulata	V124	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623385.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0036	Vitis pseudoreticulata	V122		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260685.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0142	Vitis pseudoreticulata	V124.hap2_v1.0	hap2	GCA	GCA_051623385.1	Chromosome	否	524.54	否	否	目录无序列	current	524.54	目录无序列：sequence_status=dir_without_fasta
+V0144	Vitis pseudoreticulata	V124.hap1	hap1	GCA	GCA_964661315.1	Chromosome	否	523.25	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	523.25	文件名与编号不符：fasta 是 GWH，accession 是 GCA_964661315.1；GWH未查到：GWHFHFR00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFR00000000 ↔ GCA_964661315.1：未查到（GWH 记录不可得）
+V0145	Vitis pseudoreticulata	V123.hap1_v1.0	hap1	GCA	GCA_044588415.1	Chromosome	否	512.54	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	512.54	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588415.1；GWH未查到：GWHFHFQ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFQ00000000 ↔ GCA_044588415.1：未查到（GWH 记录不可得）
+V0146	Vitis pseudoreticulata	V123.hap2_v1.0	hap2	GCA	GCA_044588405.1	Chromosome	否	513.5599999999999	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	513.5599999999999	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044588405.1；GWH未查到：GWHFHCW00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCW00000000 ↔ GCA_044588405.1：未查到（GWH 记录不可得）
+V0364	Vitis pseudoreticulata	V124.hap2	hap2	GWH	GWHFHCX00000000.1	Chromosome	否	530.95	否	否	GWH未查到			GWH未查到：GWHFHCX00000000 在 GWH public API 返回空记录
+P0176	Vitis pseudoreticulata x Vitis vinifera	V125	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588375.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0177	Vitis pseudoreticulata x Vitis vinifera	V125	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044588285.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0365	Vitis pseudoreticulata x Vitis vinifera	V125.hap2	hap2	GWH	GWHFHCY00000000.1	Chromosome	否	528.04	否	否	GWH未查到			GWH未查到：GWHFHCY00000000 在 GWH public API 返回空记录
+V0400	Vitis pseudoreticulata x Vitis vinifera	V125.hap1	hap1	GWH	GWHFHFS00000000.1	Chromosome	否	501.86	否	否	GWH未查到			GWH未查到：GWHFHFS00000000 在 GWH public API 返回空记录
+O0073	Vitis qinlingensis	Vqinl	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0074	Vitis qinlingensis	Vqinl	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0077	Vitis retordii	Vreto	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0078	Vitis retordii	Vreto	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0200	Vitis retordii	WGT2T	hap1	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_037890665.2，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0201	Vitis retordii	WGT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041725165.2，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0008	Vitis retordii	WGT2T_hap2	hap2	GCA	GCA_041725165.2	Complete Genome	是	539.3	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	539.3	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041725165.2；GWH未查到：GWHEUUB00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUUB00000000 ↔ GCA_041725165.2：未查到（GWH 记录不可得）
+V0071	Vitis retordii	WGT2T_hap1	hap1	GCA	GCA_037890665.2	Complete Genome	是	530.73	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	530.73	文件名与编号不符：fasta 是 GWH，accession 是 GCA_037890665.2；GWH未查到：GWHEUUA00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUUA00000000 ↔ GCA_037890665.2：未查到（GWH 记录不可得）
+P0182	Vitis retordii	mmfinal	hap1	Vreto					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0183	Vitis retordii	mmfinal	hap2	Vreto					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0079	Vitis riparia	Vripa	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0080	Vitis riparia	Vripa	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0088	Vitis riparia	V048	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591035.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0089	Vitis riparia	V048	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590965.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0092	Vitis riparia	V050	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590925.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0093	Vitis riparia	V050	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590935.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0094	Vitis riparia	V051	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590895.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0095	Vitis riparia	V051	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590845.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0026	Vitis riparia	V045		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260665.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0138	Vitis riparia	V048.hap2_v1.0	hap2	GCA	GCA_044590965.1	Chromosome	否	505.61	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	505.61	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590965.1；GWH未查到：GWHFHBG00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBG00000000 ↔ GCA_044590965.1：未查到（GWH 记录不可得）
+V0354	Vitis riparia	V050.hap2	hap2	GWH	GWHFHBI00000000.1	Chromosome	否	508.14	否	否	GWH未查到			GWH未查到：GWHFHBI00000000 在 GWH public API 返回空记录
+V0355	Vitis riparia	V051.hap2	hap2	GWH	GWHFHBJ00000000.1	Chromosome	否	504.45	否	否	GWH未查到			GWH未查到：GWHFHBJ00000000 在 GWH public API 返回空记录
+V0385	Vitis riparia	V048.hap1	hap1	GWH	GWHFHEA00000000.1	Chromosome	否	502.16	否	否	GWH未查到			GWH未查到：GWHFHEA00000000 在 GWH public API 返回空记录
+V0386	Vitis riparia	V050.hap1	hap1	GWH	GWHFHEC00000000.1	Chromosome	否	513.5700000000001	否	否	GWH未查到			GWH未查到：GWHFHEC00000000 在 GWH public API 返回空记录
+V0387	Vitis riparia	V051.hap1	hap1	GWH	GWHFHED00000000.1	Chromosome	否	498.99	否	否	GWH未查到			GWH未查到：GWHFHED00000000 在 GWH public API 返回空记录
+V0448	Vitis riparia	VITVri588271_v1.0		GrapeGenomics	grapegenomics:VITVri588271_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVri588271_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0100	Vitis riparia x Vitis rupestris	V055	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590725.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0101	Vitis riparia x Vitis rupestris	V055	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590745.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0027	Vitis riparia x Vitis rupestris	V055.hap2_v1.0	hap2	GCA	GCA_044590745.1	Chromosome	否	512.14	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	512.14	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590745.1；GWH未查到：GWHFHBM00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBM00000000 ↔ GCA_044590745.1：未查到（GWH 记录不可得）
+V0202	Vitis riparia x Vitis rupestris	V055.hap1_v1.0	hap1	GCA	GCA_044590725.1	Chromosome	否	509.61	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	509.61	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590725.1；GWH未查到：GWHFHEG00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEG00000000 ↔ GCA_044590725.1：未查到（GWH 记录不可得）
+O0081	Vitis romanetii	Vroma	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0082	Vitis romanetii	Vroma	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0013	Vitis romanetii	V001		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965257535.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0083	Vitis rotundifolia	Vrotu	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0084	Vitis rotundifolia	Vrotu	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0058	Vitis rotundifolia	V024	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591495.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0059	Vitis rotundifolia	V024	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591465.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0060	Vitis rotundifolia	V026	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623945.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0061	Vitis rotundifolia	V026	hap2	2024yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0062	Vitis rotundifolia	V027	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591455.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0063	Vitis rotundifolia	V027	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591435.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0064	Vitis rotundifolia	V028	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591425.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0065	Vitis rotundifolia	V028	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591405.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0021	Vitis rotundifolia	V025		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260905.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0085	Vitis rupestris	Vrupe	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0086	Vitis rupestris	Vrupe	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0080	Vitis rupestris	V038	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591185.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0081	Vitis rupestris	V038	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591155.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0090	Vitis rupestris	V049	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590975.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0091	Vitis rupestris	V049	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590955.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0025	Vitis rupestris	V044		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260715.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0018	Vitis rupestris	V049.hap1_v1.0	hap1	GCA	GCA_044590975.1	Chromosome	否	509.5	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	509.5	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590975.1；GWH未查到：GWHFHEB00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEB00000000 ↔ GCA_044590975.1：未查到（GWH 记录不可得）
+V0173	Vitis rupestris	V049.hap2_v1.0	hap2	GCA	GCA_044590955.1	Chromosome	否	502.02	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	502.02	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590955.1；GWH未查到：GWHFHBH00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBH00000000 ↔ GCA_044590955.1：未查到（GWH 记录不可得）
+V0176	Vitis rupestris	V038.hap1_v1.0	hap1	GCA	GCA_044591185.1	Chromosome	否	508.99	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	508.99	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591185.1；GWH未查到：GWHFHDW00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHDW00000000 ↔ GCA_044591185.1：未查到（GWH 记录不可得）
+V0177	Vitis rupestris	V038.hap2_v1.0	hap2	GCA	GCA_044591155.1	Chromosome	否	502.44	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	502.44	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044591155.1；GWH未查到：GWHFHBC00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBC00000000 ↔ GCA_044591155.1：未查到（GWH 记录不可得）
+V0449	Vitis rupestris	VITVrpB38_v1.0		GrapeGenomics	grapegenomics:VITVrpB38_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVrpB38_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0087	Vitis shuttleworthii	Vshut	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0088	Vitis shuttleworthii	Vshut	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0089	Vitis sinocinerea	Vsino	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0090	Vitis sinocinerea	Vsino	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0156	Vitis sinocinerea	V102	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044645275.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0157	Vitis sinocinerea	V102	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044645335.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0020	Vitis sinocinerea	V017		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260575.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0201	Vitis sinocinerea	V102.hap2_v1.0	hap2	GCA	GCA_044645335.1	Chromosome	否	523.3200000000001	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	523.3200000000001	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044645335.1；GWH未查到：GWHFHCO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCO00000000 ↔ GCA_044645335.1：未查到（GWH 记录不可得）
+V0396	Vitis sinocinerea	V102.hap1	hap1	GWH	GWHFHFI00000000.1	Chromosome	否	547.99	否	否	GWH未查到			GWH未查到：GWHFHFI00000000 在 GWH public API 返回空记录
+V0266	Vitis sp.	ASM2929541v1		GCA	GCA_029295415.1	Scaffold	否	77.76000000000001	否	否	物种未定	current	77.76000000000001	体积与同种记录不符：总长 77.76 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.152 倍，超出 0.5–2.2 倍范围
+V0267	Vitis sp.	ASM2929533v1		GCA	GCA_029295335.1	Scaffold	否	84.03	否	否	物种未定	current	84.03	体积与同种记录不符：总长 84.03 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.164 倍，超出 0.5–2.2 倍范围
+V0268	Vitis sp.	ASM2929468v1		GCA	GCA_029294685.1	Scaffold	否	65.51000000000001	否	否	物种未定	current	65.51000000000001	体积与同种记录不符：总长 65.51 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.128 倍，超出 0.5–2.2 倍范围
+V0269	Vitis sp.	ASM2929615v1		GCA	GCA_029296155.1	Scaffold	否	64.78	否	否	物种未定	current	64.78	体积与同种记录不符：总长 64.78 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.126 倍，超出 0.5–2.2 倍范围
+V0270	Vitis sp.	ASM2929483v1		GCA	GCA_029294835.1	Scaffold	否	84.81	否	否	物种未定	current	84.81	体积与同种记录不符：总长 84.81 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.166 倍，超出 0.5–2.2 倍范围
+V0271	Vitis sp.	ASM2929567v1		GCA	GCA_029295675.1	Scaffold	否	68.98999999999999	否	否	物种未定	current	68.98999999999999	体积与同种记录不符：总长 68.99 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.135 倍，超出 0.5–2.2 倍范围
+V0272	Vitis sp.	ASM2929549v1		GCA	GCA_029295495.1	Scaffold	否	23.11	否	否	物种未定	current	23.11	体积与同种记录不符：总长 23.11 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.045 倍，超出 0.5–2.2 倍范围
+V0273	Vitis sp.	ASM2929471v1		GCA	GCA_029294715.1	Scaffold	否	26.12	否	否	物种未定	current	26.12	体积与同种记录不符：总长 26.12 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.051 倍，超出 0.5–2.2 倍范围
+V0274	Vitis sp.	ASM2929545v1		GCA	GCA_029295455.1	Scaffold	否	25.47	否	否	物种未定	current	25.47	体积与同种记录不符：总长 25.47 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.050 倍，超出 0.5–2.2 倍范围
+V0275	Vitis sp.	ASM2929510v1		GCA	GCA_029295105.1	Scaffold	否	74.41	否	否	物种未定	current	74.41	体积与同种记录不符：总长 74.41 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.145 倍，超出 0.5–2.2 倍范围
+V0276	Vitis sp.	ASM2929467v1		GCA	GCA_029294675.1	Scaffold	否	29.84	否	否	物种未定	current	29.84	体积与同种记录不符：总长 29.84 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.058 倍，超出 0.5–2.2 倍范围
+V0277	Vitis sp.	ASM2929595v1		GCA	GCA_029295955.1	Scaffold	否	25.61	否	否	物种未定	current	25.61	体积与同种记录不符：总长 25.61 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.050 倍，超出 0.5–2.2 倍范围
+V0278	Vitis sp.	ASM2929586v1		GCA	GCA_029295865.1	Scaffold	否	21.06	否	否	物种未定	current	21.06	体积与同种记录不符：总长 21.06 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.041 倍，超出 0.5–2.2 倍范围
+V0279	Vitis sp.	ASM2929603v1		GCA	GCA_029296035.1	Scaffold	否	16.7	否	否	物种未定	current	16.7	体积与同种记录不符：总长 16.70 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.033 倍，超出 0.5–2.2 倍范围
+V0280	Vitis sp.	ASM2929569v1		GCA	GCA_029295695.1	Scaffold	否	20.57	否	否	物种未定	current	20.57	体积与同种记录不符：总长 20.57 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.040 倍，超出 0.5–2.2 倍范围
+V0281	Vitis sp.	ASM2929513v1		GCA	GCA_029295135.1	Scaffold	否	21.97	否	否	物种未定	current	21.97	体积与同种记录不符：总长 21.97 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.043 倍，超出 0.5–2.2 倍范围
+V0282	Vitis sp.	ASM2929497v1		GCA	GCA_029294975.1	Scaffold	否	41.81	否	否	物种未定	current	41.81	体积与同种记录不符：总长 41.81 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.082 倍，超出 0.5–2.2 倍范围
+V0283	Vitis sp.	ASM2929525v1		GCA	GCA_029295255.1	Scaffold	否	26.58	否	否	物种未定	current	26.58	体积与同种记录不符：总长 26.58 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.052 倍，超出 0.5–2.2 倍范围
+V0284	Vitis sp.	ASM2929529v1		GCA	GCA_029295295.1	Scaffold	否	14.94	否	否	文件过小；物种未定	current	14.94	文件过小：fasta 4,672,923 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 14.94 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.029 倍，超出 0.5–2.2 倍范围
+V0285	Vitis sp.	ASM2929539v1		GCA	GCA_029295395.1	Scaffold	否	35.77	否	否	物种未定	current	35.77	体积与同种记录不符：总长 35.77 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.070 倍，超出 0.5–2.2 倍范围
+V0286	Vitis sp.	ASM2929498v1		GCA	GCA_029294985.1	Scaffold	否	11.18	否	否	文件过小；物种未定	current	11.18	文件过小：fasta 3,506,734 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 11.18 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.022 倍，超出 0.5–2.2 倍范围
+V0287	Vitis sp.	ASM2929555v1		GCA	GCA_029295555.1	Scaffold	否	29.04	否	否	物种未定	current	29.04	体积与同种记录不符：总长 29.04 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.057 倍，超出 0.5–2.2 倍范围
+V0288	Vitis sp.	ASM2929459v1		GCA	GCA_029294595.1	Scaffold	否	10.96	否	否	文件过小；物种未定	current	10.96	文件过小：fasta 3,388,394 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 10.96 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.021 倍，超出 0.5–2.2 倍范围
+V0289	Vitis sp.	ASM2929461v1		GCA	GCA_029294615.1	Scaffold	否	29.86	否	否	物种未定	current	29.86	体积与同种记录不符：总长 29.86 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.058 倍，超出 0.5–2.2 倍范围
+V0290	Vitis sp.	ASM2929547v1		GCA	GCA_029295475.1	Scaffold	否	10.36	否	否	文件过小；物种未定	current	10.36	文件过小：fasta 3,199,116 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 10.36 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.020 倍，超出 0.5–2.2 倍范围
+V0291	Vitis sp.	ASM2929585v1		GCA	GCA_029295855.1	Scaffold	否	12.15	否	否	文件过小；物种未定	current	12.15	文件过小：fasta 3,752,373 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 12.15 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.024 倍，超出 0.5–2.2 倍范围
+V0292	Vitis sp.	ASM2929472v1		GCA	GCA_029294725.1	Scaffold	否	16.91	否	否	物种未定	current	16.91	体积与同种记录不符：总长 16.91 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.033 倍，超出 0.5–2.2 倍范围
+V0293	Vitis sp.	ASM2929623v1		GCA	GCA_029296235.1	Scaffold	否	12.37	否	否	文件过小；物种未定	current	12.37	文件过小：fasta 3,832,255 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 12.37 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.024 倍，超出 0.5–2.2 倍范围
+V0294	Vitis sp.	ASM2929485v1		GCA	GCA_029294855.1	Scaffold	否	29.55	否	否	物种未定	current	29.55	体积与同种记录不符：总长 29.55 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.058 倍，超出 0.5–2.2 倍范围
+V0295	Vitis sp.	ASM2929521v1		GCA	GCA_029295215.1	Scaffold	否	33.27	否	否	物种未定	current	33.27	体积与同种记录不符：总长 33.27 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.065 倍，超出 0.5–2.2 倍范围
+V0296	Vitis sp.	ASM2929465v1		GCA	GCA_029294655.1	Scaffold	否	14.36	否	否	文件过小；物种未定	current	14.36	文件过小：fasta 4,499,104 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 14.36 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.028 倍，超出 0.5–2.2 倍范围
+V0297	Vitis sp.	ASM2929550v1		GCA	GCA_029295505.1	Scaffold	否	9.130000000000001	否	否	文件过小；物种未定	current	9.130000000000001	文件过小：fasta 2,874,602 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 9.13 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.018 倍，超出 0.5–2.2 倍范围
+V0298	Vitis sp.	ASM2929576v1		GCA	GCA_029295765.1	Scaffold	否	23.57	否	否	物种未定	current	23.57	体积与同种记录不符：总长 23.57 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.046 倍，超出 0.5–2.2 倍范围
+V0299	Vitis sp.	ASM2929476v1		GCA	GCA_029294765.1	Scaffold	否	18.92	否	否	物种未定	current	18.92	体积与同种记录不符：总长 18.92 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.037 倍，超出 0.5–2.2 倍范围
+V0300	Vitis sp.	ASM2929514v1		GCA	GCA_029295145.1	Scaffold	否	13.24	否	否	文件过小；物种未定	current	13.24	文件过小：fasta 4,106,330 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 13.24 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.026 倍，超出 0.5–2.2 倍范围
+V0301	Vitis sp.	ASM2929604v1		GCA	GCA_029296045.1	Scaffold	否	16.1	否	否	物种未定	current	16.1	体积与同种记录不符：总长 16.10 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.031 倍，超出 0.5–2.2 倍范围
+V0302	Vitis sp.	ASM2929618v1		GCA	GCA_029296185.1	Scaffold	否	23.87	否	否	物种未定	current	23.87	体积与同种记录不符：总长 23.87 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.047 倍，超出 0.5–2.2 倍范围
+V0303	Vitis sp.	ASM2929580v1		GCA	GCA_029295805.1	Scaffold	否	7.35	否	否	文件过小；物种未定	current	7.35	文件过小：fasta 2,311,121 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 7.35 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.014 倍，超出 0.5–2.2 倍范围
+V0304	Vitis sp.	ASM2929578v1		GCA	GCA_029295785.1	Scaffold	否	13.29	否	否	文件过小；物种未定	current	13.29	文件过小：fasta 4,103,732 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 13.29 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.026 倍，超出 0.5–2.2 倍范围
+V0305	Vitis sp.	ASM2929479v1		GCA	GCA_029294795.1	Scaffold	否	4.76	否	否	文件过小；物种未定	current	4.76	文件过小：fasta 1,499,890 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 4.76 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.009 倍，超出 0.5–2.2 倍范围
+V0306	Vitis sp.	ASM2929523v1		GCA	GCA_029295235.1	Scaffold	否	11.84	否	否	文件过小；物种未定	current	11.84	文件过小：fasta 3,676,597 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 11.84 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.023 倍，超出 0.5–2.2 倍范围
+V0307	Vitis sp.	ASM2929537v1		GCA	GCA_029295375.1	Scaffold	否	6.93	否	否	文件过小；物种未定	current	6.93	文件过小：fasta 2,176,866 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 6.93 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.014 倍，超出 0.5–2.2 倍范围
+V0308	Vitis sp.	ASM2929508v1		GCA	GCA_029295085.1	Scaffold	否	11.18	否	否	文件过小；物种未定	current	11.18	文件过小：fasta 3,509,605 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 11.18 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.022 倍，超出 0.5–2.2 倍范围
+V0309	Vitis sp.	ASM2929489v1		GCA	GCA_029294895.1	Scaffold	否	8.869999999999999	否	否	文件过小；物种未定	current	8.869999999999999	文件过小：fasta 2,792,481 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 8.87 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.017 倍，超出 0.5–2.2 倍范围
+V0310	Vitis sp.	ASM2929557v1		GCA	GCA_029295575.1	Scaffold	否	10.78	否	否	文件过小；物种未定	current	10.78	文件过小：fasta 3,326,146 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 10.78 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.021 倍，超出 0.5–2.2 倍范围
+V0311	Vitis sp.	ASM2929455v1		GCA	GCA_029294555.1	Scaffold	否	14.53	否	否	文件过小；物种未定	current	14.53	文件过小：fasta 4,485,353 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 14.53 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.028 倍，超出 0.5–2.2 倍范围
+V0312	Vitis sp.	ASM2929495v1		GCA	GCA_029294955.1	Scaffold	否	32.99	否	否	物种未定	current	32.99	体积与同种记录不符：总长 32.99 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.064 倍，超出 0.5–2.2 倍范围
+V0313	Vitis sp.	ASM2929548v1		GCA	GCA_029295485.1	Scaffold	否	4.26	否	否	文件过小；物种未定	current	4.26	文件过小：fasta 1,336,699 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 4.26 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.008 倍，超出 0.5–2.2 倍范围
+V0314	Vitis sp.	ASM2929575v1		GCA	GCA_029295755.1	Scaffold	否	4.97	否	否	文件过小；物种未定	current	4.97	文件过小：fasta 1,552,684 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 4.97 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.010 倍，超出 0.5–2.2 倍范围
+V0315	Vitis sp.	ASM2929462v1		GCA	GCA_029294625.1	Scaffold	否	5.8	否	否	文件过小；物种未定	current	5.8	文件过小：fasta 1,826,903 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 5.80 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.011 倍，超出 0.5–2.2 倍范围
+V0316	Vitis sp.	ASM2929610v1		GCA	GCA_029296105.1	Scaffold	否	5.1	否	否	文件过小；物种未定	current	5.1	文件过小：fasta 1,606,259 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 5.10 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.010 倍，超出 0.5–2.2 倍范围
+V0317	Vitis sp.	ASM2929571v1		GCA	GCA_029295715.1	Scaffold	否	8.710000000000001	否	否	文件过小；物种未定	current	8.710000000000001	文件过小：fasta 2,732,510 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 8.71 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.017 倍，超出 0.5–2.2 倍范围
+V0318	Vitis sp.	ASM2929562v1		GCA	GCA_029295625.1	Scaffold	否	9.119999999999999	否	否	文件过小；物种未定	current	9.119999999999999	文件过小：fasta 2,863,379 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 9.12 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.018 倍，超出 0.5–2.2 倍范围
+V0319	Vitis sp.	ASM2929505v1		GCA	GCA_029295055.1	Scaffold	否	6.1	否	否	文件过小；物种未定	current	6.1	文件过小：fasta 1,927,875 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 6.10 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.012 倍，超出 0.5–2.2 倍范围
+V0320	Vitis sp.	ASM2929535v1		GCA	GCA_029295355.1	Scaffold	否	11.08	否	否	文件过小；物种未定	current	11.08	文件过小：fasta 3,476,317 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 11.08 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.022 倍，超出 0.5–2.2 倍范围
+V0321	Vitis sp.	ASM2929616v1		GCA	GCA_029296165.1	Scaffold	否	5.18	否	否	文件过小；物种未定	current	5.18	文件过小：fasta 1,632,835 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 5.18 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.010 倍，超出 0.5–2.2 倍范围
+V0322	Vitis sp.	ASM2929457v1		GCA	GCA_029294575.1	Scaffold	否	9.039999999999999	否	否	文件过小；物种未定	current	9.039999999999999	文件过小：fasta 2,836,465 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 9.04 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.018 倍，超出 0.5–2.2 倍范围
+V0323	Vitis sp.	ASM2929493v1		GCA	GCA_029294935.1	Scaffold	否	7.15	否	否	文件过小；物种未定	current	7.15	文件过小：fasta 2,248,291 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 7.15 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.014 倍，超出 0.5–2.2 倍范围
+V0324	Vitis sp.	ASM2929501v1		GCA	GCA_029295015.1	Scaffold	否	9.359999999999999	否	否	文件过小；物种未定	current	9.359999999999999	文件过小：fasta 2,966,787 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 9.36 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.018 倍，超出 0.5–2.2 倍范围
+V0325	Vitis sp.	ASM2929530v1		GCA	GCA_029295305.1	Scaffold	否	13.14	否	否	文件过小；物种未定	current	13.14	文件过小：fasta 4,022,130 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 13.14 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.026 倍，超出 0.5–2.2 倍范围
+V0326	Vitis sp.	ASM2929599v1		GCA	GCA_029295995.1	Scaffold	否	10.18	否	否	文件过小；物种未定	current	10.18	文件过小：fasta 3,145,955 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 10.18 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.020 倍，超出 0.5–2.2 倍范围
+V0327	Vitis sp.	ASM2929540v1		GCA	GCA_029295405.1	Scaffold	否	9.84	否	否	文件过小；物种未定	current	9.84	文件过小：fasta 3,024,847 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 9.84 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.019 倍，超出 0.5–2.2 倍范围
+V0328	Vitis sp.	ASM2929519v1		GCA	GCA_029295195.1	Scaffold	否	13.41	否	否	文件过小；物种未定	current	13.41	文件过小：fasta 4,153,703 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 13.41 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.026 倍，超出 0.5–2.2 倍范围
+V0329	Vitis sp.	ASM2929480v1		GCA	GCA_029294805.1	Scaffold	否	9.1	否	否	文件过小；物种未定	current	9.1	文件过小：fasta 2,785,402 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 9.10 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.018 倍，超出 0.5–2.2 倍范围
+V0330	Vitis sp.	ASM2929573v1		GCA	GCA_029295735.1	Scaffold	否	8.130000000000001	否	否	文件过小；物种未定	current	8.130000000000001	文件过小：fasta 2,489,172 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 8.13 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.016 倍，超出 0.5–2.2 倍范围
+V0331	Vitis sp.	ASM2929475v1		GCA	GCA_029294755.1	Scaffold	否	10.64	否	否	文件过小；物种未定	current	10.64	文件过小：fasta 3,270,015 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 10.64 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.021 倍，超出 0.5–2.2 倍范围
+V0332	Vitis sp.	ASM2929600v1		GCA	GCA_029296005.1	Scaffold	否	6.52	否	否	文件过小；物种未定	current	6.52	文件过小：fasta 2,017,463 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 6.52 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.013 倍，超出 0.5–2.2 倍范围
+V0333	Vitis sp.	ASM2929502v1		GCA	GCA_029295025.1	Scaffold	否	7.98	否	否	文件过小；物种未定	current	7.98	文件过小：fasta 2,497,443 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 7.98 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.016 倍，超出 0.5–2.2 倍范围
+V0334	Vitis sp.	ASM2929558v1		GCA	GCA_029295585.1	Scaffold	否	3.88	否	否	文件过小；物种未定	current	3.88	文件过小：fasta 1,241,146 B，可能是叶绿体/线粒体/残缺；体积与同种记录不符：总长 3.88 Mb，对照属 Vitis 中位数 512.14 Mb（n=313），为中位数的 0.008 倍，超出 0.5–2.2 倍范围
+O0091	Vitis tiliifolia	Vtili	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0092	Vitis tiliifolia	Vtili	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0104	Vitis vinifera	V059	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590735.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0105	Vitis vinifera	V059	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590715.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0106	Vitis vinifera	V060	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623605.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0107	Vitis vinifera	V060	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_051623595.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0108	Vitis vinifera	V061	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590705.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0109	Vitis vinifera	V061	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590555.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0110	Vitis vinifera	V062	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590535.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0111	Vitis vinifera	V062	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590565.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0112	Vitis vinifera	V063	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590485.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0113	Vitis vinifera	V063	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590545.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0114	Vitis vinifera	V064	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590245.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0115	Vitis vinifera	V064	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590235.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0116	Vitis vinifera	V065	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590065.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0117	Vitis vinifera	V065	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590155.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0118	Vitis vinifera	V066	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590175.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0119	Vitis vinifera	V066	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590165.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0120	Vitis vinifera	V067	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044590045.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0121	Vitis vinifera	V067	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589985.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0122	Vitis vinifera	V069	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589965.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0123	Vitis vinifera	V069	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589955.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0124	Vitis vinifera	V070	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589975.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0125	Vitis vinifera	V070	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589945.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0128	Vitis vinifera	V074	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589895.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0129	Vitis vinifera	V074	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589865.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0138	Vitis vinifera	V087	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589725.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0139	Vitis vinifera	V087	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589685.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0140	Vitis vinifera	V088	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589655.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0141	Vitis vinifera	V088	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589645.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0142	Vitis vinifera	V091	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589615.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0143	Vitis vinifera	V091	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589625.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0144	Vitis vinifera	V092	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589195.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0145	Vitis vinifera	V092	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589605.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0146	Vitis vinifera	V093	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589055.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0147	Vitis vinifera	V093	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589015.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0180	Vitis vinifera	VHP	hap1	2024yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0181	Vitis vinifera	VHP	hap2	2024yeNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0184	Vitis vinifera	BMNGT2T	hap1	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041295555.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0185	Vitis vinifera	BMNGT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041296575.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0186	Vitis vinifera	BMT2T	hap1	2024zhouNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0187	Vitis vinifera	BMT2T	hap2	2024zhouNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0188	Vitis vinifera	HMNGT2T	hap1	2024zhouNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0189	Vitis vinifera	HMNGT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041295515.1;GCA_041296545.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0190	Vitis vinifera	MFT2T	hap1	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041295205.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0191	Vitis vinifera	MFT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041295495.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0192	Vitis vinifera	MHT2T	hap1	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041295475.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0193	Vitis vinifera	MHT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041295005.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0194	Vitis vinifera	PNT2T	hap1	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041294985.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0195	Vitis vinifera	PNT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041294765.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0198	Vitis vinifera	TST2T	hap1	2024zhouNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0199	Vitis vinifera	TST2T	hap2	2024zhouNG					是	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0037	Vitis vinifera	V127		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260765.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0458	Vitis vinifera	Genome_assembly_40024.Col.1 REFERENCE SEQUENCE	ref	ENA	GCA_927798565.1	Chromosome	否		否	否	NCBI未查到；单倍型写法；目录无序列；缺统计	未查到		目录无序列：sequence_status=dir_without_fasta；NCBI未查到：dataset_report 返回空（可能已撤销/压制）；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0459	Vitis vinifera	Genome_assembly_40024.Col.1 ALTERNATIVE SEQUENCE	alt	ENA	GCA_927798595.1	Chromosome	否		否	否	与NCBI冲突；单倍型写法；编号重复；缺统计	current	463.04	编号重复：accession GCA_927798595.1 出现 2 行；与NCBI冲突：release_date: 原=2022-09-06 NCBI=2022-11-17；与NCBI冲突：bioproject: 原=PRJEB45423 NCBI=PRJEB49675；体积缺失：原表「总长Mb」为空（NCBI 总长 463.04 Mb，主表体积字段不完整）
+V0006	Vitis vinifera	VHP.hap1	hap1	GCA	GCA_964659565.1	Complete Genome	是	501.3	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	501.3	文件名与编号不符：fasta 是 GWH，accession 是 GCA_964659565.1；GWH未查到：GWHFHFU00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFU00000000 ↔ GCA_964659565.1：未查到（GWH 记录不可得）
+V0054	Vitis vinifera	BMNGT2T_hap2	hap2	GCA	GCA_041296575.1	Complete Genome	是	489.44	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	489.44	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041296575.1；GWH未查到：GWHEUTL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTL00000000 ↔ GCA_041296575.1：未查到（GWH 记录不可得）
+V0055	Vitis vinifera	PNT2T_hap1	hap1	GCA	GCA_041294985.1	Complete Genome	是	496.45	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	496.45	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041294985.1；GWH未查到：GWHEUTU00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTU00000000 ↔ GCA_041294985.1：未查到（GWH 记录不可得）
+V0056	Vitis vinifera	VHP-T2T.hap2_v1.0	hap2	GCA	GCA_046255165.1	Complete Genome	是	503.73	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	503.73	文件名与编号不符：fasta 是 GWH，accession 是 GCA_046255165.1；GWH未查到：GWHFHDA00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHDA00000000 ↔ GCA_046255165.1：未查到（GWH 记录不可得）
+V0057	Vitis vinifera	BM_hap1	hap1	GCA	GCA_041270475.2	Complete Genome	是	489.52	否	否	目录无序列	current	489.52	目录无序列：sequence_status=dir_without_fasta
+V0058	Vitis vinifera	MHT2T_hap1	hap1	GCA	GCA_041295475.1	Complete Genome	是	493.25	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	493.25	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041295475.1；GWH未查到：GWHEUTS00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTS00000000 ↔ GCA_041295475.1：未查到（GWH 记录不可得）
+V0059	Vitis vinifera	HMNGT2T_hap2	hap2	GCA	GCA_041295515.1	Complete Genome	是	489.01	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	489.01	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041295515.1；GWH未查到：GWHEUTO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTO00000000 ↔ GCA_041295515.1：未查到（GWH 记录不可得）
+V0060	Vitis vinifera	MHT2T_hap2	hap2	GCA	GCA_041295005.1	Complete Genome	是	491.41	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	491.41	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041295005.1；GWH未查到：GWHEUTT00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTT00000000 ↔ GCA_041295005.1：未查到（GWH 记录不可得）
+V0061	Vitis vinifera	MFT2T_hap2	hap2	GCA	GCA_041295495.1	Complete Genome	是	487.02	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	487.02	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041295495.1；GWH未查到：GWHEUTR00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTR00000000 ↔ GCA_041295495.1：未查到（GWH 记录不可得）
+V0062	Vitis vinifera	MFT2T_hap1	hap1	GCA	GCA_041295205.1	Complete Genome	是	489.74	否	否	目录无序列	current	489.74	目录无序列：sequence_status=dir_without_fasta
+V0063	Vitis vinifera	PNT2T_hap2	hap2	GCA	GCA_041294765.1	Complete Genome	是	489.78	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	489.78	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041294765.1；GWH未查到：GWHEUTV00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTV00000000 ↔ GCA_041294765.1：未查到（GWH 记录不可得）
+V0064	Vitis vinifera	BM_hap2	hap2	GCA	GCA_041228735.2	Complete Genome	是	484.53	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	484.53	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041228735.2；GWH未查到：GWHEUTN00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTN00000000 ↔ GCA_041228735.2：未查到（GWH 记录不可得）
+V0065	Vitis vinifera	BMNGT2T_hap1	hap1	GCA	GCA_041295555.1	Complete Genome	是	488.8	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	488.8	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041295555.1；GWH未查到：GWHEUTK00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTK00000000 ↔ GCA_041295555.1：未查到（GWH 记录不可得）
+V0066	Vitis vinifera	TS_hap1	hap1	GCA	GCA_041228615.2	Complete Genome	是	479.15	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	479.15	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041228615.2；GWH未查到：GWHEUTY00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTY00000000 ↔ GCA_041228615.2：未查到（GWH 记录不可得）
+V0067	Vitis vinifera	TS_hap2	hap2	GCA	GCA_041228415.2	Complete Genome	是	493.48	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	493.48	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041228415.2；GWH未查到：GWHEUTZ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTZ00000000 ↔ GCA_041228415.2：未查到（GWH 记录不可得）
+V0068	Vitis vinifera	HMNGT2T_hap2	hap2	GCA	GCA_041296545.1	Complete Genome	是	483.88	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	483.88	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041296545.1；GWH未查到：GWHEUTP00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTP00000000 ↔ GCA_041296545.1：未查到（GWH 记录不可得）
+V0079	Vitis vinifera	V091.hap1_v1.0	hap1	GCA	GCA_044589615.1	Chromosome	否	505.96	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	505.96	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589615.1；GWH未查到：GWHFHFB00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFB00000000 ↔ GCA_044589615.1：未查到（GWH 记录不可得）
+V0080	Vitis vinifera	V091.hap2_v1.0	hap2	GCA	GCA_044589625.1	Chromosome	否	497.88	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	497.88	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589625.1；GWH未查到：GWHFHCH00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCH00000000 ↔ GCA_044589625.1：未查到（GWH 记录不可得）
+V0082	Vitis vinifera	V066.hap2_v1.0	hap2	GCA	GCA_044590165.1	Chromosome	否	510.82	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	510.82	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590165.1；GWH未查到：GWHFHBV00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBV00000000 ↔ GCA_044590165.1：未查到（GWH 记录不可得）
+V0083	Vitis vinifera	V069.hap1_v1.0	hap1	GCA	GCA_044589965.1	Chromosome	否	513.01	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	513.01	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589965.1；GWH未查到：GWHFHER00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHER00000000 ↔ GCA_044589965.1：未查到（GWH 记录不可得）
+V0084	Vitis vinifera	V092.hap1_v1.0	hap1	GCA	GCA_044589195.1	Chromosome	否	501.69	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	501.69	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589195.1；GWH未查到：GWHFHFC00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFC00000000 ↔ GCA_044589195.1：未查到（GWH 记录不可得）
+V0085	Vitis vinifera	V087.hap1_v1.0	hap1	GCA	GCA_044589725.1	Chromosome	否	504.11	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	504.11	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589725.1；GWH未查到：GWHFHEZ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEZ00000000 ↔ GCA_044589725.1：未查到（GWH 记录不可得）
+V0086	Vitis vinifera	V093.hap2_v1.0	hap2	GCA	GCA_044589015.1	Chromosome	否	510.5	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	510.5	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589015.1；GWH未查到：GWHFHCJ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCJ00000000 ↔ GCA_044589015.1：未查到（GWH 记录不可得）
+V0087	Vitis vinifera	V092.hap2_v1.0	hap2	GCA	GCA_044589605.1	Chromosome	否	495.03	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	495.03	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589605.1；GWH未查到：GWHFHCI00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCI00000000 ↔ GCA_044589605.1：未查到（GWH 记录不可得）
+V0088	Vitis vinifera	V062.hap1_v1.0	hap1	GCA	GCA_044590535.1	Chromosome	否	507.37	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	507.37	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590535.1；GWH未查到：GWHFHEL00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEL00000000 ↔ GCA_044590535.1：未查到（GWH 记录不可得）
+V0089	Vitis vinifera	V067.hap2_v1.0	hap2	GCA	GCA_044589985.1	Chromosome	否	501.89	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	501.89	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589985.1；GWH未查到：GWHFHBW00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBW00000000 ↔ GCA_044589985.1：未查到（GWH 记录不可得）
+V0092	Vitis vinifera	V087.hap2_v1.0	hap2	GCA	GCA_044589685.1	Chromosome	否	501.91	否	否	目录无序列	current	501.91	目录无序列：sequence_status=dir_without_fasta
+V0093	Vitis vinifera	V070.hap2_v1.0	hap2	GCA	GCA_044589945.1	Chromosome	否	503.08	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	503.08	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589945.1；GWH未查到：GWHFHBY00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBY00000000 ↔ GCA_044589945.1：未查到（GWH 记录不可得）
+V0094	Vitis vinifera	V066.hap1_v1.0	hap1	GCA	GCA_044590175.1	Chromosome	否	529.9	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	529.9	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590175.1；GWH未查到：GWHFHEP00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEP00000000 ↔ GCA_044590175.1：未查到（GWH 记录不可得）
+V0095	Vitis vinifera	V070.hap1_v1.0	hap1	GCA	GCA_044589975.1	Chromosome	否	511.67	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	511.67	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589975.1；GWH未查到：GWHFHES00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHES00000000 ↔ GCA_044589975.1：未查到（GWH 记录不可得）
+V0096	Vitis vinifera	V093.hap1_v1.0	hap1	GCA	GCA_044589055.1	Chromosome	否	506.66	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	506.66	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589055.1；GWH未查到：GWHFHFD00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHFD00000000 ↔ GCA_044589055.1：未查到（GWH 记录不可得）
+V0097	Vitis vinifera	V062.hap2_v1.0	hap2	GCA	GCA_044590565.1	Chromosome	否	502.38	否	否	目录无序列	current	502.38	目录无序列：sequence_status=dir_without_fasta
+V0098	Vitis vinifera	V059.hap1_v1.0	hap1	GCA	GCA_044590735.1	Chromosome	否	496.94	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	496.94	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590735.1；GWH未查到：GWHFHEI00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEI00000000 ↔ GCA_044590735.1：未查到（GWH 记录不可得）
+V0100	Vitis vinifera	V067.hap1_v1.0	hap1	GCA	GCA_044590045.1	Chromosome	否	505.61	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	505.61	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590045.1；GWH未查到：GWHFHEQ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEQ00000000 ↔ GCA_044590045.1：未查到（GWH 记录不可得）
+V0101	Vitis vinifera	V074.hap2_v1.0	hap2	GCA	GCA_044589865.1	Chromosome	否	529.4299999999999	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	529.4299999999999	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589865.1；GWH未查到：GWHFHCA00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHCA00000000 ↔ GCA_044589865.1：未查到（GWH 记录不可得）
+V0103	Vitis vinifera	V069.hap2_v1.0	hap2	GCA	GCA_044589955.1	Chromosome	否	505.04	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	505.04	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589955.1；GWH未查到：GWHFHBX00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBX00000000 ↔ GCA_044589955.1：未查到（GWH 记录不可得）
+V0105	Vitis vinifera	V064.hap1_v1.0	hap1	GCA	GCA_044590245.1	Chromosome	否	503.24	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	503.24	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590245.1；GWH未查到：GWHFHEN00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEN00000000 ↔ GCA_044590245.1：未查到（GWH 记录不可得）
+V0106	Vitis vinifera	V059.hap2_v1.0	hap2	GCA	GCA_044590715.1	Chromosome	否	509.92	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	509.92	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590715.1；GWH未查到：GWHFHBO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBO00000000 ↔ GCA_044590715.1：未查到（GWH 记录不可得）
+V0108	Vitis vinifera	V060.hap2_v1.0	hap2	GCA	GCA_051623595.1	Chromosome	否	505.91	否	否	目录无序列	current	505.91	目录无序列：sequence_status=dir_without_fasta
+V0109	Vitis vinifera	V064.hap2_v1.0	hap2	GCA	GCA_044590235.1	Chromosome	否	508.63	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	508.63	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590235.1；GWH未查到：GWHFHBT00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBT00000000 ↔ GCA_044590235.1：未查到（GWH 记录不可得）
+V0112	Vitis vinifera	V060.hap1	hap1	GCA	GCA_964661565.1	Chromosome	否	519.95	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	519.95	文件名与编号不符：fasta 是 GWH，accession 是 GCA_964661565.1；GWH未查到：GWHFHEJ00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEJ00000000 ↔ GCA_964661565.1：未查到（GWH 记录不可得）
+V0113	Vitis vinifera	V065.hap2_v1.0	hap2	GCA	GCA_044590155.1	Chromosome	否	498.19	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	498.19	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590155.1；GWH未查到：GWHFHBU00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBU00000000 ↔ GCA_044590155.1：未查到（GWH 记录不可得）
+V0114	Vitis vinifera	V065.hap1_v1.0	hap1	GCA	GCA_044590065.1	Chromosome	否	507.79	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	507.79	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044590065.1；GWH未查到：GWHFHEO00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEO00000000 ↔ GCA_044590065.1：未查到（GWH 记录不可得）
+V0119	Vitis vinifera	Genome_assembly_40024.Col.1 ALTERNATIVE SEQUENCE	alt	GCA	GCA_927798595.1	Chromosome	否	463.04	否	否	单倍型写法；编号重复	current	463.04	编号重复：accession GCA_927798595.1 出现 2 行
+V0243	Vitis vinifera	ReGlob		GCA	GCA_061611895.1	Scaffold	否	289.4	否	否	目录无序列	current	289.4	目录无序列：sequence_status=dir_without_fasta
+V0265	Vitis vinifera	ASM2992971v1		GCA	GCA_029929715.1	Contig	否	232.83	否	否		current	232.83	体积与同种记录不符：总长 232.83 Mb，对照种 Vitis vinifera 中位数 501.79 Mb（n=96），为中位数的 0.464 倍，超出 0.5–2.2 倍范围
+V0001	Vitis vinifera	ASM3070453v1		GCF	GCF_030704535.1	Complete Genome	是	494.87	是	是	GWH↔GC对应；文件名与编号不符	current	494.87	文件名与编号不符：fasta 是 GWH，accession 是 GCF_030704535.1；GWH↔GC对应：GWHBOTD00000000 ↔ GCF_030704535.1：仅物种相同，对应关系未查到
+V0262	Vitis vinifera	12X		GCF	GCF_000003745.3	Chromosome	否	485.26	是	是	NCBI非current	suppressed	485.26	NCBI非current：suppressed
+V0339	Vitis vinifera	PiontNoir		GWH	GWHDOOR00000000	Complete	是	986.21	否	否	目录无序列			目录无序列：sequence_status=dir_without_fasta
+V0356	Vitis vinifera	V060.hap2	hap2	GWH	GWHFHBP00000000.1	Chromosome	否	510.18	否	否	GWH未查到			GWH未查到：GWHFHBP00000000 在 GWH public API 返回空记录
+V0357	Vitis vinifera	V061.hap2	hap2	GWH	GWHFHBQ00000000.1	Chromosome	否	504.13	否	否	GWH未查到			GWH未查到：GWHFHBQ00000000 在 GWH public API 返回空记录
+V0358	Vitis vinifera	V063.hap2	hap2	GWH	GWHFHBS00000000.1	Chromosome	否	526.67	否	否	GWH未查到			GWH未查到：GWHFHBS00000000 在 GWH public API 返回空记录
+V0360	Vitis vinifera	V088.hap2	hap2	GWH	GWHFHCG00000000.1	Chromosome	否	511.72	否	否	GWH未查到			GWH未查到：GWHFHCG00000000 在 GWH public API 返回空记录
+V0388	Vitis vinifera	V061.hap1	hap1	GWH	GWHFHEK00000000.1	Chromosome	否	514.5700000000001	否	否	GWH未查到			GWH未查到：GWHFHEK00000000 在 GWH public API 返回空记录
+V0389	Vitis vinifera	V063.hap1	hap1	GWH	GWHFHEM00000000.1	Chromosome	否	523.0700000000001	否	否	GWH未查到			GWH未查到：GWHFHEM00000000 在 GWH public API 返回空记录
+V0391	Vitis vinifera	V074.hap1	hap1	GWH	GWHFHEU00000000.1	Chromosome	否	470.97	否	否	GWH未查到			GWH未查到：GWHFHEU00000000 在 GWH public API 返回空记录
+V0393	Vitis vinifera	V088.hap1	hap1	GWH	GWHFHFA00000000.1	Chromosome	否	495.07	否	否	GWH未查到			GWH未查到：GWHFHFA00000000 在 GWH public API 返回空记录
+V0404	Vitis vinifera	VITVvi_vBlaCoriSeeded_v1.1		GrapeGenomics	grapegenomics:VITVvi_vBlaCoriSeeded_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vBlaCoriSeeded_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0405	Vitis vinifera	VITVvi_vBlaCoriSeedless_v1.1		GrapeGenomics	grapegenomics:VITVvi_vBlaCoriSeedless_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vBlaCoriSeedless_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0406	Vitis vinifera	VITVvi_vCabFran01_v1.0.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vCabFran01_v1.0.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vCabFran01_v1.0.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0407	Vitis vinifera	VITVvi_vCabFran04_v1.1		GrapeGenomics	grapegenomics:VITVvi_vCabFran04_v1.1		否		否	否	多版本；目录无序列；缺统计			多版本：同一编号存在多个版本号；目录无序列：sequence_status=dir_without_fasta；无权威记录：编号为 grapegenomics:VITVvi_vCabFran04_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0408	Vitis vinifera	VITVvi_vCabFran04_v1		GrapeGenomics	grapegenomics:VITVvi_vCabFran04_v1		否		是	是	多版本；缺统计			多版本：同一编号存在多个版本号；无权威记录：编号为 grapegenomics:VITVvi_vCabFran04_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0409	Vitis vinifera	VITVvi_vCabSauv08_v2.0.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vCabSauv08_v2.0.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vCabSauv08_v2.0.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0410	Vitis vinifera	VITVvi_vCabSauv08_v1.1.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vCabSauv08_v1.1.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vCabSauv08_v1.1.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0411	Vitis vinifera	VITVvi_vCabSauv08_v1.1		GrapeGenomics	grapegenomics:VITVvi_vCabSauv08_v1.1	Contig	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vCabSauv08_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0412	Vitis vinifera	VvCabSauv08_v1		GrapeGenomics	grapegenomics:VvCabSauv08_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VvCabSauv08_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0413	Vitis vinifera	VvCarFPS02VCR702_v1		GrapeGenomics	grapegenomics:VvCarFPS02VCR702_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VvCarFPS02VCR702_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0414	Vitis vinifera	VITVvi_vCarm02_v1.0.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vCarm02_v1.0.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vCarm02_v1.0.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0415	Vitis vinifera	VvChar04_v1		GrapeGenomics	grapegenomics:VvChar04_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VvChar04_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0416	Vitis vinifera	VITVvi_vDak_v1.0		GrapeGenomics	grapegenomics:VITVvi_vDak_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vDak_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0417	Vitis vinifera	VITVvi_vF2-35_v1.0		GrapeGenomics	grapegenomics:VITVvi_vF2-35_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vF2-35_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0418	Vitis vinifera	VITVvi_vMerl343_v1.0.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vMerl343_v1.0.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vMerl343_v1.0.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0419	Vitis vinifera	VITVvi_vMerlFPS15_v1.1		GrapeGenomics	grapegenomics:VITVvi_vMerlFPS15_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vMerlFPS15_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0420	Vitis vinifera	VITVvi_vMgal_v1.0.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vMgal_v1.0.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vMgal_v1.0.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0421	Vitis vinifera	VITVvi_vNebbCVT71		GrapeGenomics	grapegenomics:VITVvi_vNebbCVT71		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vNebbCVT71，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0422	Vitis vinifera	VITVvi_vPinNoir123_v1.0		GrapeGenomics	grapegenomics:VITVvi_vPinNoir123_v1.0		否		否	否	目录无序列；缺统计			目录无序列：sequence_status=dir_without_fasta；无权威记录：编号为 grapegenomics:VITVvi_vPinNoir123_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0423	Vitis vinifera	VITVvi_vPinNoirENTAV115_vH		GrapeGenomics	grapegenomics:VITVvi_vPinNoirENTAV115_vH		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vPinNoirENTAV115_vH，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0424	Vitis vinifera	VITVvi_vPixieFPS01_v1.0		GrapeGenomics	grapegenomics:VITVvi_vPixieFPS01_v1.0		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vPixieFPS01_v1.0，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0425	Vitis vinifera	VITVvi_vRiesFPS24_v1.1.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vRiesFPS24_v1.1.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vRiesFPS24_v1.1.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0426	Vitis vinifera	VITVvi_vRiesFPS24_v1		GrapeGenomics	grapegenomics:VITVvi_vRiesFPS24_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vRiesFPS24_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0427	Vitis vinifera	VITVvi_vSauBlan01_v1		GrapeGenomics	grapegenomics:VITVvi_vSauBlan01_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vSauBlan01_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0428	Vitis vinifera	VITVvi_vSauBlan06_v1.0.pseudomolecules		GrapeGenomics	grapegenomics:VITVvi_vSauBlan06_v1.0.pseudomolecules	Chromosome	否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vSauBlan06_v1.0.pseudomolecules，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0429	Vitis vinifera	VvSemFPS03_v1		GrapeGenomics	grapegenomics:VvSemFPS03_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VvSemFPS03_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0430	Vitis vinifera	VITVvi_vZin03_v1.1		GrapeGenomics	grapegenomics:VITVvi_vZin03_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_vZin03_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0431	Vitis vinifera	VvZin03_v1		GrapeGenomics	grapegenomics:VvZin03_v1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VvZin03_v1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0463	Vitis vinifera	MF_hap1	hap1	Zenodo	zenodo:12671741:MF_hap1	Chromosome	是		是	否	缺统计			无权威记录：编号为 zenodo:12671741:MF_hap1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0464	Vitis vinifera	MF_hap2	hap2	Zenodo	zenodo:12671741:MF_hap2	Chromosome	是		是	否	缺统计			无权威记录：编号为 zenodo:12671741:MF_hap2，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0001	Vitis vinifera	BM		t2tseedless		mitochondrion			否	否	文件过小；无编号；缺统计			无编号：accession 为空/NA；文件过小：fasta 816,571 B，可能是叶绿体/线粒体/残缺；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0002	Vitis vinifera	BM		t2tseedless		plastid			否	否	文件过小；无编号；缺统计			无编号：accession 为空/NA；文件过小：fasta 160,946 B，可能是叶绿体/线粒体/残缺；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0003	Vitis vinifera	BM		t2tseedless		plastid			否	否	文件过小；无编号；缺统计			无编号：accession 为空/NA；文件过小：fasta 160,946 B，可能是叶绿体/线粒体/残缺；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0004	Vitis vinifera	BM	hap1	t2tseedless					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041270475.2，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0005	Vitis vinifera	BM	hap2	t2tseedless					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041228735.2，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0006	Vitis vinifera	TS		t2tseedless		mitochondrion			否	否	文件过小；无编号；缺统计			无编号：accession 为空/NA；文件过小：fasta 816,574 B，可能是叶绿体/线粒体/残缺；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0007	Vitis vinifera	TS		t2tseedless		plastid			否	否	文件过小；无编号；缺统计			无编号：accession 为空/NA；文件过小：fasta 160,928 B，可能是叶绿体/线粒体/残缺；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0008	Vitis vinifera	TS		t2tseedless		plastid			否	否	文件过小；无编号；缺统计			无编号：accession 为空/NA；文件过小：fasta 160,928 B，可能是叶绿体/线粒体/残缺；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0009	Vitis vinifera	TS	hap1	t2tseedless					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041228615.2，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0010	Vitis vinifera	TS	hap2	t2tseedless					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041228415.2，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0094	Vitis vinifera ssp. sylvestris	Vvs	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0095	Vitis vinifera ssp. sylvestris	Vvs	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0096	Vitis vinifera ssp. sylvestris	Vvs	primary	10_final_fa					否	否	单倍型写法；无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0432	Vitis vinifera subsp. sylvestris	VITVvi_sDVIT3351.27_v1.1		GrapeGenomics	grapegenomics:VITVvi_sDVIT3351.27_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_sDVIT3351.27_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0433	Vitis vinifera subsp. sylvestris	VITVvi_sDVIT3603.07_v1.1		GrapeGenomics	grapegenomics:VITVvi_sDVIT3603.07_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_sDVIT3603.07_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0434	Vitis vinifera subsp. sylvestris	VITVvi_sDVIT3603.16_v1.1		GrapeGenomics	grapegenomics:VITVvi_sDVIT3603.16_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_sDVIT3603.16_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0435	Vitis vinifera subsp. sylvestris	VITVvi_sO34-16_v1.1		GrapeGenomics	grapegenomics:VITVvi_sO34-16_v1.1		否		是	是	缺统计			无权威记录：编号为 grapegenomics:VITVvi_sO34-16_v1.1，不是 NCBI（GCA/GCF）或 GWH 官方编号，无法按权威记录核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0093	Vitis vinifera subsp. vinifera	Vvpn	primary	10_final_fa					否	否	单倍型写法；无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0102	Vitis vinifera x Vitis amurensis	V058	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_045838565.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0103	Vitis vinifera x Vitis amurensis	V058	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_045838555.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0032	Vitis vinifera x Vitis amurensis	V058.hap1_v1.0	hap1	GCA	GCA_045838565.1	Chromosome	否	514.67	否	否	目录无序列	current	514.67	目录无序列：sequence_status=dir_without_fasta
+V0210	Vitis vinifera x Vitis amurensis	V058.hap2_v1.0	hap2	GCA	GCA_045838555.1	Chromosome	否	497.94	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	497.94	文件名与编号不符：fasta 是 GWH，accession 是 GCA_045838555.1；GWH未查到：GWHFHBN00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHBN00000000 ↔ GCA_045838555.1：未查到（GWH 记录不可得）
+P0196	Vitis vinifera x Vitis labrusca	SMT2T	hap1	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041294745.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0197	Vitis vinifera x Vitis labrusca	SMT2T	hap2	2024zhouNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_041294725.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0007	Vitis vinifera x Vitis labrusca	SMT2T_hap1	hap1	GCA	GCA_041294745.1	Complete Genome	是	486.49	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	486.49	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041294745.1；GWH未查到：GWHEUTW00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTW00000000 ↔ GCA_041294745.1：未查到（GWH 记录不可得）
+V0070	Vitis vinifera x Vitis labrusca	SMT2T_hap2	hap2	GCA	GCA_041294725.1	Complete Genome	是	486.34	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	486.34	文件名与编号不符：fasta 是 GWH，accession 是 GCA_041294725.1；GWH未查到：GWHEUTX00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHEUTX00000000 ↔ GCA_041294725.1：未查到（GWH 记录不可得）
+O0097	Vitis vulpina	Vvulp	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0098	Vitis vulpina	Vvulp	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0099	Vitis wilsoniae	Vwils	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0100	Vitis wilsoniae	Vwils	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0134	Vitis wilsoniae	V079	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589775.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0135	Vitis wilsoniae	V079	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044589755.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0029	Vitis wilsoniae	V078		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260755.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0024	Vitis wilsoniae	V079.hap2_v1.0	hap2	GCA	GCA_044589755.1	Chromosome	否	527.58	否	否	目录无序列	current	527.58	目录无序列：sequence_status=dir_without_fasta
+V0189	Vitis wilsoniae	V079.hap1_v1.0	hap1	GCA	GCA_044589775.1	Chromosome	否	526.73	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	526.73	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044589775.1；GWH未查到：GWHFHEX00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHEX00000000 ↔ GCA_044589775.1：未查到（GWH 记录不可得）
+O0101	Vitis wuhanensis	Vwuha	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0102	Vitis wuhanensis	Vwuha	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0103	Vitis wuhanensis	Vwuha	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0066	Vitis wuhanensis	V030	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591395.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0067	Vitis wuhanensis	V030	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591325.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0068	Vitis wuhanensis	V031	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591335.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0069	Vitis wuhanensis	V031	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044591315.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0016	Vitis wuhanensis	V011		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260625.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0348	Vitis wuhanensis	V030.hap2	hap2	GWH	GWHFHAV00000000.1	Chromosome	否	537.47	否	否	GWH未查到			GWH未查到：GWHFHAV00000000 在 GWH public API 返回空记录
+V0349	Vitis wuhanensis	V031.hap2	hap2	GWH	GWHFHAW00000000.1	Chromosome	否	518.42	否	否	GWH未查到			GWH未查到：GWHFHAW00000000 在 GWH public API 返回空记录
+V0376	Vitis wuhanensis	V030.hap1	hap1	GWH	GWHFHDP00000000.1	Chromosome	否	529.58	否	否	GWH未查到			GWH未查到：GWHFHDP00000000 在 GWH public API 返回空记录
+V0377	Vitis wuhanensis	V031.hap1	hap1	GWH	GWHFHDQ00000000.1	Chromosome	否	531.47	否	否	GWH未查到			GWH未查到：GWHFHDQ00000000 在 GWH public API 返回空记录
+P0028	Vitis x champinii	V047		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260735.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0104	Vitis yeshanesis	Vyesh	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0105	Vitis yeshanesis	Vyesh	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0106	Vitis yunnanensis	Vyunn	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0107	Vitis yunnanensis	Vyunn	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0038	Vitis yunnanensis	V005	hap1	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592585.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0039	Vitis yunnanensis	V005	hap2	2024yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_044592545.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+P0015	Vitis yunnanensis	V004		2025yeNG					是	否	无编号；无编号-有候选；缺统计			无编号：accession 为空/NA；无编号-有候选：按组装名+单倍型匹配到 GCA_965260565.1，需序列核对；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+V0185	Vitis yunnanensis	V005.hap2_v1.0	hap2	GCA	GCA_044592545.1	Chromosome	否	522.5700000000001	否	否	GWH↔GC对应；GWH未查到；文件名与编号不符	current	522.5700000000001	文件名与编号不符：fasta 是 GWH，accession 是 GCA_044592545.1；GWH未查到：GWHFHAH00000000 在 GWH public API 返回空记录；GWH↔GC对应：GWHFHAH00000000 ↔ GCA_044592545.1：未查到（GWH 记录不可得）
+V0188	Vitis yunnanensis	V005.hap1_v1.0	hap1	GCA	GCA_044592585.1	Chromosome	否	518.4400000000001	否	否	目录无序列	current	518.4400000000001	目录无序列：sequence_status=dir_without_fasta
+V0367	Vitis yunnanensis	V005.hap1	hap1	GWH	GWHFHDB00000000.1	Chromosome	否	518.51	否	否	GWH未查到			GWH未查到：GWHFHDB00000000 在 GWH public API 返回空记录
+O0026	Vitis × champinii	Vcham	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0027	Vitis × champinii	Vcham	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0075	Vitis. quinquangularis	Vquin	hap1	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补
+O0076	Vitis. quinquangularis	Vquin	hap2	10_final_fa					否	否	无编号；缺统计			无编号：accession 为空/NA；体积缺失：原表「总长Mb」为空，且无 NCBI/GWH 总长可补

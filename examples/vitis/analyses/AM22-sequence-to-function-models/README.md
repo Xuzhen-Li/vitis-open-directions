@@ -35,3 +35,4 @@ Held-out performance tables; per-variant predicted effects
 ## Used by projects
 
 - [11. Sequence-to-expression models and plant foundation models evaluated on grape](../../projects/11-sequence-to-function-models/)
+- [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)

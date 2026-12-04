@@ -28,6 +28,7 @@ How the projects are split from shared data and analysis modules. A filled cell 
 | [20](projects/20-ancient-seeds-on-graph/) |  | ● |  |  |  |  |  |  |  | ● |  | ● |  | ● |  |  |  |  |  |  |  |  |
 | [21](projects/21-gwas-meta-and-cross-ancestry-prediction/) | ● | ● |  |  |  |  |  |  |  | ● |  | ● |  |  |  |  |  |  |  |  |  | ● |
 | [22](projects/22-sex-region-population-level/) | ● |  |  |  |  |  |  |  | ● | ● |  |  |  |  |  |  |  |  |  | ● |  |  |
+| [27](projects/27-model-based-te-and-tandem-repeats/) | ● | ● | ● |  | ● |  |  | ● |  |  |  |  |  |  | ● | ● |  |  |  |  |  |  |
 
 ## Analysis modules
 
@@ -55,6 +56,7 @@ How the projects are split from shared data and analysis modules. A filled cell 
 | [20](projects/20-ancient-seeds-on-graph/) | ● |  |  |  |  |  | ● |  |  |  |  |  | ● |  |  |  | ● |  |  |  |  |  |  |  |  |  |
 | [21](projects/21-gwas-meta-and-cross-ancestry-prediction/) |  |  | ● | ● |  |  | ● |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ● |  |  |
 | [22](projects/22-sex-region-population-level/) | ● |  | ● |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ● |  |
+| [27](projects/27-model-based-te-and-tandem-repeats/) | ● |  |  |  | ● | ● |  |  |  | ● |  |  |  |  | ● |  |  |  | ● |  |  | ● |  |  |  |  |
 
 ## Papers
 
@@ -96,6 +98,8 @@ Each project splits into one or more papers. Papers share the project's modules.
 | U2 | [21](projects/21-gwas-meta-and-cross-ancestry-prediction/) | Cross-ancestry genomic prediction in grape | paper |
 | U3 | [21](projects/21-gwas-meta-and-cross-ancestry-prediction/) | An SV marker panel from graph genotypes | data note |
 | V1 | [22](projects/22-sex-region-population-level/) | Population diversity and genealogy of grape sex-region haplotypes | short paper |
+| W1 | [27](projects/27-model-based-te-and-tandem-repeats/) | Model-based evolutionary analysis of transposable elements and tandem repeats across 157 Vitaceae genomes | main paper |
+| W2 | [27](projects/27-model-based-te-and-tandem-repeats/) | Centromeric satellite, higher-order repeat, and paleocentromere turnover across Vitaceae | optional companion paper |
 
 Module names: [DS01](data/DS01-pn40024-references/) PN40024 references: PN_T2T (v5), PN40024.v4 and 12X; [DS02](data/DS02-grapepan-v1/) Grapepan v1.0: T2T haplotypes, graphs and a 466-accession resequencing panel; [DS03](data/DS03-vitis-super-pangenome-72/) Vitis super-pangenome: 72 haplotype-resolved accessions; [DS04](data/DS04-na-vitis-super-pangenome/) North American Vitis super-pangenome and wild resequencing; [DS05](data/DS05-vitaceae-family-genomes/) Vitaceae family chromosome-level genomes; [DS06](data/DS06-vitis-amurensis-pangenome/) Vitis amurensis haplotype assemblies and 330-sample resequencing; [DS07](data/DS07-cultivated-16-pangenome/) Cultivated grapevine pangenome (16 cultivars, Plastivigne); [DS08](data/DS08-muscadinia-genomes/) Muscadinia rotundifolia assemblies and reads; [DS09](data/DS09-sex-locus-haplotypes/) Sex-determination region haplotypes and reads; [DS10](data/DS10-reseq-472-vitis/) Resequencing of 472 Vitis accessions (and the 2017 domestication panel); [DS11](data/DS11-reseq-3525-dong2023/) Resequencing of 3,525 grapevine accessions (Dong et al. 2023); [DS12](data/DS12-reseq-204-magris2021/) Resequencing of 204 V. vinifera accessions (Magris et al. 2021); [DS13](data/DS13-clone-somatic-variation/) Clone resequencing across cultivars (Zinfandel, Chardonnay, Pinot noir, Malbec, Merlot and others); [DS14](data/DS14-ancient-grape-seeds/) Archaeological grape seed sequencing; [DS15](data/DS15-rnaseq-public-vitis/) Public Vitis RNA-seq and the expression atlas; [DS16](data/DS16-vitaceae-assembly-index/) Index of all Vitaceae assemblies in NCBI; [DS17](data/DS17-angiosperm-near-complete-assemblies/) Near-complete angiosperm assemblies (comparison set); [DS18](data/DS18-methylome-and-trio/) Public grape methylomes and a phased Cabernet Sauvignon trio; [DS19](data/DS19-wild-vitis-extra-panels/) Extra wild Vitis panels (V. riparia, V. californica, 40 Vitis species); [DS20](data/DS20-small-rna-public/) Public grape small-RNA data; [DS21](data/DS21-other-crop-population-genomes/) Population genomes of other domesticated plants (comparison set); [DS22](data/DS22-phenotypes-and-gwas-summaries/) Public grape phenotypes, GWAS summary statistics and variant call sets.
 

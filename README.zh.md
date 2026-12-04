@@ -10,7 +10,7 @@
 |---|---|---|
 | [framework/](framework/) | 六维方法（[GAP_FRAMEWORK.zh.md](framework/GAP_FRAMEWORK.zh.md)）、打分细则（[EVALUATION_RUBRIC.zh.md](framework/EVALUATION_RUBRIC.zh.md)）和迁移到其他物种的步骤（[SPECIES_TRANSFER_GUIDE.zh.md](framework/SPECIES_TRANSFER_GUIDE.zh.md)），中英文各一份 | 新增 |
 | [templates/](templates/) | 空白模板：预注册、证据日志、数据准备、集群作业、缺口审计、物种数据盘点表 | `docs/`（前四个） |
-| [examples/vitis/](examples/vitis/) | 葡萄范例：数据集、分析步骤、26 个项目、索引、排序、默认值、未收入清单和核查，以及项目到六个维度的映射；从 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 开始 | `data/`、`analyses/`、`projects/`、`docs/`、`CHECK.md` |
+| [examples/vitis/](examples/vitis/) | 葡萄范例：数据集、分析步骤、27 个项目、索引、排序、默认值、未收入清单和核查，以及项目到六个维度的映射；从 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 开始 | `data/`、`analyses/`、`projects/`、`docs/`、`CHECK.md` |
 
 旧页面正文里的纯文本路径（例如 `docs/RANKING.md`、`data/DOWNLOADS.md`）指原来的目录结构：`data/`、`analyses/`、`projects/` 现在在 `examples/vitis/` 下；`CHECK.md` 和 `docs/` 里的葡萄页面在 `examples/vitis/`；`docs/PREREGISTRATION.md`、`docs/EVIDENCE_LOG_TEMPLATE.md`、`docs/DATA_PREP.md`、`docs/HPC_JOBS.md` 在 `templates/`。链接都已更新。
 
@@ -73,6 +73,7 @@
 | 24 | [葡萄的系谱与连锁不平衡重组图谱](examples/vitis/projects/24-recombination-maps/STATUS.md) | [待确认] | [待确认] | 续做 |
 | 25 | [转座子注释方法、文库整理与自动化](examples/vitis/projects/25-te-annotation-methods/STATUS.md) | [待确认] | [待确认] | 续做 |
 | 26 | [葡萄线粒体基因组、核内线粒体插入与异质](examples/vitis/projects/26-mitochondrial-genomes/STATUS.md) | [待确认] | [待确认] | 新 |
+| 27 | [基于模型的葡萄科参考基因组转座元件与串联重复序列演化分析](examples/vitis/projects/27-model-based-te-and-tandem-repeats/STATUS.md) | [待确认] | [待确认] | 新 |
 
 ## 范围
 
@@ -87,3 +88,5 @@
 **第一次来？** 各项目现状、建议的重启顺序和工作规则见 [START_HERE.zh.md](START_HERE.zh.md)。[English](START_HERE.md)
 
 状态补记，2026-11-21（UTC+8）：新增项目 23 至 26（只写到方法层面），已列入上表。它们涉及亲子检验、重组图谱、TE 注释方法和线粒体基因组，即上面范围一节说的在别处处理的内容；见 [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md)（英文）。待定事项的默认选项见 [examples/vitis/DEFAULTS.md](examples/vitis/DEFAULTS.md)（英文）。各项目现状见 [START_HERE.zh.md](START_HERE.zh.md)，截至 2026-11-21。排序页的分数没有变，也没有给项目 23 至 26 打分。
+
+状态补记，2026-12-04（UTC+8）：新增项目 27（基于模型的葡萄科转座元件与串联重复），有方案和 STATUS，已列入上表。排序页没有给它打分。
