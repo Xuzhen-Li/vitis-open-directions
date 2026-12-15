@@ -40,3 +40,4 @@ per-haplotype tables of telomere, satellite and rDNA arrays
 - [01. Telomeres and interstitial telomeric repeats across near-complete grape haplotypes](../../projects/01-telomere-and-interstitial-telomeric-repeats/)
 - [02. 45S and 5S rDNA arrays in near-complete grape assemblies](../../projects/02-rdna-arrays/)
 - [18. Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](../../projects/18-vitis-muscadinia-centromeres/)
+- [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)

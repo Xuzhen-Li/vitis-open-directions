@@ -20,7 +20,7 @@ Grape case study: a retrotransposon insertion in VvmybA1 is associated with loss
 
 **How this project differs**
 
-This is a methods survey article, not an analysis. It does not produce a new TE library or insertion catalogue; project 14 remains the public-data analysis of insertion polymorphisms.
+The current plan is the scope update of 2026-11-26 below, not the earlier survey-only wording. That update releases a versioned recommended grape TE library from the TE_Bench case study. This project does not produce an insertion-polymorphism catalogue; project 14 remains that analysis.
 
 ## Question
 
@@ -83,6 +83,7 @@ The TE annotation file of PN_T2T is in Zenodo 7751391 (DS01). The main input is 
 
 - The article gives a map of methods and the evidence behind them; it makes no new performance claims.
 - Table 3 shows how grape annotations were made and deposited; gaps (for example missing libraries) are reported as observations, not as errors of the source projects.
+- Where this section differs from the scope update of 2026-11-26, that update applies: the current plan releases a versioned recommended grape TE library and reports TE_Bench recall and precision on public grape assemblies. It still does not produce an insertion-polymorphism catalogue.
 
 ## Paper design and split
 

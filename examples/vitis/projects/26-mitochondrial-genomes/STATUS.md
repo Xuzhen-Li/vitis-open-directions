@@ -11,7 +11,7 @@ No analysis has been run for this project in this repository. The grapevine-plas
 ## Proposed starting design (to be fixed in a preregistration)
 
 - Plant mitochondrial genomes often hold large repeats that recombine, so one circular sequence may not describe the molecules in a cell. The design must keep assembly graphs and alternative configurations, not only one circle.
-- Candidate question set: (a) a catalogue of complete mitochondrial genomes across Vitis and Muscadinia from public long reads; (b) NUMT and plastid-to-mitochondrion transfer masks on PN_T2T, so organelle-derived sequence does not contaminate nuclear variant calls; (c) a maternal phylogeny from the organelle sequences; (d) heteroplasmy, only after (a) to (b) work. Which of these is the project is [to confirm].
+- Current question set, aligned with the README scope update of 2026-11-26: (a) a catalogue of complete mitochondrial assembly graphs across Vitis and Muscadinia from public long reads; (b) NUMT and NUPT masks on PN_T2T, so organelle-derived sequence does not contaminate nuclear variant calls; (d) heteroplasmy, only after (a) and (b). Option (c), a maternal phylogeny from organelle sequences, is out of scope. Which of (a), (b) and (d) is primary is [to confirm].
 - Positive control: the RefSeq grape mitochondrial genome NC_012119.1 (Vitis vinifera mitochondrion, complete genome, 773,279 bp; NCBI record read 2026-11-21).
 - Candidate assembly tools with published papers: Oatk, PMAT, and Flye with graph inspection. Which are installable on the compute site is [to confirm].
 
@@ -25,7 +25,7 @@ No analysis has been run for this project in this repository. The grapevine-plas
 
 ## Open items
 
-- The question that defines the project, among (a) to (d) above [to confirm].
+- The question that defines the project, among (a), (b) and (d) above. Option (c), a maternal phylogeny, is out of scope [to confirm].
 - The software list and versions [to confirm].
 - Whether mitochondrial sequences travel with the public PN_T2T or pangenome deposits already in DS01 to DS03 [to confirm].
 - How this project should share methods with the grapevine-plastid catalogue [to confirm].
@@ -70,7 +70,7 @@ Whether each of these deposits holds reads that cover the mitochondrial genome i
 | 1 | [AM01](../../analyses/AM01-download-and-verify/) Download public organelle and nuclear references and reads | ncbi-datasets-cli, sra-tools, ENA FTP |
 | 2 | Organelle assembly and graph inspection, only after the preregistration | Oatk, PMAT or Flye; tools to pin [to confirm] |
 | 3 | NUMT and NUPT screening on PN_T2T, if that question is locked | BLAST-type search and read depth; tools to pin [to confirm] |
-| 4 | [AM23](../../analyses/AM23-cross-crop-convergence/) Shared tree tools for a maternal phylogeny, if locked | MAFFT, IQ-TREE |
+| 4 | Heteroplasmy calls, only after (a) and (b). A maternal phylogeny (former option c) is out of scope | tools to pin [to confirm] |
 
 ## Before any run
 
@@ -82,4 +82,4 @@ Whether each of these deposits holds reads that cover the mitochondrial genome i
 
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
-Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: downgraded until its core question is fixed [to confirm]. This project has a STATUS page only, with no README and no F/N/E score; whether to add them is [to confirm]. Read it together with [METHOD_LINES.md](../../METHOD_LINES.md). This is a proposal, not a decision: nothing in RANKING.md changes and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: downgraded until its core question is fixed [to confirm]. Correction, 2026-12-15: the README exists. Its scope update of 2026-11-26 dropped option (c), a maternal phylogeny. The current scope is (a) mitochondrial assembly graphs, (b) NUMT and NUPT masks, and (d) heteroplasmy only after (a) and (b). There is still no F/N/E score; whether to add one is [to confirm]. Read it together with [METHOD_LINES.md](../../METHOD_LINES.md). This is a proposal, not a decision: nothing in RANKING.md changes and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).

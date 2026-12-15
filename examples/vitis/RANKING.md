@@ -1,5 +1,17 @@
 # Ranking
 
+## 2026-12-15 现状对照注记（按各项目 STATUS 核对）
+
+The score table below is the freeze of 2026-11-14 and is not revised here. A high frozen score is not a signal to start. Read the project STATUS page first. Checked against those STATUS pages on 2026-12-15 (UTC+8):
+
+- **01** Telomeres. An earlier scan was closed as descriptive because the decoy-motif negative control did not pass, and some thresholds were changed after results had been seen. Nothing from that run is confirmatory. Restart only as a new study.
+- **10** Ancestral recombination graphs. The simulation calibration did not pass, and a later calibration rule was set after that result was seen. This is a completed failure of direct dating, not a risk that might fail later. Real-data dates from that later rule were not found. The methods-paper fallback is the path unless a new preregistered calibration passes.
+- **07** Stilbene and aroma families. The STS permutation test did not meet its pre-set threshold and stays exploratory. The aroma (CCD/LOX) draft is paused, and its power simulation was not run.
+- **18** Centromeres. Paused. TRASH was never installed successfully, and the CENH3 ChIP-seq download and alignment check are not finished. No satellite result exists.
+- **02** rDNA arrays. Matched long reads are missing for most assemblies, so the main test was narrowed and the pilot never ran. FISH site-count controls exist only for species that have them in the Plant rDNA database, which is too few for the planned site-recall comparison.
+
+Projects 23 to 27 are not in the frozen score table. They have README and STATUS pages and are not scored.
+
 Scores were frozen on 2026-11-14 (UTC+8). Each project is scored 1–3 on three axes and ranked by the **sum** F + N + E (not the product). Any later change is recorded in the adjustment register at the end of this page with the date, the old and new values, the reason, and whether any results had been seen.
 
 - **Feasibility (F)**: can it be done with public data now? 3 = all inputs are public and their accessions were checked in the archive APIs; 2 = inputs are public, but some require manual curation, are only partly suitable (for example gapped assemblies, or calibration data from one cultivar), or carry unverified accessions; 1 = depends on data that may not be public (phenotypes, recorded sex, documented dates). F is scored on the project's main paper; data needed only by a follow-up paper are stated in that project's paper split (for example, the rate paper of project 13 requires documented clone dates).
@@ -41,7 +53,7 @@ Scores were set by one integrator from the literature checks and then compared w
 | 21 | [Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers](projects/21-gwas-meta-and-cross-ancestry-prediction/) | 1 | 2 | 2 | 5 | Medium | 21 | The gaps hold in the literature checks, but whether phenotypes and summary statistics are public is unknown, so an inventory comes first. |
 | 22 | [Population-level evolution of the sex-determining region (demoted)](projects/22-sex-region-population-level/) | 1 | 1 | 2 | 4 | Medium | 22 | Demoted: the cross-genus comparison is done; what remains needs reliable sex records in wild panels, or new experiments. |
 
-The order follows the total score rather than the tier. Two Quick projects lead; the third Quick project (09) ranks after the Medium projects with the same total because its novelty is low. The one direction confirmed as not done in grape at all (project 10, ARGs for hundreds of samples) has E = 1 because calibration under clonal propagation may fail; it carries a methods-paper fallback.
+The order follows the total score rather than the tier. Two Quick projects lead; the third Quick project (09) ranks after the Medium projects with the same total because its novelty is low. The one direction confirmed as not done in grape at all (project 10, ARGs for hundreds of samples) has E = 1 because calibration under clonal propagation was scored as a high-risk step. The 2026-12-15 status note records that the simulation calibration has already failed; the methods-paper fallback remains.
 
 ## Independent re-scoring
 

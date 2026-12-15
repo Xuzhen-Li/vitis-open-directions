@@ -60,3 +60,4 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 - [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
 - [20. Archaeological grape seeds: graph mapping and low-coverage imputation](../../projects/20-ancient-seeds-on-graph/)
 - [21. Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers](../../projects/21-gwas-meta-and-cross-ancestry-prediction/)
+- [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)

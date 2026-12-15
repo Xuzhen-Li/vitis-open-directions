@@ -224,3 +224,10 @@ NGDC accessions (PRJCA*, CRA*) are rendered by JavaScript and were not read [待
 - After the move, every relative link in every Markdown file of the repository was resolved against the files in the repository: 1,929 relative links in 127 Markdown files, 0 broken. Anchors after # were not checked.
 - A full rerun of sections 1 to 8 on the new layout, covering projects 01 to 26, DS01 to DS23 and all DOIs, is [to confirm].
 - ITS in these pages means interstitial telomeric repeats, not the transcribed spacers ITS1 and ITS2 of the rDNA unit.
+
+## 11. Review addendum, 2026-12-15 (UTC+8)
+
+- The public-text screen in section 7 searched Markdown files only. From this date the same class of screen covers every `.md` and every `.tsv` in the repository.
+- 107 non-public local catalogue rows were removed from the project 27 dropped-assembly table. The table is now [`examples/vitis/projects/27-model-based-te-and-tandem-repeats/data/genomes/catalogue_dropped_512_reasons.tsv`](projects/27-model-based-te-and-tandem-repeats/data/genomes/catalogue_dropped_512_reasons.tsv): 512 public dropped rows. The public initial screen is 669 = 157 kept + 512 dropped. A search of the whole repository, including `.md` and `.tsv`, for the internal names, hosts and local path fragments used in that screen returned 0 hits.
+- Sections 1 to 6 and 8 were not rerun. The DOI set was not re-scanned on 2026-12-15. The 2026-11-14 DOI table and the note in section 10 still stand: this file does not show that later DOI strings resolve.
+- [INDEX.md](INDEX.md) now has rows for projects 23 to 26 and a DS23 column. Whether every project-to-module link still matches every module back-link is [to confirm]; that equality check was not repeated.

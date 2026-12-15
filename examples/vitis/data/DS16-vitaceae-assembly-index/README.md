@@ -34,3 +34,4 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 
 - [01. Telomeres and interstitial telomeric repeats across near-complete grape haplotypes](../../projects/01-telomere-and-interstitial-telomeric-repeats/)
 - [02. 45S and 5S rDNA arrays in near-complete grape assemblies](../../projects/02-rdna-arrays/)
+- [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)

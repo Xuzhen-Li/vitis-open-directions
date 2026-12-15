@@ -43,7 +43,7 @@
 - **缺口是不是真的。** 核查已有研究是否局限于线性参考（存在参考偏倚），或只做了一个野生或栽培类群。
 - **值不值得做。** 看方法升级（线性参考到图参考、单样本到群体分型）能不能改变生物学结论，例如区分有性遗传的半合子 SV 和克隆繁殖期间新出现的半合子 SV；只换工具不够。
 - **公开数据够不够。** 检查有没有用于断点验证的长读长、用于极化的合适外群、能区分遗传与新发变异的家系三联体，以及关键工具能否在集群上安装。
-- **葡萄范例：** 项目 [03](../examples/vitis/projects/03-endogenous-florendoviruses/)、[13](../examples/vitis/projects/13-somatic-mutation-spectra-across-cultivars/)、[14](../examples/vitis/projects/14-te-insertion-polymorphisms-cultivated/)、[16](../examples/vitis/projects/16-graph-sv-load/)、[17](../examples/vitis/projects/17-large-inversions-in-populations/)、[25](../examples/vitis/projects/25-te-annotation-methods/STATUS.md)。
+- **葡萄范例：** 项目 [03](../examples/vitis/projects/03-endogenous-florendoviruses/)、[13](../examples/vitis/projects/13-somatic-mutation-spectra-across-cultivars/)、[14](../examples/vitis/projects/14-te-insertion-polymorphisms-cultivated/)、[16](../examples/vitis/projects/16-graph-sv-load/)、[17](../examples/vitis/projects/17-large-inversions-in-populations/)、[25](../examples/vitis/projects/25-te-annotation-methods/STATUS.md)、[27](../examples/vitis/projects/27-model-based-te-and-tandem-repeats/STATUS.md)。
 
 ## 4. 群体演化、驯化与繁殖系统
 

@@ -8,6 +8,8 @@ A writing plan for a methods-centred survey of transposable-element (TE) annotat
 
 The literature list and chapter plan exist outside this repository. No manuscript has been added here, and no unpublished annotation or insertion-polymorphism results are included. This page records the method-level plan so the line is visible next to the analysis projects.
 
+Note, 2026-12-15 (UTC+8): a README now exists beside this STATUS page. Where the README sections disagree, the scope update of 2026-11-26 applies. The current plan releases a versioned recommended grape TE library from the TE_Bench case study. It does not produce an insertion-polymorphism catalogue; that remains project 14.
+
 ## Design settled earlier (reference only; lock the outline before drafting text)
 
 - Scope: homology search and reference libraries; de novo discovery; structure-based detectors; combined pipelines; manual curation and its automation; machine-learning classification; classification systems; benchmarks; long-read, T2T and pangenome annotation. Years 1990s-2026, with emphasis after 2019.
@@ -78,4 +80,4 @@ All entries below were opened as Crossref records on 2026-11-21 (abstract level;
 
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
-Dimension 3 (variation and mobile elements). Proposed on 2026-11-21: beside project 14 as the methods survey; no second insertion library. This project has a STATUS page only, with no README and no F/N/E score; whether to add them is [to confirm]. Read it together with [METHOD_LINES.md](../../METHOD_LINES.md). This is a proposal, not a decision: nothing in RANKING.md changes and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+Dimension 3 (variation and mobile elements). Proposed on 2026-11-21: beside project 14; no second insertion catalogue. Correction, 2026-12-15: the README exists. The current scope (README, 2026-11-26) releases a versioned recommended grape TE library and does not add an insertion-polymorphism catalogue. There is still no F/N/E score; whether to add one is [to confirm]. Read it together with [METHOD_LINES.md](../../METHOD_LINES.md). This is a proposal, not a decision: nothing in RANKING.md changes and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).

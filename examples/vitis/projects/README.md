@@ -30,3 +30,4 @@ One folder per project, ranked by public-data feasibility, novelty and effort (s
 | 24 | [Pedigree and linkage-disequilibrium recombination maps in grape](24-recombination-maps/STATUS.md) | [to confirm] | [to confirm] | continued |
 | 25 | [Transposable-element annotation methods, library curation and automation](25-te-annotation-methods/STATUS.md) | [to confirm] | [to confirm] | continued |
 | 26 | [Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy](26-mitochondrial-genomes/STATUS.md) | [to confirm] | [to confirm] | new |
+| 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](27-model-based-te-and-tandem-repeats/STATUS.md) | [to confirm] | [to confirm] | new |
