@@ -1,5 +1,7 @@
 # Status: Transposable-element annotation methods, library curation and automation
 
+> **Scope update (2026-12-16).** This project is before projects 27 and 14. The benchmark is the 18 existing T1 TE annotations. Coding-sequence masking uses CDS from the 205 paired gene annotations and has not been run. No new de novo annotation on the 249 primaries until the P2 library is frozen. Full rules: [README.md](README.md).
+
 **Status: Plan fixed** (as of 2026-11-21, UTC+8). Entry file: [START_HERE.md](../../../../START_HERE.md). Related public catalogue: [vitis-te](https://github.com/Xuzhen-Li/vitis-te). Related analysis project: [project 14](../14-te-insertion-polymorphisms-cultivated/STATUS.md).
 
 ## Where it stands

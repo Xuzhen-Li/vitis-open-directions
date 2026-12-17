@@ -10,7 +10,7 @@ Instead of presenting a static wish list of ideas, this repository defines a six
 |---|---|---|
 | [framework/](framework/) | The six-dimension method ([GAP_FRAMEWORK.md](framework/GAP_FRAMEWORK.md)), scoring rules ([EVALUATION_RUBRIC.md](framework/EVALUATION_RUBRIC.md)) and steps for another species ([SPECIES_TRANSFER_GUIDE.md](framework/SPECIES_TRANSFER_GUIDE.md)), in English and Chinese | new |
 | [templates/](templates/) | Blank templates: preregistration, evidence log, data preparation, cluster jobs, gap audit, species intake checklist | `docs/` (the first four) |
-| [examples/vitis/](examples/vitis/) | The grapevine example: datasets, analysis steps, 27 projects, index, ranking, defaults, not-kept list and checks, with a map of the projects onto the six dimensions; start with [examples/vitis/README.md](examples/vitis/README.md) | `data/`, `analyses/`, `projects/`, `docs/`, `CHECK.md` |
+| [examples/vitis/](examples/vitis/) | The grapevine example: datasets, analysis steps, 30 projects: 17 active/gated + 13 archived, index, ranking, defaults, not-kept list and checks, with a map of the projects onto the six dimensions; start with [examples/vitis/README.md](examples/vitis/README.md) | `data/`, `analyses/`, `projects/`, `docs/`, `CHECK.md` |
 
 Plain-text paths in older pages (for example `docs/RANKING.md` or `data/DOWNLOADS.md`) refer to the earlier layout: `data/`, `analyses/` and `projects/` are now under `examples/vitis/`; `CHECK.md` and the grapevine pages of `docs/` are in `examples/vitis/`; `docs/PREREGISTRATION.md`, `docs/EVIDENCE_LOG_TEMPLATE.md`, `docs/DATA_PREP.md` and `docs/HPC_JOBS.md` are in `templates/`. All links were updated.
 
@@ -74,6 +74,9 @@ Ranked by the sum of public-data feasibility, novelty, and effort scores (see do
 | 25 | [Transposable-element annotation methods, library curation and automation](examples/vitis/projects/25-te-annotation-methods/STATUS.md) | [to confirm] | [to confirm] | continued |
 | 26 | [Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy](examples/vitis/projects/26-mitochondrial-genomes/STATUS.md) | [to confirm] | [to confirm] | new |
 | 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](examples/vitis/projects/27-model-based-te-and-tandem-repeats/STATUS.md) | [to confirm] | [to confirm] | new |
+| 28 | [Inclusion rules and versioned panels for public high-quality Vitaceae genomes](examples/vitis/projects/28-hq-genome-inclusion-panels/) | Tier 0, not scored | 1 | new |
+| 29 | [Concordance of republished assemblies of the same grape genotype](examples/vitis/projects/29-assembly-republish-concordance/) | Tier 1, not scored | 1 | new |
+| 30 | [Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks](examples/vitis/projects/30-rootstock-resistance-haplotypes/) | Tier 1, not scored | 1 | new |
 
 ## Scope
 
@@ -90,3 +93,6 @@ Text and tables: [CC BY 4.0](LICENSE). Datasets keep the licences stated in each
 Status addendum, 2026-11-21 (UTC+8): projects 23 to 26 were added at method level and are listed in the table above. They cover parentage checks, recombination maps, TE annotation methods and mitochondrial genomes, which the Scope section above describes as handled elsewhere; see [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md). Defaults for open items: [examples/vitis/DEFAULTS.md](examples/vitis/DEFAULTS.md). Current status of every project: [START_HERE.md](START_HERE.md), as of 2026-11-21. Scores in the ranking page are unchanged and were not set for projects 23 to 26.
 
 Status addendum, 2026-12-04 (UTC+8): project 27 (model-based TE and tandem repeats across Vitaceae) was added with a plan and a STATUS page and is listed in the table above. It is not scored on the ranking page.
+
+
+Navigation update, 2026-12-16 (UTC+8): the working list is 30 projects: 17 active/gated + 13 archived. Current layers are in [examples/vitis/RANKING.md](examples/vitis/RANKING.md) and [examples/vitis/INDEX.md](examples/vitis/INDEX.md). The dimension table and the status snapshot above stay as history. Where they still say that a merge or a downgrade is waiting for confirmation, the 2026-12-16 ranking is the later decision.

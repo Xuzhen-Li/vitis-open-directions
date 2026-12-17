@@ -1,0 +1,81 @@
+# 30. Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks
+
+中文：葡萄杂交砧木已知抗性位点的单倍型结构目录
+
+Not scored (see [RANKING.md](../../RANKING.md); opened 2026-12-16, after the frozen scores) · Layer: Tier 1 priority line · Origin: new · Status: plan, 2026-12-16 · Progress: [STATUS.md](STATUS.md)
+
+## Gap
+
+Chromosome-level assemblies of grape hybrid rootstocks exist, and resistance loci have been published one gene or one cross at a time. A haplotype catalogue that keeps each hybrid combination as itself, and does not treat the combination as a species, was not the plan of [project 15](../15-graph-introgression/README.md). Project 15 (wild-to-cultivated graph introgression, and multi-species painting of hybrids) is archived. This folder continues only the part that the public assemblies can support: haplotype structure at loci already in the literature.
+
+## Question
+
+On chromosome-level assemblies of grape hybrid rootstocks, what is the haplotype structure of published phylloxera, disease and abiotic-stress loci? The unit is the haplotype, not the hybrid name treated as a species.
+
+## Scope (opened 2026-12-16)
+
+The input is the hybrid block of rule D in [project 28](../28-hq-genome-inclusion-panels/README.md): **73** chromosome-level hybrid assemblies (two Shine Muscat T1 assemblies and 71 T2 assemblies). **Forty-eight** of them have a gene annotation. Two other hybrid gene annotations in the wider inventory are not on these 73 assemblies and do not enter the catalogue. Sixteen combination names stay as written in the inventory. They are not collapsed into their parents.
+
+The pure-species panels do not absorb these 73 assemblies. That includes the 49-assembly panel of [project 05](../05-gene-pav-across-pangenomes/README.md), panel P4, and the 249-assembly primary set. Rootstock frequencies are not written as species frequencies.
+
+The first paper does not need short reads or other assays. It is haplotype structure on assemblies and annotations. Frequency, introgression painting and phenotype association stay closed. Those were the unstarted parts of project 15, and they are not restarted here.
+
+Shine Muscat contributes the only two T1 hybrid assemblies, and the only two hybrid TE annotations. Those two are a positive control for annotation, not evidence that every rootstock has a T2T assembly.
+
+## What this project delivers
+
+- A haplotype list of the 73 assemblies: combination name, quality tier, gene annotation present or absent, TE annotation present or absent (the two Shine Muscat assemblies).
+- A seed-locus table. A locus is included only if it is already published and its coordinates can be checked against that paper before work starts. This page does not pre-list locus names that have not been checked that way. A locus that cannot be checked does not enter the main table.
+- For each seed locus, presence, copy number and flanking synteny on the 48 annotated haplotypes. The 25 assemblies without a gene annotation are aligned at sequence level only, and that column is separate.
+- A background column for the same locus on the 49 pure-species assemblies of the balanced panel. That column is not mixed into a hybrid frequency.
+
+## Stop rules
+
+If fewer than three published loci can be placed on the assemblies after the coordinate check, the project stops at the haplotype list and is not written as a resistance catalogue. If contig N50 is missing across much of one combination, that combination moves to an appendix. The two Shine Muscat T1 assemblies are not generalised to the other rootstocks.
+
+## Paper design and split
+
+| Paper | Working title | Type |
+| --- | --- | --- |
+| Z1 | Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks | Resource catalogue |
+
+Resistance mechanism and phenotype are out of this paper. A future graph-introgression study would need its own preregistration. It does not grow out of this page. Suggested level, if submitted: a resource catalogue. No impact factor is stated here.
+
+## Data
+
+| Module | Dataset |
+| --- | --- |
+| [DS16](../../data/DS16-vitaceae-assembly-index/) | Public assembly index. The 73 hybrids are the rule D hybrid block, not a new download |
+
+## Analysis steps
+
+| Step | Work | Tools | Output |
+| --- | --- | --- | --- |
+| 1 | Lock the 73-assembly list and the “published and coordinate-checked” locus rule | Preregistration | Locked list |
+| 2 | Build the seed-locus table from papers opened one by one | Literature | Seed table, or a stop at the list |
+| 3 | On the 48 annotated haplotypes, record presence, copy number and flanking synteny | Synteny and gene-family search | Main table |
+| 4 | On the 25 unannotated haplotypes, record sequence-level alignment only | Alignment | Separate column |
+
+No step has been run.
+
+## Risks and how to handle them
+
+- Writing a hybrid combination into a species-frequency table shared with project 05. The 73 assemblies stay out of that table.
+- Filling the seed table with locus names that were not checked against a paper. Unchecked names stay off the main table.
+- Reading Shine Muscat’s T2T assemblies as the state of every rootstock. The quality tier is a column.
+
+## Rough estimates
+
+Not scored. Assemblies and annotations that pass rule D are already public. The first paper adds no short-read download.
+
+## Preregistration
+
+Fill in [`templates/PREREGISTRATION.md`](../../../../templates/PREREGISTRATION.md) before listing loci. The minimum of three coordinate-checked loci is the pass line for writing a catalogue rather than an inventory.
+
+## Continue on HPC
+
+No job is submitted with this plan.
+
+## References
+
+Locus papers are added to the seed table only after each paper has been opened. None are pre-listed here. The assembly rule is [project 28](../28-hq-genome-inclusion-panels/README.md). The archived introgression plan is [project 15](../15-graph-introgression/README.md).

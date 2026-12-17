@@ -4,6 +4,28 @@
 
 Rank 17 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged. This is a new study. The earlier chromosome 11 spanning-read test that failed its own check is not revived as a confirmatory result. The new preregistration rewrites the breakpoints and the decision table.
+
+Discovery and frequency are two layers. Discovery uses assemblies. Frequency uses public short reads.
+
+The discovery set inside rule D ([project 28](../28-hq-genome-inclusion-panels/README.md)) is **20** Eurasian cultivated T1 assemblies plus **101** East Asian wild T1/T2 assemblies, queried against PN40024 (`GCF_030704535.1`; [Shi et al. 2023](https://doi.org/10.1093/hr/uhad061)). PN40024 is not aligned to itself. The tool remains SyRI ([Goel et al. 2019](https://doi.org/10.1186/s13059-019-1911-0)). The design is not all-versus-all. Work starts with the P2 pilot of 12 assemblies. If gaps are called as inversions at a high rate, the discovery set does not grow to the 121. Full counts use only the republish-primary copy inside that discovery set. Alternate copies are used only to test whether a breakpoint flips when the same slot is republished, in the same table as [project 29](../29-assembly-republish-concordance/README.md).
+
+Left out of discovery: the five *sylvestris* assemblies, merged libraries larger than 900 MB, undetermined fragments, Noble, and the 21 North American wild T2 assemblies. North American frequencies also come from short reads. Those assemblies are mentioned only to say that coverage is limited.
+
+Frequencies hang on the short-read layer of [project 08](../08-harmonised-sample-panel/README.md): collapse clones, then genotype. The download order is:
+
+1. DS10, Liang et al. 2019 ([doi:10.1038/s41467-019-09135-8](https://doi.org/10.1038/s41467-019-09135-8)), `PRJNA393611`, 472 accessions in the paper, 476 runs and 2,101.7 GB in the ENA record. With it, Zhou et al. 2017 ([doi:10.1073/pnas.1709257114](https://doi.org/10.1073/pnas.1709257114)), `PRJNA388292`, 23 runs and 173.8 GB.
+2. An ENA filereport, deduplicated by sample name and BioSample. DS12 (Magris et al. 2021) keeps only whole-genome runs that are not already in DS10. DS02 (Liu et al. 2024, `PRJNA994294`; 324 runs and 1,154.2 GB in this project's record) is decided after that deduplication. The size of the overlap is still [待确认].
+3. DS11 (Dong et al. 2023) stays blocked and is not downloaded this round.
+
+*Sylvestris* frequencies inside those short reads may be reported. An individual with no short-read support is not assigned an inversion genotype. There is no chromosome-level *sylvestris* assembly in rule D.
+
+If the P2 pilot shows that low continuity or runs of N inflate the inversion count, discovery stops at the pilot. No frequency is called before the project 08 clone table exists. A breakpoint without a second T2T assembly or long-read support is a separate column, not a row under "confirmed inversions". A biological sentence waits until project 29 has stated the breakpoint floor.
+
+The assembly catalogue alone is a data note. With short-read frequencies and a test of suppressed recombination, the working targets are *Molecular Biology and Evolution*, *Genome Biology* and *Horticulture Research*. *Nature Communications* or *Molecular Plant* is written into a submission plan only when a few inversions also have a long-read or second-T2T breakpoint, a clear wild-versus-cultivated frequency split, and either overlap a published colour or sex locus or the suppression itself is the result. No GWAS is planned. Zhou et al. 2019 ([doi:10.1038/s41477-019-0507-8](https://doi.org/10.1038/s41477-019-0507-8)) already reported SV population genetics on a linear reference. This project adds assembly breakpoints plus short-read frequencies. No impact factor is stated here.
+
 ## Gap
 
 Large inversions were reported in single assemblies or within SV catalogues. A population-scale inversion atlas, with breakpoint validation and tests of suppressed recombination, was not found.

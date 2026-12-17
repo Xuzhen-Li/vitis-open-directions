@@ -2,6 +2,13 @@
 
 中文：葡萄线粒体基因组、核内线粒体插入与异质性
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Kept downgraded and closed. The defining question was never chosen among options (a), (b) and (d) on the STATUS page, and maternal phylogeny is already out of scope. Chloroplast work stays in the separate [grapevine-plastid](https://github.com/Xuzhen-Li/grapevine-plastid) repository.
+> Continued by: No successor project in this repository.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: new · Status: draft, 2026-11-25; the defining question is open · Progress: [STATUS.md](STATUS.md)
 
 ## Gap

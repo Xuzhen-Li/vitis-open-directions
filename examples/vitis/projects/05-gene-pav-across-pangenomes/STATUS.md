@@ -1,5 +1,7 @@
 # Status: Gene presence/absence across grape pangenomes under one pipeline
 
+> **Scope update (2026-12-16).** One paper with project 06, two sections. The main panel is the 49 rule D gene-annotation assemblies (the two T4 assemblies in the old 51 are out). The noise floor is project 29. No biological presence/absence percentage is reported before CDS extraction and the control gate. The restart has not been run. Full rules: [README.md](README.md).
+
 **Status: Plan fixed** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

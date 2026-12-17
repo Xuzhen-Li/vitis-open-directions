@@ -2,6 +2,13 @@
 
 中文：古葡萄种子：图参照比对与低覆盖填补
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Graph mapping and imputation of ancient seeds has left the main line. The project was not started, and coverage may sit below an analysable threshold.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 20 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

@@ -1,5 +1,12 @@
 # Status: Archaeological grape seeds: graph mapping and low-coverage imputation
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Graph mapping and imputation of ancient seeds has left the main line. The project was not started, and coverage may sit below an analysable threshold.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 **Status: Not started** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stopped

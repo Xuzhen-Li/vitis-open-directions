@@ -1,5 +1,7 @@
 # Status: Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point
 
+> **Scope update (2026-12-16).** Still paused. The gate is the N proportion in candidate centromere intervals of 13 muscadine T2 assemblies (12 in rule D, plus Noble) and two public Chardonnay CENH3 ChIP-seq runs. Until that gate passes, satellites stay candidates. Full rules: [README.md](README.md).
+
 **Status: Paused** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stopped

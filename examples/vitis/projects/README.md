@@ -31,3 +31,8 @@ One folder per project, ranked by public-data feasibility, novelty and effort (s
 | 25 | [Transposable-element annotation methods, library curation and automation](25-te-annotation-methods/STATUS.md) | [to confirm] | [to confirm] | continued |
 | 26 | [Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy](26-mitochondrial-genomes/STATUS.md) | [to confirm] | [to confirm] | new |
 | 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](27-model-based-te-and-tandem-repeats/STATUS.md) | [to confirm] | [to confirm] | new |
+| 28 | [Inclusion rules and versioned panels for public high-quality Vitaceae genomes](28-hq-genome-inclusion-panels/) | Tier 0, not scored | 1 | new |
+| 29 | [Concordance of republished assemblies of the same grape genotype](29-assembly-republish-concordance/) | Tier 1, not scored | 1 | new |
+| 30 | [Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks](30-rootstock-resistance-haplotypes/) | Tier 1, not scored | 1 | new |
+
+Layer note, 2026-12-16: current layers are in [RANKING.md](../RANKING.md). The tier column above is the frozen effort tier, or "not scored", and is not the 2026-12-16 layer. The working count is 30 projects: 17 active/gated + 13 archived.

@@ -1,5 +1,12 @@
 # Status: Graph genotyping of the berry colour locus
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Novelty was scored 1, and the colour locus is too well studied to carry a main-line paper. The folder is kept as a teaching and test example for graph genotyping.
+> Continued by: No paper successor. If [project 17](../17-large-inversions-in-populations/README.md) meets a published colour inversion, the check is done there and this folder stays closed.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 **Status: Not started** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

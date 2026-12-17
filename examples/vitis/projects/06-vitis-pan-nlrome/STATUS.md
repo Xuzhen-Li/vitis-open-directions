@@ -1,5 +1,7 @@
 # Status: A genus-wide NLR catalogue with integrated domains and collapse checks
 
+> **Scope update (2026-12-16).** Section 2 of the same paper as project 05, on the same 49 assemblies. Technical replicates are the same-slot republications in project 29. North American wild coverage is descriptive. Not run under this scope. Full rules: [README.md](README.md).
+
 **Status: Plan fixed** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

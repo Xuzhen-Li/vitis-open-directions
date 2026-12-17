@@ -2,6 +2,13 @@
 
 中文：公开 GWAS 荟萃、跨祖先基因组预测与 SV 标记
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Closed. No public phenotype table aligned to the resequencing panel was available, and the feasibility score was 1. The inventory step is not scheduled in this round.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 21 of 22 (score F 1 + N 2 + E 2 = 5; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

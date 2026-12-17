@@ -1,5 +1,79 @@
 # Ranking
 
+## How to read this page (2026-12-16)
+
+Read the layer, then the latest dated block on that project's STATUS page. A high score in the appendix is not a signal to start. Projects 23 to 30 are not scored, and this page does not add F/N/E scores for them.
+
+The repository holds **30 projects: 17 active/gated + 13 archived**. No old folder was removed. Layer sizes are 2 + 8 + 7 + 13.
+
+- **Tier 0, data base (2).** [28](projects/28-hq-genome-inclusion-panels/) sets inclusion and panels. [08](projects/08-harmonised-sample-panel/) collapses public short-read clones. Assembly comparisons cite 28. Short-read frequencies cite the population layer of 08.
+- **Tier 1, priority line (8).** Dependency order, not score order: [25](projects/25-te-annotation-methods/) then [27](projects/27-model-based-te-and-tandem-repeats/); [17](projects/17-large-inversions-in-populations/) then [14](projects/14-te-insertion-polymorphisms-cultivated/); [05](projects/05-gene-pav-across-pangenomes/) with [06](projects/06-vitis-pan-nlrome/); [29](projects/29-assembly-republish-concordance/); [30](projects/30-rootstock-resistance-haplotypes/).
+- **Tier 2, gated (7).** [18](projects/18-vitis-muscadinia-centromeres/), [16](projects/16-graph-sv-load/), [23](projects/23-family-parentage/) then [24](projects/24-recombination-maps/), [03](projects/03-endogenous-florendoviruses/), [13](projects/13-somatic-mutation-spectra-across-cultivars/), [19](projects/19-public-rnaseq-on-t2t/).
+- **Archived / Closed (13).** [01](projects/01-telomere-and-interstitial-telomeric-repeats/), [02](projects/02-rdna-arrays/), [04](projects/04-virus-discovery-in-public-data/), [07](projects/07-metabolic-gene-families/), [09](projects/09-berry-colour-locus-graph/), [10](projects/10-arg-domestication-timing/), [11](projects/11-sequence-to-function-models/), [12](projects/12-convergent-domestication-cross-crop/), [15](projects/15-graph-introgression/), [20](projects/20-ancient-seeds-on-graph/), [21](projects/21-gwas-meta-and-cross-ancestry-prediction/), [22](projects/22-sex-region-population-level/), [26](projects/26-mitochondrial-genomes/).
+
+The bullets above are the layer membership. The tables restate each layer with the 2026-12-16 rule. Paths in the bullets and in the tables are the same folders.
+
+## Tier 0. Data base
+
+| # | Project | 2026-12-16 role |
+| --- | --- | --- |
+| 28 | [Inclusion rules and versioned panels for public high-quality Vitaceae genomes](projects/28-hq-genome-inclusion-panels/) | Rule D: 290 assemblies, 6 genera, 48 names (pure-species T1/T2 210, hybrid T1/T2 73, T3 outgroup 7). Gene annotation 205, of which 185 pair to a borrowed coordinate-matched FASTA. T1 TE annotation 18. Protein 17. Primaries 249 and same-slot alternates 41. Panels P1=32, P2=12, P3=49 of the old 51, P4=131. Excludes 69 fragments and 36 assemblies larger than 900 MB that are not *Tetrastigma*. |
+| 08 | [A harmonised identity table for public grape resequencing panels](projects/08-harmonised-sample-panel/) | Assembly layer cites 28 (452 public nuclear primaries, then rule D 290, then 249 primaries). Short-read layer collapses clones in DS10, then deduplicated DS12 and DS02, for projects 17, 14 and 23. |
+
+## Tier 1. Priority line
+
+The order is the dependency order.
+
+| # | Project | 2026-12-16 role |
+| --- | --- | --- |
+| 25 | [Transposable-element annotation methods, library curation and automation](projects/25-te-annotation-methods/) | Before 27 and 14. Benchmark the 18 existing T1 TE annotations. Mask coding sequence with CDS from the 205 paired gene annotations. Freeze a P2 library before any new de novo run on the 249. |
+| 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](projects/27-model-based-te-and-tandem-repeats/) | The 157-assembly list is retired. Input is the 249 primaries. TE content is counted on T1/T2 only. Six *Tetrastigma* T3 assemblies are a genome-size control. No *Cayratia*, no *Leea*, no chromosome-level *Tetrastigma*. |
+| 17 | [Large inversions: discovery in assemblies, population genotyping and suppressed recombination](projects/17-large-inversions-in-populations/) | Discovery: 20 cultivated T1 plus 101 East Asian wild T1/T2, against PN40024, after the P2 pilot of 12. Frequencies from public short reads. *Sylvestris* has no chromosome-level assembly in rule D. Biological sentences wait for 29. |
+| 14 | [TE insertion polymorphisms in cultivated grape from graph genotyping](projects/14-te-insertion-polymorphisms-cultivated/) | After 17, using the same short reads. No new full EDTA run. Reuse the library from 25 and the 18 T1 TE annotations. Discovery starts from the 20 cultivated T1 assemblies. |
+| 05 | [Gene presence/absence across grape pangenomes under one pipeline](projects/05-gene-pav-across-pangenomes/) | Section 1 of one paper with 06. Panel is the 49 rule D gene-annotation assemblies. Noise floor is 29. |
+| 06 | [A genus-wide NLR catalogue with integrated domains and collapse checks](projects/06-vitis-pan-nlrome/) | Section 2 of that paper, on the same 49 assemblies. North American wild coverage is descriptive. Technical replicates are the 29 same-slot pairs. |
+| 29 | [Concordance of republished assemblies of the same grape genotype](projects/29-assembly-republish-concordance/) | 26 materials, 40 slots, 81 comparison rows, 41 alternate assemblies. The presence/absence and breakpoint floor for 05, 06 and 17. The preregistration can be written with 05. The comparison uses assemblies already inside rule D. |
+| 30 | [Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks](projects/30-rootstock-resistance-haplotypes/) | 73 chromosome-level hybrid assemblies, 48 with a gene annotation. Not mixed into the pure-species panels. Runs beside the pure-species line. |
+
+## Tier 2. Gated
+
+Each row is the condition that opens the project. Until that condition is written down and met, the project stays unstarted or paused.
+
+| # | Project | Opens when |
+| --- | --- | --- |
+| 18 | [Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](projects/18-vitis-muscadinia-centromeres/) | N proportion in candidate centromere intervals of 13 muscadine T2 assemblies (12 in rule D, plus Noble) and two public Chardonnay CENH3 ChIP-seq runs from `PRJNA1021789`. Until then, candidate satellites only. |
+| 16 | [Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](projects/16-graph-sv-load/) | The public phased Cabernet Sauvignon trio in DS18 can separate inherited from clonal hemizygous structural variants. The panel after that gate is P4 (131). Not started. The runs-of-homozygosity and load analysis is not part of this page. |
+| 23 | [Family parentage and relationship QC on public grape records](projects/23-family-parentage/) | After the public clone-collapsed table from 08, and after a literature trio is named in the preregistration. Private pedigrees stay outside this repository. This round yields to 17. |
+| 24 | [Pedigree and linkage-disequilibrium recombination maps in grape](projects/24-recombination-maps/) | Family maps stay closed until 23 returns a usable public family. The linkage-disequilibrium map is not opened before recombination suppression is tested in 17. |
+| 03 | [Endogenous florendovirus insertions across grape haplotypes](projects/03-endogenous-florendoviruses/) | Virus-protein seed accessions are locked in a new preregistration, and the P2 pilot of project 17 has not exposed a coordinate failure. Hybrids stay out. Not scheduled this round. |
+| 13 | [Somatic mutation spectra across grape cultivars, with rates where clone dates are known](projects/13-somatic-mutation-spectra-across-cultivars/) | Dated, independent clone branches reach the minimum written in the preregistration. Until then the project stays paused. The three explanations of the chromosome 2 loss of heterozygosity stay side by side. |
+| 19 | [Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](projects/19-public-rnaseq-on-t2t/) | Project 17 or 14 needs an expression check. Only then consider `PRJNA260535` and `PRJNA434655`. Neither is downloaded this round. |
+
+## Archived / Closed
+
+Folders, preregistrations and failure notes stay in place. Each README and STATUS page carries the same 2026-12-16 banner. Results on these pages are lessons or description. They are not confirmatory evidence.
+
+| # | Project | Closed because | Continued by |
+| --- | --- | --- | --- |
+| 01 | [Telomeres and interstitial telomeric repeats](projects/01-telomere-and-interstitial-telomeric-repeats/) | Confirmatory telomere scan closed. The decoy-motif control failed, and some thresholds were changed after results were seen. | Interstitial-telomere check only, on 18, after that gate. [STATUS](projects/01-telomere-and-interstitial-telomeric-repeats/STATUS.md). |
+| 02 | [45S and 5S rDNA arrays](projects/02-rdna-arrays/) | Standalone rDNA paper paused and closed. The pilot never ran, and matched long reads are missing for most assemblies. | No successor. [STATUS](projects/02-rdna-arrays/STATUS.md). |
+| 04 | [Virus discovery in public data](projects/04-virus-discovery-in-public-data/) | Whole-library virus discovery left the main line. | No successor. [STATUS](projects/04-virus-discovery-in-public-data/STATUS.md). |
+| 07 | [Stilbene and aroma gene families](projects/07-metabolic-gene-families/) | The STS test missed its pre-set threshold. The aroma draft is frozen. | No public successor. [STATUS](projects/07-metabolic-gene-families/STATUS.md). |
+| 09 | [Berry colour locus](projects/09-berry-colour-locus-graph/) | Novelty was not enough for a main-line paper. Kept as a graph-genotyping teaching example. | No paper successor. A published colour inversion is checked inside 17 if it appears there. [STATUS](projects/09-berry-colour-locus-graph/STATUS.md). |
+| 10 | [ARG domestication timing](projects/10-arg-domestication-timing/) | Dating calibration failed. | No successor. [STATUS](projects/10-arg-domestication-timing/STATUS.md). |
+| 11 | [Sequence-to-expression models](projects/11-sequence-to-function-models/) | Left the main line. | No successor. [STATUS](projects/11-sequence-to-function-models/STATUS.md). |
+| 12 | [Cross-crop convergent domestication](projects/12-convergent-domestication-cross-crop/) | Left the main line. | No successor. [STATUS](projects/12-convergent-domestication-cross-crop/STATUS.md). |
+| 15 | [Graph introgression](projects/15-graph-introgression/) | The wild-to-cultivated graph plan was not started and is closed. | 30, for hybrid rootstock haplotypes only. The introgression plan itself has no successor. [STATUS](projects/15-graph-introgression/STATUS.md). |
+| 20 | [Ancient seeds on a graph](projects/20-ancient-seeds-on-graph/) | Left the main line. | No successor. [STATUS](projects/20-ancient-seeds-on-graph/STATUS.md). |
+| 21 | [GWAS meta-analysis](projects/21-gwas-meta-and-cross-ancestry-prediction/) | No aligned public phenotype table. Feasibility score was 1. | No successor. [STATUS](projects/21-gwas-meta-and-cross-ancestry-prediction/STATUS.md). |
+| 22 | [Sex-determining region](projects/22-sex-region-population-level/) | No reliable public sex records for wild plants. | No successor. [STATUS](projects/22-sex-region-population-level/STATUS.md). |
+| 26 | [Mitochondrial genomes and NUMTs](projects/26-mitochondrial-genomes/) | Kept downgraded and closed. The defining question was never chosen. | No successor in this repository. Chloroplast methods stay in grapevine-plastid. [STATUS](projects/26-mitochondrial-genomes/STATUS.md). |
+
+## Appendix: frozen scores of 2026-11-14
+
+Moved here on 2026-12-16. Scores, the independent re-scoring and the adjustment register are unchanged. Projects 23 to 30 remain unscored.
+
+
 ## 2026-12-15 现状对照注记（按各项目 STATUS 核对）
 
 The score table below is the freeze of 2026-11-14 and is not revised here. A high frozen score is not a signal to start. Read the project STATUS page first. Checked against those STATUS pages on 2026-12-15 (UTC+8):

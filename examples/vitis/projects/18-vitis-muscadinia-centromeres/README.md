@@ -4,6 +4,21 @@
 
 Rank 18 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged. The project stays paused. Nothing below is a paper.
+
+Two checks are the whole of the gate:
+
+1. The fraction of N bases in candidate centromere intervals of all **13** muscadine T2 assemblies. Twelve of them pass rule D ([project 28](../28-hq-genome-inclusion-panels/README.md)). Noble (`GCA_022557335.1`, contig N50 105,826 bp) does not, and it stays in the gate because it is the assembly expected to fail. Summit, Dixie, Pride, Jumbo and the other higher-N50 muscadine assemblies are still counted. A high contig N50 does not replace the N count. The interval is defined in a new preregistration before the count. This page does not assume a satellite family.
+2. Chardonnay CENH3 is only the **two** public ChIP-seq runs in `PRJNA1021789`, plus matched input. The BioProject as a whole is 945 runs and 12,108.6 GB and is not downloaded. The size of those two runs is [待确认]. They calibrate Chardonnay only. Satellites on every other material stay candidates, not functional centromeres.
+
+If a muscadine assembly used for a between-genus comparison is entirely N across the candidate interval, this project stays paused, and [project 27](../27-model-based-te-and-tandem-repeats/README.md) does not start a functional-centromere sentence. The failed TRASH installation stays in the STATUS history. The N count does not depend on TRASH. quarTeT is considered only after the N gate passes and the new preregistration names the tool.
+
+No muscadine assembly in this set is T1. Draft notes in the local directory `genus_centromere` are not public results. The interstitial-telomere check retained from archived [project 01](../01-telomere-and-interstitial-telomeric-repeats/README.md) is attached here only after this gate passes. Until both checks pass, the text is a description of candidate satellites.
+
+If the gate and the ChIP calibration both pass, the working targets are *New Phytologist*, *Molecular Biology and Evolution* and *Horticulture Research*. *The Plant Cell* is not an expected target. No impact factor is stated here.
+
 ## Gap
 
 *Vitis* centromeres are described from T2T assemblies, and functional CENH3 data exist for one cultivar, Chardonnay, not for *V. vinifera* in general. A comparison of centromeres between *Vitis* and *Muscadinia* was not found. No gap-free *Muscadinia* assembly is in NCBI.

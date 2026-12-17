@@ -2,7 +2,7 @@
 
 写于 2026-11-21（UTC+8）。[English](README.md)
 
-本文件夹把[六维缺口框架](../../framework/GAP_FRAMEWORK.zh.md)完整地用在葡萄上，存放仓库里全部葡萄内容：公开数据、可复用分析步骤、27 个项目，以及给它们排序、建索引和做核查的页面。所有项目都要遵守的工作规则见 [START_HERE.zh.md](../../START_HERE.zh.md)。
+本文件夹把[六维缺口框架](../../framework/GAP_FRAMEWORK.zh.md)完整地用在葡萄上，存放仓库里全部葡萄内容：公开数据、可复用分析步骤、30 个项目：17 个在办或门控 + 13 个已归档，以及给它们排序、建索引和做核查的页面。所有项目都要遵守的工作规则见 [START_HERE.zh.md](../../START_HERE.zh.md)。
 
 ## 这里有什么
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [data/](data/) | DS01 到 DS23：每个公开数据集一个文件夹；[data/DOWNLOADS.md](data/DOWNLOADS.md) 列出已核查的下载链接 | `data/` |
 | [analyses/](analyses/) | AM01 到 AM26：可复用步骤，含工具、命令、输出和大致资源 | `analyses/` |
-| [projects/](projects/) | 27 个项目；每个文件夹都有 README（方案）和 STATUS。项目 23 到 27 没有打分 | `projects/` |
+| [projects/](projects/) | 30 个项目：17 个在办或门控 + 13 个已归档；每个文件夹都有 README（方案）和 STATUS。项目 23 到 30 没有打分 | `projects/` |
 | [INDEX.md](INDEX.md) | 每个项目用哪些模块，以及项目怎样拆成论文 | `docs/INDEX.md` |
 | [RANKING.md](RANKING.md) | 冻结的分数、独立复评和调整登记表 | `docs/RANKING.md` |
 | [DEFAULTS.md](DEFAULTS.md) | 待定项的默认做法 | `docs/DEFAULTS.md` |
@@ -23,6 +23,8 @@
 这些页面正文里以纯文本写出的路径（例如 `docs/DEFAULTS.md`、`data/DOWNLOADS.md`）指的是原来的目录结构，当时 `data/`、`analyses/`、`projects/` 和 `docs/` 都在仓库顶层。`docs/X.md` 现在是 `examples/vitis/X.md`；PREREGISTRATION、EVIDENCE_LOG_TEMPLATE、DATA_PREP 和 HPC_JOBS 例外，现在在 [templates/](../../templates/)。链接都已更新。
 
 ## 方向映射
+
+> **2026-12-16。** 下表是 2026-11-21 的提议，连同其中的 [待确认] 一并保留。现行名单是 30 个项目：17 个在办或门控 + 13 个已归档。分层见 [RANKING.md](RANKING.md)。
 
 下表把 27 个项目放进六个维度。项目 27 于 2026-12-04 放入维度 3，未打分。项目 01 到 26 的位置是 2026-11-21 写的提议：没有合并、改名或删除任何文件夹，[RANKING.md](RANKING.md) 里冻结的分数不变。建议的合并、项目 21 和 26 的降级、以及对项目 09 的提议，都等维护者决定 [待确认]。项目 22 在 RANKING.md 里本来就已降级。
 
@@ -51,3 +53,6 @@
 3. 读 [data/DOWNLOADS.md](data/DOWNLOADS.md) 以及项目用到的 DS、AM 模块，确认每个输入都是 `available`。
 4. 填写 [templates/PREREGISTRATION.md](../../templates/PREREGISTRATION.md)：样本清单、对照通过线、统计检验和止损规则。预注册提交、对照通过之前，不看主结果。
 5. 按 [templates/HPC_JOBS.md](../../templates/HPC_JOBS.md) 和 [templates/DATA_PREP.md](../../templates/DATA_PREP.md) 做小规模试跑和校验和清单，每一步都追加写入项目证据日志（[templates/EVIDENCE_LOG_TEMPLATE.md](../../templates/EVIDENCE_LOG_TEMPLATE.md)）。
+
+
+导航更新，2026-12-16（UTC+8）：现行名单是 30 个项目：17 个在办或门控 + 13 个已归档。分层见 [RANKING.md](RANKING.md) 和 [INDEX.md](INDEX.md)。上面的维度表和状态快照保留为历史。凡仍写着合并或降级待确认的句子，以 2026-12-16 的排序页为准。

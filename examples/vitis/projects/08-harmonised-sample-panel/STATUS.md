@@ -1,5 +1,7 @@
 # Status: A harmonised identity table for public grape resequencing panels
 
+> **Scope update (2026-12-16).** Two layers. The assembly layer cites project 28 (452 public nuclear primaries, rule D 290, 249 primaries). The short-read layer still collapses clones for projects 17, 14 and 23. The post-hoc reference-set change is not reused. The formal kinship run has not been restarted. Full rules: [README.md](README.md).
+
 **Status: Partly run** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

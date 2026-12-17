@@ -4,6 +4,16 @@
 
 Rank 6 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged.
+
+This folder stays its own directory and is section 2 of one paper with [project 05](../05-gene-pav-across-pangenomes/README.md). The sample list, the deduplication key and the projection rules are the 2026-12-16 scope update on that page: the **49** rule D gene-annotation assemblies from balanced panel P3, not the old 51. The two excluded assemblies are the T4 *V. hancockii* and *V. berlandieri* assemblies.
+
+The technical replicates this page asked for and never counted are the same-slot republications in [project 29](../29-assembly-republish-concordance/README.md) (26 materials, 40 slots, 81 comparison rows, 41 alternates). Identification stays the two methods already written below, NLR-Annotator and PF00931 hmmsearch, with the same gap rules. The strong-evidence layer counts only clusters where both methods agree and the copy-number difference on those technical replicates falls inside the project 29 floor. North American wild species may appear in a descriptive table (four species, 21 chromosome-level assemblies). The text does not call that table a North American wild NLR pangenome. *Sylvestris* is not in the assembly panel.
+
+If the copy-number difference on technical replicates cannot be separated from the biological difference, section 2 becomes a descriptive catalogue and the title says so. CDS for translation come from the same `gffread -x` extraction named on the project 05 page. No copy-number claim is reported before that extraction and before the floor exists.
+
 ## Gap
 
 NLR genes were catalogued for single references, selected loci, or within one pangenome. A catalogue across the whole genus, with integrated decoy domains and checks for collapsed arrays, was not found.

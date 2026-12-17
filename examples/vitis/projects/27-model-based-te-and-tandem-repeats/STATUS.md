@@ -1,5 +1,7 @@
 # Status: Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes
 
+> **Scope update (2026-12-16).** The 157-assembly list is retired. The input is the 249 primaries from project 28. TE-content statistics use T1/T2 only. Six *Tetrastigma* T3 assemblies are a genome-size control only. No *Cayratia* and no *Leea*. Not started under this scope. Full rules: [README.md](README.md).
+
 **Status: Not started** (as of 2026-12-04, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

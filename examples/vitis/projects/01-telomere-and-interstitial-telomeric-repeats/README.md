@@ -2,6 +2,13 @@
 
 中文：近完整葡萄单倍型的端粒与间质端粒重复
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: The confirmatory telomere scan is closed. The earlier scan was already closed as descriptive: its decoy-motif negative control did not pass, and some thresholds were changed after results had been seen (see the STATUS page). The local directory `atlas_its` keeps that failed scan as a lesson and is not a public result.
+> Continued by: [Project 18](../18-vitis-muscadinia-centromeres/README.md), and only for an interstitial-telomere check after that project passes its gate. No other successor.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 1 of 22 (score F 3 + N 2 + E 3 = 8; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

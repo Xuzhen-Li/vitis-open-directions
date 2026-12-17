@@ -1,5 +1,12 @@
 # Status: 45S and 5S rDNA arrays in near-complete grape assemblies
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: The standalone rDNA paper is paused and closed. Matched long reads are missing for most assemblies, the pilot never ran, and FISH site-count controls cover too few species (see the STATUS page). The local directory `atlas_rdna` keeps that record as a lesson and is not a public result.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 **Status: Partly run** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

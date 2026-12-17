@@ -2,6 +2,13 @@
 
 中文：芪合酶与香气基因家族（STS、TPS、CCD、LOX）的拷贝数与生灭
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: The STS permutation test did not meet its pre-set threshold and stays exploratory, and the aroma draft is frozen with its power simulation unrun (see the STATUS page). Local aroma drafts and the STS trial stay in their original directories and are not promoted.
+> Continued by: No public successor. Those local drafts are not raised to a public result.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 7 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

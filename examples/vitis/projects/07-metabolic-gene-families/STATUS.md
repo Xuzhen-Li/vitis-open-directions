@@ -1,5 +1,12 @@
 # Status: Copy number and birth–death of stilbene and aroma gene families (STS, TPS, CCD, LOX)
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: The STS permutation test did not meet its pre-set threshold and stays exploratory, and the aroma draft is frozen with its power simulation unrun (see the STATUS page). Local aroma drafts and the STS trial stay in their original directories and are not promoted.
+> Continued by: No public successor. Those local drafts are not raised to a public result.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 **Status: Partly run** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

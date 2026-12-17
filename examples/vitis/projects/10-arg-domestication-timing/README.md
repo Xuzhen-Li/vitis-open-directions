@@ -2,6 +2,13 @@
 
 中文：数百样本级祖先重组图（ARG）与驯化定年
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Direct dating is closed. The simulation calibration did not pass, a later calibration rule was written after that result was seen, and real-data dates from that rule were not found (see the STATUS page). The failed-calibration record in the local directory `arg_dating` is not a public dating result.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 10 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

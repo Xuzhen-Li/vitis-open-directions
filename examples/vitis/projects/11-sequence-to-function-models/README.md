@@ -2,6 +2,13 @@
 
 中文：葡萄序列到表达模型与植物基础模型的跨物种迁移评估
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Sequence-to-expression models have left the main line. The plan depended on project 19, and GPU access plus leakage control were the high-risk steps. No analysis was started.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 11 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

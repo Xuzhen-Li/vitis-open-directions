@@ -2,6 +2,13 @@
 
 中文：图泛基因组上的野生到栽培渗入与杂交品种单倍型着色
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: The original plan, graph introgression from wild into cultivated grape and multi-species painting of hybrid cultivars, was not started and is closed. The donor panels that plan needed are not in this round.
+> Continued by: [Project 30](../30-rootstock-resistance-haplotypes/README.md) for the chromosome-level hybrid rootstock haplotype catalogue only. The original graph-introgression plan has no successor.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 15 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

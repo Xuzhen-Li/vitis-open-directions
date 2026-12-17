@@ -2,7 +2,7 @@
 
 Written 2026-11-21 (UTC+8). [中文](README.zh.md)
 
-This folder applies the [six-dimension gap framework](../../framework/GAP_FRAMEWORK.md) to grapevine from start to finish. It holds all grapevine material in the repository: public datasets, reusable analysis steps, 27 projects, and the pages that rank, index and check them. Working rules for every project are in [START_HERE.md](../../START_HERE.md).
+This folder applies the [six-dimension gap framework](../../framework/GAP_FRAMEWORK.md) to grapevine from start to finish. It holds all grapevine material in the repository: public datasets, reusable analysis steps, 30 projects: 17 active/gated + 13 archived, and the pages that rank, index and check them. Working rules for every project are in [START_HERE.md](../../START_HERE.md).
 
 ## What is here
 
@@ -10,7 +10,7 @@ This folder applies the [six-dimension gap framework](../../framework/GAP_FRAMEW
 |---|---|---|
 | [data/](data/) | DS01 to DS23: one public dataset per folder; [data/DOWNLOADS.md](data/DOWNLOADS.md) lists checked download links | `data/` |
 | [analyses/](analyses/) | AM01 to AM26: reusable steps with tools, commands, outputs and rough resources | `analyses/` |
-| [projects/](projects/) | 27 projects; each folder has a README (the plan) and a STATUS page. Projects 23 to 27 are not scored | `projects/` |
+| [projects/](projects/) | 30 projects: 17 active/gated + 13 archived; each folder has a README (the plan) and a STATUS page. Projects 23 to 30 are not scored | `projects/` |
 | [INDEX.md](INDEX.md) | which modules each project uses, and how projects split into papers | `docs/INDEX.md` |
 | [RANKING.md](RANKING.md) | frozen scores, independent re-scoring and the adjustment register | `docs/RANKING.md` |
 | [RISKS.md](RISKS.md) | risks shared by many projects and the largest risk for each project, with checks (added 2026-11-26) | none (new) |
@@ -25,6 +25,8 @@ This folder applies the [six-dimension gap framework](../../framework/GAP_FRAMEW
 Paths written as plain text inside these pages (for example `docs/DEFAULTS.md` or `data/DOWNLOADS.md`) refer to the earlier layout, in which `data/`, `analyses/`, `projects/` and `docs/` sat at the top of the repository. Read `docs/X.md` as `examples/vitis/X.md`, except PREREGISTRATION, EVIDENCE_LOG_TEMPLATE, DATA_PREP and HPC_JOBS, which are now in [templates/](../../templates/). Links have been updated.
 
 ## Direction map
+
+> **2026-12-16.** The table below is the proposal of 2026-11-21 and is kept, including its [to confirm] marks. The current list is 30 projects: 17 active/gated + 13 archived. Layers are in [RANKING.md](RANKING.md).
 
 The table places the 27 projects in the six dimensions. The placement of projects 01 to 26 is a proposal written on 2026-11-21. Project 27 was added to dimension 3 on 2026-12-04 and is not scored. No folder was merged, renamed or removed, and the frozen scores in [RANKING.md](RANKING.md) are unchanged. The suggested merges, the downgrade of projects 21 and 26, and the proposal for project 09 wait for the maintainer [to confirm]. Project 22 was already demoted in RANKING.md.
 
@@ -53,3 +55,6 @@ Possible directions outside these 27 (plastid pangenome with cytonuclear interac
 3. Read [data/DOWNLOADS.md](data/DOWNLOADS.md) and the DS and AM modules the project uses, and confirm that each input is `available`.
 4. Fill in [templates/PREREGISTRATION.md](../../templates/PREREGISTRATION.md): sample list, control pass lines, statistical tests and stop rules. Do not look at main results before the preregistration is committed and the controls have passed.
 5. Use [templates/HPC_JOBS.md](../../templates/HPC_JOBS.md) and [templates/DATA_PREP.md](../../templates/DATA_PREP.md) for a small pilot and a checksum list, and append every step to the project evidence log ([templates/EVIDENCE_LOG_TEMPLATE.md](../../templates/EVIDENCE_LOG_TEMPLATE.md)).
+
+
+Navigation update, 2026-12-16 (UTC+8): the working list is 30 projects: 17 active/gated + 13 archived. Current layers are in [RANKING.md](RANKING.md) and [INDEX.md](INDEX.md). The dimension table and the status snapshot above stay as history. Where they still say that a merge or a downgrade is waiting for confirmation, the 2026-12-16 ranking is the later decision.

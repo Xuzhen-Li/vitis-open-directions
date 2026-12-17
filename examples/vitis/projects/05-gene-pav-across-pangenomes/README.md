@@ -4,6 +4,22 @@
 
 Rank 5 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the scope update of 2026-11-26 or from the plan below, this section applies. Earlier text is kept unchanged.
+
+This folder and [project 06](../06-vitis-pan-nlrome/README.md) stay two directories and become one paper in two sections. Section 1 asks how much gene presence/absence is produced by the annotation pipeline. Section 2 is the NLR catalogue on the same coordinates and the same noise floor. The sample list, the deduplication key and the projection rules are written once, here. Project 06 cites this section.
+
+The main panel is the **49** assemblies of balanced panel P3 that pass rule D in [project 28](../28-hq-genome-inclusion-panels/README.md). All 49 have a gene annotation. Two T4 assemblies in the old set of 51, *V. hancockii* and *V. berlandieri*, are outside that public set and are not in the main table. The published-package list of 195 assemblies is used only to check published gene counts (186 of them pass rule D). It is not placed in the same cross-species frequency table as the 49. Inside the 49, cultivated assemblies are capped at eight, muscadine assemblies at three, and hybrids stay out.
+
+Pipeline noise is [project 29](../29-assembly-republish-concordance/README.md): 26 materials, 40 haplotype slots, 81 comparison rows and 41 alternate assemblies. A presence/absence difference, or an NLR copy-number difference, between two versions of the same slot is the floor, not a biological absence. One slot has three versions. Four unphased multi-copy materials (eight assemblies) are a sensitivity list and are not part of that same-haplotype floor.
+
+North American wild coverage is descriptive only: four species and 21 chromosome-level assemblies, with no T1 assembly in rule D. *V. vinifera* subsp. *sylvestris* is not in the assembly panel.
+
+Projection waits for CDS extracted with `gffread -x` from the gene annotations that lie in both the 205-annotation set and these 49 assemblies. No presence/absence percentage is reported before that extraction. The control gate already written below (planted false examples, and an upper bound on homologous genes present on both sides but called absent) is the start of the new preregistration. If that gate fails, the product is the control report, not a biological presence/absence claim.
+
+A methods-only audit stays a data or methods note. If project 29 shows that a rewritten count in Guo et al. 2025 or Liu et al. 2024 is not an alignment-parameter artefact, a specialist horticulture or plant journal can be considered. This paper is not written as a sequel to a genome-wide pangenome in a general journal. Expression on a later RNA-seq selection is a check, not a condition for starting.
+
 ## Gap
 
 Each grape pangenome reports gene PAV with its own annotation pipeline. Cultivated and wild resources have not been processed together, so it is unclear how much reported PAV reflects annotation differences.

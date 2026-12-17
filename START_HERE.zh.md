@@ -22,7 +22,7 @@
 |---|---|
 | [examples/vitis/data/](examples/vitis/data/) | DS01 到 DS23：每个文件夹一个公开数据集，写登录号、大小、许可、下载和质控 |
 | [examples/vitis/analyses/](examples/vitis/analyses/) | AM01 到 AM26：可复用的分析步骤，写工具、命令、输出和大致资源 |
-| [examples/vitis/projects/](examples/vitis/projects/) | 27 个项目，每个一个文件夹：README（方案）和 STATUS（现状） |
+| [examples/vitis/projects/](examples/vitis/projects/) | 30 个项目：17 个在办或门控 + 13 个已归档，每个一个文件夹：README（方案）和 STATUS（现状） |
 | [examples/vitis/](examples/vitis/) | 排序、索引、预注册模板、作业模板、证据日志模板、未收入清单 |
 
 ## 各项目状态
@@ -124,3 +124,6 @@
 - **B. 做一个葡萄项目。** 按 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 里「怎样开始一个葡萄项目」的步骤走。项目 23 到 27 都有 README 和 STATUS。项目 23 到 27 在 RANKING.md 里没有分数；动手做高分项目前先读该页 2026-12-15 的现状对照注记。项目 23 到 26 同时读 [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md)、README 和 STATUS。
 
 [examples/vitis/EARLIER_LINES.md](examples/vitis/EARLIER_LINES.md) 主要用于追溯项目来历。把项目 01 到 27 放进六个维度的映射表（建议的合并和降级标 [待确认]）在 [examples/vitis/README.zh.md](examples/vitis/README.zh.md)。
+
+
+导航更新，2026-12-16（UTC+8）：现行名单是 30 个项目：17 个在办或门控 + 13 个已归档。分层见 [examples/vitis/RANKING.md](examples/vitis/RANKING.md) 和 [examples/vitis/INDEX.md](examples/vitis/INDEX.md)。上面的维度表和状态快照保留为历史。凡仍写着合并或降级待确认的句子，以 2026-12-16 的排序页为准。

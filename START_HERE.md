@@ -22,7 +22,7 @@ Status as of 2026-11-21 (UTC+8). Items marked [to confirm] were not verified; th
 |---|---|
 | [examples/vitis/data/](examples/vitis/data/) | DS01 to DS23: one public dataset per folder, with accessions, size, licence, download and QC |
 | [examples/vitis/analyses/](examples/vitis/analyses/) | AM01 to AM26: reusable steps with tools, commands, outputs and rough resources |
-| [examples/vitis/projects/](examples/vitis/projects/) | 27 projects, one folder each: README (the plan) and STATUS (where it stands) |
+| [examples/vitis/projects/](examples/vitis/projects/) | 30 projects: 17 active/gated + 13 archived, one folder each: README (the plan) and STATUS (where it stands) |
 | [examples/vitis/](examples/vitis/) | ranking, index, preregistration template, job template, evidence log template, not-kept list |
 
 ## Status of the projects
@@ -124,3 +124,6 @@ After [README.md](README.md) and this page, take one of two branches:
 - **B. A grapevine project.** Follow How to start on a grapevine project in [examples/vitis/README.md](examples/vitis/README.md). Projects 23 to 27 each have a README and a STATUS page. Projects 23 to 27 are not scored in RANKING.md; read the 2026-12-15 status note there before starting a high-scoring project, and read [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md) with the README and STATUS of projects 23 to 26.
 
 [examples/vitis/EARLIER_LINES.md](examples/vitis/EARLIER_LINES.md) is mainly useful for tracing where a project came from. The map that places projects 01 to 27 in the six dimensions, with suggested merges and downgrades marked [to confirm], is in [examples/vitis/README.md](examples/vitis/README.md).
+
+
+Navigation update, 2026-12-16 (UTC+8): the working list is 30 projects: 17 active/gated + 13 archived. Current layers are in [examples/vitis/RANKING.md](examples/vitis/RANKING.md) and [examples/vitis/INDEX.md](examples/vitis/INDEX.md). The dimension table and the status snapshot above stay as history. Where they still say that a merge or a downgrade is waiting for confirmation, the 2026-12-16 ranking is the later decision.

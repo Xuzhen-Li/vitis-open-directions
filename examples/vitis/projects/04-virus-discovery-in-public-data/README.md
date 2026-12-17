@@ -2,6 +2,13 @@
 
 中文：在全部公开葡萄测序数据中找病毒
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Virus discovery across the whole public grape RNA-seq corpus has left the main line. The 17,172 ENA RNA-seq runs named on the STATUS page are not downloaded for this project.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 4 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

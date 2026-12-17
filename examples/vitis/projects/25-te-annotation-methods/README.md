@@ -4,6 +4,18 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: continued: outline written earlier, restarted here from published sources · Status: draft, 2026-11-25 · Progress: [STATUS.md](STATUS.md)
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the scope update of 2026-11-26 or from the plan below, this section applies. Earlier text is kept unchanged.
+
+The 2026-11-26 decision still holds: the broad methods survey stays an appendix, and the paper is a grape benchmark plus a versioned recommended library. The benchmark set is widened from PN_T2T plus one wild haplotype to the **18** T1 TE annotations that already exist. Those 18 files are not produced by a new EDTA run. All 18 are T1: 14 Eurasian cultivated, two East Asian wild (*V. retordii*) and two Shine Muscat. CDS extracted with `gffread -x` from the **205** paired gene annotations of [project 28](../28-hq-genome-inclusion-panels/README.md) mask coding sequence, so gene fragments are not collected into the library. Until that extraction, gene-region filtering is unfinished. The 17 protein files do not replace the CDS. The two Shine Muscat annotations stay in the benchmark as a hybrid positive control. A pure-species file of the other 16 may be released beside it. Both files carry a version.
+
+The pilot is still P2, 12 assemblies. If the pipeline choice flips a downstream gene overlap, or an insertion call in [project 14](../14-te-insertion-polymorphisms-cultivated/README.md), that flip is a main result. If it does not flip, robustness is the main result, as the 2026-11-26 fallback said. No new de novo annotation is opened on the 249 primaries until the P2 library version is frozen.
+
+Order: this P2 library is frozen first, project 14 then uses it for cultivated insertions, and [project 27](../27-model-based-te-and-tandem-repeats/README.md) only then measures content and genome size on the 249. The three steps do not open de novo annotation in parallel.
+
+The working target remains a methods case study beside Kania et al. 2026 and Ou et al. 2019, at the level of *Mobile DNA* or *BMC Genomics*. If the library changes a conclusion of project 05 or project 14, the target of the methods paper can be reconsidered. That reconsideration is not made in advance. No impact factor is stated here.
+
 ## Gap
 
 TE annotation methods are described tool by tool, and benchmarks compare a few tools at a time. A methods-centred survey that treats detection, manual curation, curation automation and the evidence used to judge annotation quality as one connected topic, with plant assemblies as the main thread and published grape annotations as case studies, was not found [待确认: repeat the search before writing].

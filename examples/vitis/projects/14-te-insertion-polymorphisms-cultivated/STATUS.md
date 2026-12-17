@@ -1,5 +1,7 @@
 # Status: TE insertion polymorphisms in cultivated grape from graph genotyping
 
+> **Scope update (2026-12-16).** The full EDTA rerun stays stopped. Insertions reuse the project 25 library and the 18 T1 TE annotations. Short reads are shared with project 17. Not started under this scope. Full rules: [README.md](README.md).
+
 **Status: Plan fixed** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

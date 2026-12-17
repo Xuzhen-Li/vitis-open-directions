@@ -1,5 +1,7 @@
 # Status: Large inversions: discovery in assemblies, population genotyping and suppressed recombination
 
+> **Scope update (2026-12-16).** Reopened as a new study. Discovery is 20 cultivated T1 assemblies plus 101 East Asian wild T1/T2 assemblies, against PN40024, after the P2 pilot. *Sylvestris* frequencies come only from public short reads. The earlier chromosome 11 test stays non-confirmatory. Biological sentences wait for the project 29 breakpoint floor. Full rules: [README.md](README.md).
+
 **Status: Partly run** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

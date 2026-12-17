@@ -4,6 +4,18 @@
 
 Rank 14 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged.
+
+A new full EDTA run is not started. The STATUS page already records two failures: a missing FamDB partition, and RepeatMasker without an RMBlast configuration. Insertion annotation reuses the versioned library from [project 25](../25-te-annotation-methods/README.md) and the 18 existing T1 TE annotations named there. Population genotyping uses the same public short reads as [project 17](../17-large-inversions-in-populations/README.md): DS10, then deduplicated DS12 and DS02, on the clone-collapsed pool from [project 08](../08-harmonised-sample-panel/README.md). The 330 *V. amurensis* resequencing runs of Ma et al. 2026 (`PRJNA1089859`) are not downloaded. That paper has already reported climate-associated TE variants ([doi:10.1038/s41467-026-70026-w](https://doi.org/10.1038/s41467-026-70026-w)).
+
+Discovery of insertions starts from the 20 cultivated T1 assemblies inside rule D ([project 28](../28-hq-genome-inclusion-panels/README.md)). Wild frequency is background for those cultivated insertions and is estimated from short reads. A solo-LTR count that exists only on assemblies, with no frequency, stays an appendix of this project and is not a separate main paper.
+
+No genotyping starts before the project 25 library version is frozen. No individual frequency is reported before project 08 has collapsed clones. Without a phenotype matrix, the main text stops at the frequency spectrum, the cultivated-versus-wild contrast, and expression against a later selected RNA-seq set.
+
+This paper is placed after project 17, or as the section of that paper which asks whether inversion breakpoints are enriched for transposable elements. The two main questions are not bound into one paper. With short-read genotypes and expression, the working targets are *Molecular Biology and Evolution*, *Genome Biology* and *Horticulture Research*. No impact factor is stated here.
+
 ## Gap
 
 Population-scale TE insertion genotyping on a graph pangenome has been done for wild *V. amurensis* but not for cultivated *V. vinifera*. Solo-LTR formation across pangenome compartments was not found.

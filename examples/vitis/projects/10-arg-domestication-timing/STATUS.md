@@ -1,5 +1,12 @@
 # Status: Ancestral recombination graphs for hundreds of grape genomes and domestication timing
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Direct dating is closed. The simulation calibration did not pass, a later calibration rule was written after that result was seen, and real-data dates from that rule were not found (see the STATUS page). The failed-calibration record in the local directory `arg_dating` is not a public dating result.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 **Status: Partly run** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).
 
 ## Where it stands

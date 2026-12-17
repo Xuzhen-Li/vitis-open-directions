@@ -2,6 +2,13 @@
 
 中文：性别决定区的群体层面演化（降级）
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: Closed. The cross-genus comparison is already published, and the remainder needs reliable sex records for wild plants, which this repository does not have. It is not reopened without a new public sex-record list.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 22 of 22 (score F 1 + N 1 + E 2 = 4; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

@@ -2,6 +2,13 @@
 
 中文：近完整葡萄组装中的 45S/5S rDNA 阵列
 
+> **Archived / Closed (2026-12-16)**
+> This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
+> Closed because: The standalone rDNA paper is paused and closed. Matched long reads are missing for most assemblies, the pilot never ran, and FISH site-count controls cover too few species (see the STATUS page). The local directory `atlas_rdna` keeps that record as a lesson and is not a public result.
+> Continued by: No successor project.
+> Results already written on this page stay as lessons or description. They are not confirmatory evidence, and they do not enter the main tables of later projects.
+
+
 Rank 2 of 22 (score F 3 + N 2 + E 3 = 8; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
 ## Gap

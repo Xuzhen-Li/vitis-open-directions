@@ -4,6 +4,20 @@
 
 Rank 8 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Scope update (2026-12-16)
+
+Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged.
+
+The project is split into two layers.
+
+**Assembly layer.** This page no longer keeps its own assembly list. It cites [project 28](../28-hq-genome-inclusion-panels/README.md): 452 public nuclear primary assemblies, screened by rule D to **290**, then reduced to **249** primaries by dropping same-slot republications. Public accessions of the same material are paired in that layer. The old habit of changing the reference set after a positive control failed is not reused. The new preregistration names the reference set before the run. The local directory `_genome_manifests` is an index outside this repository and is not itself a public result.
+
+**Short-read layer.** Identity, clones and name conflicts stay here and still serve [project 17](../17-large-inversions-in-populations/README.md), [project 14](../14-te-insertion-polymorphisms-cultivated/README.md) and [project 23](../23-family-parentage/README.md). The order is DS10 first (Liang et al. 2019, *Nature Communications*, [doi:10.1038/s41467-019-09135-8](https://doi.org/10.1038/s41467-019-09135-8), `PRJNA393611`), then whole-genome runs in DS12 that are not already in DS10 (Magris et al. 2021), then DS02 (Liu et al. 2024, `PRJNA994294`) after the same deduplication. How many samples overlap is still [待确认]. DS11 stays blocked until a run list can be exported by hand. The output is one clone-collapsed table. The VIVC 110-SNP marker file is still [待确认] and is not a condition for starting.
+
+The positive-control triangle (three samples already known to be related) is named in the preregistration before any formal kinship table. If that control fails, the run stops and the threshold is not edited in the same run.
+
+If this layer is submitted, it is a data note. Project 28 can remain the repository page for inclusion rules. The two are not forced into one paper.
+
 ## Gap
 
 Public panels share accessions under different names and contain clones. A cross-panel identity table with genetic duplicates, label conflicts and coordinate conversion was not found.
