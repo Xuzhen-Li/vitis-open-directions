@@ -401,7 +401,7 @@ DOIs checked against Crossref on 2026-12-24. Papers under CC BY-NC or CC BY-NC-N
 
 ## Schematic diagrams drawn for this repository (2026-12-27)
 
-These two diagrams were drawn for this repository to summarise its framework and one project plan. They are not taken from a publication and are not results.
+These three diagrams were drawn for this repository to summarise its framework, the project layers and one project plan. They are not taken from a publication and are not results.
 
 ### Gap framework ([read the chapter](../../framework/GAP_FRAMEWORK.md))
 
@@ -414,3 +414,9 @@ These two diagrams were drawn for this repository to summarise its framework and
 ![Schematic of the ancestral chromosome fusion behind Vitis chr7.](../diagrams_20261227/vod_chr7_fusion_schematic.png)
 
 *Schematic of the ancestral chromosome fusion behind* Vitis *chr7, comparing* Muscadinia *chr7 and chr20 with* Vitis *chr7 and marking the fusion breakpoint junction and the kept centromere.* Original schematic diagram for this repository.
+
+### Project layers ([read the ranking](../../examples/vitis/RANKING.md))
+
+![Tier map of the 30 public-data projects: 17 active or gated and 13 archived.](../diagrams_20261227/vod_30_projects_tier_map.png)
+
+*The 30 public-data projects in four layers: Tier 0 data base (2), Tier 1 priority line (8), Tier 2 gated (7), and archived or closed (13).* Original schematic diagram for this repository.
