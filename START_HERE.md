@@ -4,6 +4,10 @@ For a new maintainer or model taking over this repository. [中文](START_HERE.z
 
 Figures: each project page shows its figures near the top, and the [figure gallery](figures/verified_20261224/README.md) lists all of them by project, with sources and licences.
 
+![Tier map of the 30 public-data projects: 17 active or gated and 13 archived.](figures/diagrams_20261227/vod_30_projects_tier_map.png)
+
+*The 30 public-data projects in four layers: Tier 0 data base (2), Tier 1 priority line (8), Tier 2 gated (7), and archived or closed (13). Layers follow [examples/vitis/RANKING.md](examples/vitis/RANKING.md).* Original schematic diagram for this repository.
+
 
 This repository holds grapevine (*Vitis*) genomics projects that use public data only. Each project is a roadmap and preregistration framework: a research design, a public-data list, and a command sketch. It does not contain analysis scripts or a Snakemake/Nextflow workflow that can be run in one step. Some projects continue earlier attempts that stopped before a confirmed result; this page says where each one stands, what to do first, and the rules to follow. Nothing here contains results.
 

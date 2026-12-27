@@ -1,12 +1,12 @@
 # vitis-open-directions
 
-**vitis-open-directions** is a transferable framework for systematically finding, verifying, and prioritizing open research gaps in a single species using public data only—with grapevine (*Vitis*) as a complete worked example.
+**vitis-open-directions** is a transferable framework for identifying, verifying, and ranking open research questions in a single species using public data alone, with grapevine (*Vitis*) as a full worked example.
 
-Instead of presenting a static wish list of ideas, this repository defines a six-dimension audit workflow (data and resources; genome structure and organelles; variation and mobile elements; population, domestication and reproductive systems; expression, regulation and epigenetics; phenotype, function and cross-species comparison). For each candidate gap, it enforces four checks before any analysis begins: literature verification against opened DOIs, public-data availability via archive APIs, preregistered hypotheses and controls, and explicit stop rules. The grapevine example (`examples/vitis/`) applies this workflow end-to-end across public assemblies, pangenome graphs, resequencing panels, RNA-seq, and ancient DNA, pairing every kept direction with verified accessions, reusable analysis modules, and a record of directions checked and left out.
+The repository structures gap discovery around a six-dimension audit: data and resources; genome structure and organelles; variation and mobile elements; population, domestication, and reproductive systems; expression, regulation, and epigenetics; and phenotype, function, and cross-species comparison. Each candidate gap undergoes four checks before analysis begins: confirming literature coverage against opened DOIs, verifying public-data availability via archive APIs, preregistering hypotheses and controls, and defining explicit stop rules. The grapevine example (`examples/vitis/`) applies this workflow across public assemblies, pangenome graphs, resequencing panels, RNA-seq datasets, and ancient DNA. Every kept direction is backed by verified accessions and reusable analysis modules, alongside a record of directions checked and excluded.
 
 ## Figures
 
-Figures for the projects are shown inside each project page. The full set, grouped by project, is on the [figure gallery](figures/verified_20261224/README.md) ([中文](figures/verified_20261224/README.zh.md)).
+Project figures appear inside each project page. The full set, grouped by project, is collected in the [figure gallery](figures/verified_20261224/README.md) ([中文](figures/verified_20261224/README.zh.md)).
 
 ![An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.](figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
 
@@ -20,42 +20,42 @@ Figures for the projects are shown inside each project page. The full set, group
 
 | Path | What it holds | Earlier path |
 |---|---|---|
-| [framework/](framework/) | The six-dimension method ([GAP_FRAMEWORK.md](framework/GAP_FRAMEWORK.md)), scoring rules ([EVALUATION_RUBRIC.md](framework/EVALUATION_RUBRIC.md)) and steps for another species ([SPECIES_TRANSFER_GUIDE.md](framework/SPECIES_TRANSFER_GUIDE.md)), in English and Chinese | new |
-| [templates/](templates/) | Blank templates: preregistration, evidence log, data preparation, cluster jobs, gap audit, species intake checklist | `docs/` (the first four) |
-| [examples/vitis/](examples/vitis/) | The grapevine example: datasets, analysis steps, 30 projects: 17 active/gated + 13 archived, index, ranking, defaults, not-kept list and checks, with a map of the projects onto the six dimensions; start with [examples/vitis/README.md](examples/vitis/README.md) | `data/`, `analyses/`, `projects/`, `docs/`, `CHECK.md` |
+| [framework/](framework/) | Six-dimension method ([GAP_FRAMEWORK.md](framework/GAP_FRAMEWORK.md)), scoring rules ([EVALUATION_RUBRIC.md](framework/EVALUATION_RUBRIC.md)), and transfer steps for other species ([SPECIES_TRANSFER_GUIDE.md](framework/SPECIES_TRANSFER_GUIDE.md)), in English and Chinese | new |
+| [templates/](templates/) | Blank templates for preregistration, evidence logs, data preparation, cluster jobs, gap audits, and the species intake checklist | `docs/` (the first four) |
+| [examples/vitis/](examples/vitis/) | Grapevine worked example containing datasets, analysis steps, 30 projects (17 active/gated + 13 archived), index, ranking, defaults, not-kept list, consistency checks, and a map of the projects onto the six dimensions; start with [examples/vitis/README.md](examples/vitis/README.md) | `data/`, `analyses/`, `projects/`, `docs/`, `CHECK.md` |
 
-Plain-text paths in older pages (for example `docs/RANKING.md` or `data/DOWNLOADS.md`) refer to the earlier layout: `data/`, `analyses/` and `projects/` are now under `examples/vitis/`; `CHECK.md` and the grapevine pages of `docs/` are in `examples/vitis/`; `docs/PREREGISTRATION.md`, `docs/EVIDENCE_LOG_TEMPLATE.md`, `docs/DATA_PREP.md` and `docs/HPC_JOBS.md` are in `templates/`. All links were updated.
+Plain-text paths in older pages (such as `docs/RANKING.md` or `data/DOWNLOADS.md`) reflect the earlier directory layout. Under the current layout, `data/`, `analyses/`, and `projects/` sit inside `examples/vitis/`, together with `CHECK.md` and the grapevine-specific pages formerly in `docs/`. The four reusable templates (`docs/PREREGISTRATION.md`, `docs/EVIDENCE_LOG_TEMPLATE.md`, `docs/DATA_PREP.md`, and `docs/HPC_JOBS.md`) now live in `templates/`. All Markdown links have been updated.
 
 ## The grapevine example
 
-Research directions in grapevine (*Vitis*) genomics that can be done with public data only. Each direction is a roadmap and preregistration framework: a research design, a public-data list, and a command sketch. This repository does not contain analysis scripts or a Snakemake/Nextflow workflow that can be run in one step. [中文](README.zh.md)
+The grapevine (*Vitis*) example gathers research directions that can be pursued using public data alone. Each direction serves as a roadmap and preregistration plan combining a research design, a public-data list, and a command outline. This repository does not include runnable analysis scripts or a single-step Snakemake/Nextflow pipeline. [中文](README.zh.md)
 
-This repository is the analysis guide for three catalogue repositories. The catalogues list tools and methods; this repository says which public data to use, which steps to run, and what question each project answers. Tools are described in the catalogues and only linked from here.
+It acts as the analysis guide for three companion catalogue repositories. Those catalogues document software tools and workflows, whereas this repository specifies which public data to use, which analysis steps to run, and which question each project answers; tools are described in the catalogues and only linked from here.
 
 | Repository | What it holds |
 |---|---|
-| [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome) | Grape pangenome methods: assembly, graphs, SVs, population genomics |
+| [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome) | Grape pangenome methods: assembly, graphs, SVs, and population genomics |
 | [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation) | Gene structure annotation tools and workflows |
 | [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation) | Gene function annotation tools and workflows |
-| vitis-open-directions (this one) | Public datasets, shared analysis steps and ranked projects |
+| vitis-open-directions (this repository) | Public datasets, shared analysis steps, and ranked projects |
 
-Status: draft v0.3.2 (2026-11-14). Scores were frozen on 2026-11-14; later changes are logged in the ranking page. Novelty checks and estimates remain drafts. Pages and status tables were last updated on 2026-11-21.
+The repository is at draft v0.3.2 (2026-11-14). Scores were frozen on 2026-11-14, with later changes recorded on the ranking page; novelty checks and effort estimates remain drafts, and pages and status tables were last updated on 2026-11-21.
 
 ## Ways in
 
-- **By project**: [`examples/vitis/projects/`](examples/vitis/projects/) has one folder per project with the gap, existing work, question, hypotheses and criteria, data, steps, paper split, risks and a plan for a SLURM cluster.
-- **By dataset**: [`examples/vitis/data/`](examples/vitis/data/) has one folder per public dataset: where it is, size, licence, download, preparation and QC.
-- **By analysis step**: [`examples/vitis/analyses/`](examples/vitis/analyses/) has one folder per reusable step: tools at their latest release, commands, outputs and rough HPC resources.
-- **By paper**: [`examples/vitis/INDEX.md`](examples/vitis/INDEX.md) shows which modules each project uses and how each project splits into papers.
-- [`examples/vitis/RANKING.md`](examples/vitis/RANKING.md): scores and reasons for the order.
-- [`examples/vitis/NOT_KEPT.md`](examples/vitis/NOT_KEPT.md): directions that were checked and left out, with the papers that already cover them.
-- [`templates/PREREGISTRATION.md`](templates/PREREGISTRATION.md): the template to fill in before any analysis.
-- [`templates/DATA_PREP.md`](templates/DATA_PREP.md) and [`templates/HPC_JOBS.md`](templates/HPC_JOBS.md): shared conventions and the job template.
-- [`examples/vitis/CHECK.md`](examples/vitis/CHECK.md): link, DOI, accession and consistency checks.
+- Browse by project in [`examples/vitis/projects/`](examples/vitis/projects/), where each project folder lays out the gap, existing work, question, hypotheses and criteria, datasets, steps, paper split, risks, and SLURM cluster plan.
+- Browse by dataset in [`examples/vitis/data/`](examples/vitis/data/), which holds one folder per public dataset detailing its archive location, size, licence, download procedure, preparation, and QC.
+- Browse by analysis step in [`examples/vitis/analyses/`](examples/vitis/analyses/), where each reusable module records tools at their latest release, commands, outputs, and rough HPC resource estimates.
+- Browse by paper in [`examples/vitis/INDEX.md`](examples/vitis/INDEX.md), which tracks the modules used by each project and how projects divide into manuscripts.
+- Read [`examples/vitis/RANKING.md`](examples/vitis/RANKING.md) for the scores and rationale behind the project order.
+- Check [`examples/vitis/NOT_KEPT.md`](examples/vitis/NOT_KEPT.md) for directions that were checked and left out, together with the published papers that already cover them.
+- Complete [`templates/PREREGISTRATION.md`](templates/PREREGISTRATION.md) before starting any analysis.
+- Consult [`templates/DATA_PREP.md`](templates/DATA_PREP.md) and [`templates/HPC_JOBS.md`](templates/HPC_JOBS.md) for shared data conventions and the cluster job template.
+- Review [`examples/vitis/CHECK.md`](examples/vitis/CHECK.md) for link, DOI, accession, and consistency checks.
 
 ## Projects
 
-Ranked by the sum of public-data feasibility, novelty, and effort scores (see docs/RANKING.md). Tier follows the effort score, assigned by the upper end of each estimate: Quick = 6 weeks or less; Medium = more than 6 weeks, up to 4 months; Large = more than 4 months or a high-risk step. "continued" marks work started earlier and restarted here from public data under a new preregistration.
+Projects are ranked by the sum of their public-data feasibility, novelty, and effort scores (see docs/RANKING.md). Tiers follow the upper bound of each effort estimate: Quick is 6 weeks or less, Medium is more than 6 weeks up to 4 months, and Large is more than 4 months or includes a high-risk step. In the Origin column, "continued" marks work started earlier and restarted here from public data under a new preregistration.
 
 | # | Project | Tier | Papers | Origin |
 |---|---|---|---|---|
@@ -92,19 +92,18 @@ Ranked by the sum of public-data feasibility, novelty, and effort scores (see do
 
 ## Scope
 
-Public data only: INSDC (NCBI, ENA, DDBJ), NGDC, GEO, Zenodo, figshare, and similar archives. No unpublished data or results are included, and the planned figures state hypotheses and criteria only. Organelle genomes, TE library construction, and population recombination maps have method-level pages in projects 23 to 26 (see docs/METHOD_LINES.md); project 10 uses published linkage maps, or LD-based rates only as an input.
+All projects rely exclusively on public archives, including INSDC (NCBI, ENA, DDBJ), NGDC, GEO, Zenodo, figshare, and similar repositories. No unpublished data or results are included, and planned figures state hypotheses and criteria only. Organelle genomes, TE library construction, and population recombination maps are documented at the method level in projects 23 to 26 (see docs/METHOD_LINES.md); project 10 uses published linkage maps, or takes LD-based rates only as an input.
 
-Items marked [待确认] have not been verified yet.
+Items marked [待确认] have not yet been verified.
 
 ## Licence
 
-Text and tables: [CC BY 4.0](LICENSE). Datasets keep the licences stated in each data module.
+Text and tables are released under [CC BY 4.0](LICENSE). Datasets retain the licences stated in each data module.
 
-**New here?** See [START_HERE.md](START_HERE.md) for the status of every project, a suggested restart order and the working rules. [中文](START_HERE.zh.md)
+First-time readers can start with [START_HERE.md](START_HERE.md) for the status of every project, a suggested restart order, and the working rules. [中文](START_HERE.zh.md)
 
-Status addendum, 2026-11-21 (UTC+8): projects 23 to 26 were added at method level and are listed in the table above. They cover parentage checks, recombination maps, TE annotation methods and mitochondrial genomes, which the Scope section above describes as handled elsewhere; see [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md). Defaults for open items: [examples/vitis/DEFAULTS.md](examples/vitis/DEFAULTS.md). Current status of every project: [START_HERE.md](START_HERE.md), as of 2026-11-21. Scores in the ranking page are unchanged and were not set for projects 23 to 26.
+Status addendum, 2026-11-21 (UTC+8): Projects 23 to 26 were added at the method level and appear in the table above. They cover parentage checks, recombination maps, TE annotation methods, and mitochondrial genomes, which the Scope section notes as handled elsewhere; see [examples/vitis/METHOD_LINES.md](examples/vitis/METHOD_LINES.md). Defaults for open items are listed in [examples/vitis/DEFAULTS.md](examples/vitis/DEFAULTS.md), and the status of every project as of 2026-11-21 is recorded in [START_HERE.md](START_HERE.md). Scores on the ranking page remain unchanged, and projects 23 to 26 have not been scored.
 
-Status addendum, 2026-12-04 (UTC+8): project 27 (model-based TE and tandem repeats across Vitaceae) was added with a plan and a STATUS page and is listed in the table above. It is not scored on the ranking page.
+Status addendum, 2026-12-04 (UTC+8): Project 27 (model-based TE and tandem repeats across Vitaceae) was added with a plan and a STATUS page and appears in the table above; it is not scored on the ranking page.
 
-
-Navigation update, 2026-12-16 (UTC+8): the working list is 30 projects: 17 active/gated + 13 archived. Current layers are in [examples/vitis/RANKING.md](examples/vitis/RANKING.md) and [examples/vitis/INDEX.md](examples/vitis/INDEX.md). The dimension table and the status snapshot above stay as history. Where they still say that a merge or a downgrade is waiting for confirmation, the 2026-12-16 ranking is the later decision.
+Navigation update, 2026-12-16 (UTC+8): The working list contains 30 projects (17 active/gated + 13 archived), with current layers maintained in [examples/vitis/RANKING.md](examples/vitis/RANKING.md) and [examples/vitis/INDEX.md](examples/vitis/INDEX.md). The dimension table and the status snapshot above remain as a historical record; where they still state that a merge or downgrade awaits confirmation, the 2026-12-16 ranking takes precedence.

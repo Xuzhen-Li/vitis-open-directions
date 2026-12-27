@@ -398,3 +398,25 @@ DOIs checked against Crossref on 2026-12-24. Papers under CC BY-NC or CC BY-NC-N
 | 2024 | Wang, Ding, Li et al. | Biography of Vitis genomics: recent advances and prospective | Horticulture Research | [10.1093/hr/uhae128](https://doi.org/10.1093/hr/uhae128) | CC BY（Crossref） |
 | 2025 | Hou, Xu, Dong et al. | The cytonuclear interactions during grapevine domestication | Journal of Integrative Plant Biology | [10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968) | CC BY 4.0 |
 | 2025 | Kopalli, Arslan, Morales-Díaz et al. | Toward a standardized framework for pangenome graph evaluation: assessing crop plant pangenome variation graph construction from multiple assemblies | GigaScience | [10.1093/gigascience/giaf121](https://doi.org/10.1093/gigascience/giaf121) | CC BY（Crossref） |
+
+## Schematic diagrams drawn for this repository (2026-12-27)
+
+These three diagrams were drawn for this repository to summarise its framework, the project layers and one project plan. They are not taken from a publication and are not results.
+
+### Gap framework ([read the chapter](../../framework/GAP_FRAMEWORK.md))
+
+![Diagram of the six-dimension public-data gap audit framework.](../diagrams_20261227/vod_six_dim_gap_audit.png)
+
+*The six-dimension public-data gap audit framework: the data and resources base, five biological dimensions, and four audit gates leading to a verified open research direction.* Original schematic diagram for this repository.
+
+### Project 18 ([read the project](../../examples/vitis/projects/18-vitis-muscadinia-centromeres/README.md))
+
+![Schematic of the ancestral chromosome fusion behind Vitis chr7.](../diagrams_20261227/vod_chr7_fusion_schematic.png)
+
+*Schematic of the ancestral chromosome fusion behind* Vitis *chr7, comparing* Muscadinia *chr7 and chr20 with* Vitis *chr7 and marking the fusion breakpoint junction and the kept centromere.* Original schematic diagram for this repository.
+
+### Project layers ([read the ranking](../../examples/vitis/RANKING.md))
+
+![Tier map of the 30 public-data projects: 17 active or gated and 13 archived.](../diagrams_20261227/vod_30_projects_tier_map.png)
+
+*The 30 public-data projects in four layers: Tier 0 data base (2), Tier 1 priority line (8), Tier 2 gated (7), and archived or closed (13).* Original schematic diagram for this repository.

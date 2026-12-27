@@ -25,6 +25,10 @@ Illustrations from published open-access papers and public photograph collection
 *The 'Common Muscadine' grape (Muscadinia rotundifolia), a hand-coloured engraving after a drawing by Augusta Innes Withers, from John Lindley's Pomological Magazine (1827–1828).* Engraving: Augusta Innes Withers; scan: BernardM. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_Muscadine_grape_RHS.jpeg). Licence: public domain; reproduced unchanged.
 
 
+![Schematic of the ancestral chromosome fusion behind Vitis chr7: Muscadinia chr7 and chr20 compared with Vitis chr7, marking the fusion breakpoint junction and the kept centromere.](../../../../figures/diagrams_20261227/vod_chr7_fusion_schematic.png)
+
+*Schematic of the ancestral chromosome fusion behind* Vitis *chr7.* Muscadinia rotundifolia *(2n = 40) chr7 and chr20 are drawn above* Vitis vinifera *(2n = 38) chr7, with the fusion breakpoint junction and the kept centromere (marked with a question mark) on the* Vitis *chromosome. The two boxes name the checks in this project: a two-sided scan of the fusion point for interstitial telomeric repeats or a remnant centromeric satellite, and the centromere gate with Chardonnay CENH3 ChIP-seq calibration. Original schematic diagram for this repository; it is not a result.*
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged. The project stays paused. Nothing below is a paper.
