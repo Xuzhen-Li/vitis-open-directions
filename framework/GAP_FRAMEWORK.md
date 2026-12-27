@@ -4,6 +4,10 @@ Written 2026-11-21 (UTC+8). [中文](GAP_FRAMEWORK.zh.md)
 
 This page describes how to find, test and rank open research gaps in one species using public data only. It is written so that it can be used for any species. The grapevine pages in [examples/vitis/](../examples/vitis/) are the worked example; each dimension below names the grapevine projects that show it in practice. Scoring rules are in [EVALUATION_RUBRIC.md](EVALUATION_RUBRIC.md); the steps for a new species are in [SPECIES_TRANSFER_GUIDE.md](SPECIES_TRANSFER_GUIDE.md).
 
+![Diagram of the six-dimension public-data gap audit framework: the data and resources base, five biological dimensions, and four audit gates leading to a verified open research direction.](../figures/diagrams_20261227/vod_six_dim_gap_audit.png)
+
+*The six-dimension public-data gap audit framework. Data and resources form the base; the other five dimensions are biological. Each candidate gap then passes four gates (literature, archive APIs, preregistration and stop rules) before it counts as a verified open research direction. Original schematic diagram for this repository.*
+
 ## Four checks for every candidate gap
 
 No analysis starts until a candidate gap has passed all four:

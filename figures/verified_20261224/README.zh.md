@@ -398,3 +398,19 @@ DOI 已于 2026-12-24 在 Crossref 核对。CC BY-NC 或 CC BY-NC-ND 的论文�
 | 2024 | Wang, Ding, Li et al. | Biography of Vitis genomics: recent advances and prospective | Horticulture Research | [10.1093/hr/uhae128](https://doi.org/10.1093/hr/uhae128) | CC BY（Crossref） |
 | 2025 | Hou, Xu, Dong et al. | The cytonuclear interactions during grapevine domestication | Journal of Integrative Plant Biology | [10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968) | CC BY 4.0 |
 | 2025 | Kopalli, Arslan, Morales-Díaz et al. | Toward a standardized framework for pangenome graph evaluation: assessing crop plant pangenome variation graph construction from multiple assemblies | GigaScience | [10.1093/gigascience/giaf121](https://doi.org/10.1093/gigascience/giaf121) | CC BY（Crossref） |
+
+## 为本仓库绘制的示意图（2026-12-27）
+
+下面两张示意图为本仓库绘制，用来概括框架和一个项目的计划。它们不是取自已发表文献，也不是研究结果。
+
+### 缺口框架（[阅读本章](../../framework/GAP_FRAMEWORK.zh.md)）
+
+![六维度公开数据缺口审查框架示意图。](../diagrams_20261227/vod_six_dim_gap_audit.png)
+
+*六维度公开数据缺口审查框架：数据与资源底座、五个生物学维度，以及通向已核验开放研究方向的四道审查关口。* 本图为本仓库原创示意图。
+
+### 项目 18（[阅读该项目](../../examples/vitis/projects/18-vitis-muscadinia-centromeres/README.md)）
+
+![Vitis chr7 祖先染色体融合示意图。](../diagrams_20261227/vod_chr7_fusion_schematic.png)
+
+*Vitis chr7 祖先染色体融合示意图，将 Muscadinia 的 chr7 和 chr20 与 Vitis 的 chr7 对照，标出融合断点连接处和保留下来的着丝粒。* 本图为本仓库原创示意图。
