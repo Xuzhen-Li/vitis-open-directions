@@ -4,6 +4,15 @@
 
 Rank 3 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Genome organisation of endogenous florendoviruses integrated in plant genomes, including grapevine.](../../../../figures/verified_20261224/G12_M099_florendovirus_genome_organization_PMC4241990_fig1.jpg)
+
+*Genome organisation of endogenous florendoviruses integrated in plant genomes, including grapevine.* Geering ADW, Maumus F, Copetti D et al. (2014). *Nature Communications* 5, Fig. 1. [doi:10.1038/ncomms6269](https://doi.org/10.1038/ncomms6269) (PMC4241990). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 Endogenous florendovirus insertions were described from single references. Presence/absence of each insertion across haplotypes and wild *Vitis* is not catalogued [待确认].

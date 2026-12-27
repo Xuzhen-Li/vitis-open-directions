@@ -11,6 +11,23 @@
 
 Rank 11 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Overview of gene expression prediction models built from proximal gene sequence in crop plant reference genomes.](../../../../figures/verified_20261227/P11_peleke2024_fig1_expression_prediction_model_overview.jpg)
+
+*Overview of gene expression prediction models built from proximal gene sequence in crop plant reference genomes.* Peleke, Zumkeller, Gültas, Schmitt, Szymański (2024). *Nature Communications*, Fig. 1. [doi:10.1038/s41467-024-47744-0](https://doi.org/10.1038/s41467-024-47744-0) (PMC11045779). Licence: CC BY 4.0; reproduced unchanged.
+
+![Overview of the agronomic nucleotide transformer, a foundational language model for edible plant genomes.](../../../../figures/verified_20261227/P11_mendozarev2024_fig1_agront_overview.jpg)
+
+*Overview of the agronomic nucleotide transformer, a foundational language model for edible plant genomes.* Mendoza-Revilla, Trop, Gonzalez, Roller, Dalla-Torre, de Almeida et al. (2024). *Communications Biology*, Fig. 1. [doi:10.1038/s42003-024-06465-2](https://doi.org/10.1038/s42003-024-06465-2) (PMC11233511). Licence: CC BY 4.0; reproduced unchanged.
+
+![Overview of PlantCAD2, a DNA foundation model for interpreting genomes across flowering plants.](../../../../figures/verified_20261227/P11_plantcad2_2026_fig1_model_overview.png)
+
+*Overview of PlantCAD2, a DNA foundation model for interpreting genomes across flowering plants.* Zhai, Gokaslan, Hsu, Chen, Liu, Marroquin et al. (2026). *Cell Genomics*, Figure 1. [doi:10.1016/j.xgen.2026.101329](https://doi.org/10.1016/j.xgen.2026.101329) (PMC13576720). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
+
+
 ## Gap
 
 Sequence-to-expression models and plant foundation models have not been evaluated on grape in a journal paper [待确认: only a conference abstract found].

@@ -4,6 +4,27 @@
 
 Rank 18 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Schematic of plant centromere architectures and intraspecies centromere diversity in Arabidopsis.](../../../../figures/verified_20261227/P18_naish2024_fig1_plant_centromere_architectures.jpg)
+
+*Schematic of plant centromere architectures and intraspecies centromere diversity in Arabidopsis.* Naish (2024). *The New Phytologist*, Fig. 1. [doi:10.1111/nph.20149](https://doi.org/10.1111/nph.20149) (PMC11579429). Licence: CC BY 4.0; reproduced unchanged.
+
+![Schematic of centromeric repeat units in the PN_T2T grapevine genome and the distribution of repeat unit lengths.](../../../../figures/verified_20261227/P18_shi2023_fig3_pnt2t_centromeric_repeat_units.jpg)
+
+*Schematic of centromeric repeat units in the PN_T2T grapevine genome and the distribution of repeat unit lengths.* Shi, Cao, Wang, Huang, Wang, Liu et al. (2023). *Horticulture Research*, Figure 3. [doi:10.1093/hr/uhad061](https://doi.org/10.1093/hr/uhad061) (PMC10199708). Licence: CC BY 4.0; reproduced unchanged.
+
+![Higher-order repeat (HOR) analysis of an Arabidopsis centromere with TRASH.](../../../../figures/verified_20261227/P18_trash2023_fig5_arabidopsis_centromere_hor.jpg)
+
+*Higher-order repeat (HOR) analysis of an Arabidopsis centromere with TRASH.* Wlodzimierz, Hong, Henderson, Alkan (2023). *Bioinformatics*, Figure 5. [doi:10.1093/bioinformatics/btad308](https://doi.org/10.1093/bioinformatics/btad308) (PMC10199239). Licence: CC BY 4.0; reproduced unchanged.
+
+![The 'Common Muscadine' grape (Muscadinia rotundifolia), a hand-coloured engraving after a drawing by Augusta Innes Withers, from John Lindley's Pomological Magazine (1827–1828).](../../../../figures/verified_20261227/PH_muscadinia_rotundifolia_common_muscadine_engraving.jpeg)
+
+*The 'Common Muscadine' grape (Muscadinia rotundifolia), a hand-coloured engraving after a drawing by Augusta Innes Withers, from John Lindley's Pomological Magazine (1827–1828).* Engraving: Augusta Innes Withers; scan: BernardM. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_Muscadine_grape_RHS.jpeg). Licence: public domain; reproduced unchanged.
+
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged. The project stays paused. Nothing below is a paper.

@@ -11,6 +11,27 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: new · Status: draft, 2026-11-25; the defining question is open · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Recombination across repeats turns the major isoform of a plant mitochondrial genome into minor isoforms.](../../../../figures/verified_20261224/S11_mito2019_fig5_isoform_recombination_schematic.png)
+
+*Recombination across repeats turns the major isoform of a plant mitochondrial genome into minor isoforms.* Kozik A et al. (2019). The alternative reality of plant mitochondrial DNA: one ring does not rule them all. *PLOS Genetics* 15, Fig. 5 (schematic part). [doi:10.1371/journal.pgen.1008373](https://doi.org/10.1371/journal.pgen.1008373) (PMC6742443). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Heteroplasmy segregates as cells divide, until daughter cells become homoplasmic.](../../../../figures/verified_20261224/S10_inheritance2025_fig3_heteroplasmy_segregation.png)
+
+*Heteroplasmy segregates as cells divide, until daughter cells become homoplasmic.* Chung KP (2025). *Plant Physiology*, Fig. 3. [doi:10.1093/plphys/kiaf168](https://doi.org/10.1093/plphys/kiaf168) (PMC12079397). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Mitogenome structures from Oatk: assembly graphs for representative mitogenomes, distances between repeats, gene-count statistics and minicircle read counts.](../../../../figures/verified_20261224/oatk2025_fig3_mitogenome_assembly_graphs.png)
+
+*Mitogenome structures from Oatk: assembly graphs for representative mitogenomes, distances between repeats, gene-count statistics and minicircle read counts.* Zhou C, Brown M, Blaxter M et al. (2025). Oatk: a de novo assembly tool for complex plant organelle genomes. *Genome Biology* 26, Fig. 3. [doi:10.1186/s13059-025-03676-6](https://doi.org/10.1186/s13059-025-03676-6). Licence: CC BY 4.0; reproduced unchanged.
+
+![Pan-mitogenome and structural variation in grapevine populations: (A) circular representation of the grapevine pan-mitogenome; (B) phylogenetic tree and mitochondrial gene content of 33 Vitis accessions.](../../../../figures/verified_20261224/cytonuclear2025_fig1_grape_pan_mitogenome.png)
+
+*Pan-mitogenome and structural variation in grapevine populations: (A) circular representation of the grapevine pan-mitogenome; (B) phylogenetic tree and mitochondrial gene content of 33 Vitis accessions.* Hou S, Xu X, Dong Y et al. (2025). The cytonuclear interactions during grapevine domestication. *Journal of Integrative Plant Biology* 67, Fig. 1. [doi:10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 A grape pan-mitogenome and NUMT and NUPT counts already exist for 33 accessions. What was not found is a systematic analysis on PN_T2T that (i) keeps recombination-derived mitochondrial configurations as assembly graphs, (ii) exports NUMT and NUPT masks for nuclear variant calling, and (iii) tests heteroplasmy only after organelle-derived nuclear reads are filtered out [待确认: repeat the search before writing].

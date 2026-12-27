@@ -11,6 +11,19 @@
 
 Rank 21 of 22 (score F 1 + N 2 + E 2 = 5; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Genome-wide association analysis of Fv/Fm after heat treatment in grapevine germplasm: Manhattan plot and Q-Q plot (a), and a regional association plot on chromosome 4 (b).](../../../../figures/verified_20261224/G03_M018_grape_gwas_manhattan_qq_PMC13705109_fig3.png)
+
+*Genome-wide association analysis of Fv/Fm after heat treatment in grapevine germplasm: Manhattan plot and Q-Q plot (a), and a regional association plot on chromosome 4 (b).* Wu W, Sun L, Xu R et al. (2026). *International Journal of Molecular Sciences*, Fig. 3. [doi:10.3390/ijms27209214](https://doi.org/10.3390/ijms27209214) (PMC13705109). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
+
+![Genomic selection in self-pollinated and cross-pollinated crop breeding, with training and breeding populations.](../../../../figures/verified_20261224/S08_genomicselection2020_fig2_gs_breeding_procedure.png)
+
+*Genomic selection in self-pollinated and cross-pollinated crop breeding, with training and breeding populations.* Xu Y et al. (2020). *Plant Communications* 1, Fig. 2. [doi:10.1016/j.xplc.2019.100005](https://doi.org/10.1016/j.xplc.2019.100005) (PMC7747995). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+
 ## Gap
 
 No meta-analysis of grape GWAS summary statistics was found, genomic prediction between wild species and *V. vinifera* was not found, and SV-based markers for breeding were not found. All depend on public phenotypes [待确认].

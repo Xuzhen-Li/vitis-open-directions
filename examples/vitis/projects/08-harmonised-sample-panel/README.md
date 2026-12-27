@@ -4,6 +4,19 @@
 
 Rank 8 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![First-degree relationship network of 335 Vitis accessions from the resequencing of 472 accessions.](../../../../figures/verified_20261227/P08_liang2019_fig5_first_degree_relationship_network.jpg)
+
+*First-degree relationship network of 335 Vitis accessions from the resequencing of 472 accessions.* Liang, Duan, Sheng, Zhu, Ni, Shao et al. (2019). *Nature Communications*, Fig. 5. [doi:10.1038/s41467-019-09135-8](https://doi.org/10.1038/s41467-019-09135-8) (PMC6416300). Licence: CC BY 4.0; reproduced unchanged.
+
+![Using linkage information to compare sequencing datasets and detect sample swaps and misannotations.](../../../../figures/verified_20261227/P08_yoo2020_fig1_sample_swap_detection_schematic.jpg)
+
+*Using linkage information to compare sequencing datasets and detect sample swaps and misannotations.* Javed, Farjoun, Fennell, Epstein, Bernstein, Shoresh (2020). *Nature Communications*, Fig. 1. [doi:10.1038/s41467-020-17453-5](https://doi.org/10.1038/s41467-020-17453-5) (PMC7391710). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged.

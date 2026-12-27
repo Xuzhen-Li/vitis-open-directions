@@ -11,6 +11,19 @@
 
 Rank 22 of 22 (score F 1 + N 1 + E 2 = 4; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Evolutionary model of sex determination in grapevine: from a hermaphrodite ancestor to dioecy in wild vines, and back to hermaphrodite flowers in cultivated grapevine.](../../../../figures/verified_20261224/S04_sex2020_fig6_grapevine_sex_determination_model.png)
+
+*Evolutionary model of sex determination in grapevine: from a hermaphrodite ancestor to dioecy in wild vines, and back to hermaphrodite flowers in cultivated grapevine.* Massonnet M, Cochetel N, Minio A et al., Cantù D (2020). *Nature Communications* 11, Fig. 6. [doi:10.1038/s41467-020-16700-z](https://doi.org/10.1038/s41467-020-16700-z) (PMC7283251). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Sex-chromosomal aneuploidies detected with ancient DNA: Rx and Ry estimates for 575 ancient human genomes, with site locations and timeline. Shown as a method example from human ancient DNA.](../../../../figures/verified_20261224/aneuploidy2024_fig1_sex_chromosome_ratios.png)
+
+*Sex-chromosomal aneuploidies detected with ancient DNA: Rx and Ry estimates for 575 ancient human genomes, with site locations and timeline. Shown as a method example from human ancient DNA.* Anastasiadou K, Silva M, Booth T et al. (2024). Detection of chromosomal aneuploidy in ancient genomes. *Communications Biology* 7, Fig. 1. [doi:10.1038/s42003-023-05642-z](https://doi.org/10.1038/s42003-023-05642-z). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 The sex-determining region has been assembled and compared across Vitaceae genera. Population-level haplotype diversity of the region was not found: M and F haplotypes in wild panels with recorded sex, and H haplotypes, which occur mainly in cultivated grapes. Functional validation of *Muscadinia* candidate genes needs experiments and is out of scope here.

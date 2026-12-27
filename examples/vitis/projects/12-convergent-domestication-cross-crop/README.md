@@ -11,6 +11,15 @@
 
 Rank 12 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Four models of grapevine domestication: single origin, multiple origins, introgression from cultivated into wild vines, and introgression from wild into cultivated vines.](../../../../figures/verified_20261224/S03_domestication2021_fig2_domestication_models.png)
+
+*Four models of grapevine domestication: single origin, multiple origins, introgression from cultivated into wild vines, and introgression from wild into cultivated vines.* Grassi F, De Lorenzis G, You FM (2021). *International Journal of Molecular Sciences* 22, Fig. 2. [doi:10.3390/ijms22094518](https://doi.org/10.3390/ijms22094518) (PMC8123694). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+
 ## Gap
 
 Domestication scans exist for many crops, but grape has not been compared with other fruit or field crops using one pipeline and a gene-matched null [待确认].

@@ -11,6 +11,23 @@
 
 Rank 4 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Identification of viruses and viroids from grapevine transcriptomes: analysis procedure, berry tissues sampled, and contigs assigned to each virus.](../../../../figures/verified_20261227/P04_jo2015_fig1_virus_detection_transcriptome_workflow.jpg)
+
+*Identification of viruses and viroids from grapevine transcriptomes: analysis procedure, berry tissues sampled, and contigs assigned to each virus.* Jo, Choi, Kyong Cho, Yoon, Choi, Kyong Cho (2015). *Scientific Reports*, Figure 1. [doi:10.1038/srep15841](https://doi.org/10.1038/srep15841) (PMC4623741). Licence: CC BY 4.0; reproduced unchanged.
+
+![Schematic of a virome study of three Indian grapevine cultivars using mRNA and sRNA-seq datasets.](../../../../figures/verified_20261227/P04_sidharthan2020_fig1_grapevine_virome_schematic.jpg)
+
+*Schematic of a virome study of three Indian grapevine cultivars using mRNA and sRNA-seq datasets.* Sidharthan, Sevanthi, Jaiswal, Baranwal (2020). *Frontiers in Microbiology*, FIGURE 1. [doi:10.3389/fmicb.2020.01232](https://doi.org/10.3389/fmicb.2020.01232) (PMC7289960). Licence: CC BY; reproduced unchanged.
+
+![Benchmark of high-throughput sequencing for virus detection in grapevine: detection sensitivity over in silico dilutions and diagnostic statistics of assemblers and ensembles.](../../../../figures/verified_20261227/P04_htsv2024_fig1_detection_sensitivity_benchmark.jpg)
+
+*Benchmark of high-throughput sequencing for virus detection in grapevine: detection sensitivity over in silico dilutions and diagnostic statistics of assemblers and ensembles.* Stevens, Al Rwahnih, Tomassoli (2024). *Viruses*, Figure 1. [doi:10.3390/v16121957](https://doi.org/10.3390/v16121957) (PMC11680390). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 Single datasets have been mined for viruses. A systematic screen of all public *Vitis* RNA-seq (and unmapped WGS reads) with library type, tissue and country recorded was not found.

@@ -11,6 +11,31 @@
 
 Rank 20 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Workflow of a plant ancient DNA study: sample recording, decontamination, extraction, single-stranded library preparation, mapping, damage authentication and metagenomic assessment.](../../../../figures/verified_20261224/S05_paleogenomics2019_fig3_plant_adna_workflow.png)
+
+*Workflow of a plant ancient DNA study: sample recording, decontamination, extraction, single-stranded library preparation, mapping, damage authentication and metagenomic assessment.* Pont C, Wagner S, Kremer A, Orlando L, Plomion C, Salse J (2019). *Genome Biology* 20, Fig. 3. [doi:10.1186/s13059-019-1627-1](https://doi.org/10.1186/s13059-019-1627-1) (PMC6369560). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Principle of hybridisation capture: labelled probes bind target DNA fragments, which are then pulled down and sequenced.](../../../../figures/verified_20261224/S06_capture2021_fig1_hybridisation_capture_schematic.png)
+
+*Principle of hybridisation capture: labelled probes bind target DNA fragments, which are then pulled down and sequenced.* Armbrecht L et al. (2021). *Scientific Reports* 11, Fig. 1. [doi:10.1038/s41598-021-82578-6](https://doi.org/10.1038/s41598-021-82578-6) (PMC7864908). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Precision and recall of different mapping strategies in DNAharvester on simulated samples.](../../../../figures/verified_20261224/dnaharvester2026_fig3_mapping_precision_recall.png)
+
+*Precision and recall of different mapping strategies in DNAharvester on simulated samples.* Sharif MB, Kutschera VE, Oskolkov N et al. (2026). DNAharvester: a nextflow pipeline for analysing highly degraded DNA from ancient and historical specimens. *Bioinformatics* 42, Fig. 3. [doi:10.1093/bioinformatics/btag782](https://doi.org/10.1093/bioinformatics/btag782). Licence: CC BY 4.0; reproduced unchanged.
+
+![Loess-smoothed trend of archaeological grape pip length through time in Italy, with five key points including the emergence of domesticated forms.](../../../../figures/verified_20261224/italypips2025_fig5_pip_length_domestication.png)
+
+*Loess-smoothed trend of archaeological grape pip length through time in Italy, with five key points including the emergence of domesticated forms.* Ucchesu M, Ivorra S, Bonhomme V et al. (2025). Tracing the emergence of domesticated grapevine in Italy. *PLOS ONE* 20, Fig. 5. [doi:10.1371/journal.pone.0321653](https://doi.org/10.1371/journal.pone.0321653). Licence: CC BY 4.0; reproduced unchanged.
+
+![Researchers in a clean room at the Max Planck Institute for Evolutionary Anthropology in Leipzig, taking precautions to avoid contaminating Neanderthal DNA samples.](../../../../figures/verified_20261224/P_neanderthal_dna_extraction_mpi_eva.jpg)
+
+*Researchers in a clean room at the Max Planck Institute for Evolutionary Anthropology in Leipzig, taking precautions to avoid contaminating Neanderthal DNA samples.* Photo: Max Planck Institute for Evolutionary Anthropology (credit: National Human Genome Research Institute), 2005. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ANeanderthal_DNA_extraction.jpg). Licence: Public domain; reproduced unchanged.
+
+
 ## Gap
 
 Archaeological grape seeds were analysed on linear references. Graph-based mapping, which reduces reference bias, and imputation from a modern panel were not found for grape.

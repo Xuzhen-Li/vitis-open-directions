@@ -11,6 +11,19 @@
 
 Rank 10 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Four models of grapevine domestication: single origin, multiple origins, introgression from cultivated into wild vines, and introgression from wild into cultivated vines.](../../../../figures/verified_20261224/S03_domestication2021_fig2_domestication_models.png)
+
+*Four models of grapevine domestication: single origin, multiple origins, introgression from cultivated into wild vines, and introgression from wild into cultivated vines.* Grassi F, De Lorenzis G, You FM (2021). *International Journal of Molecular Sciences* 22, Fig. 2. [doi:10.3390/ijms22094518](https://doi.org/10.3390/ijms22094518) (PMC8123694). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![From pedigree to local trees and the ancestral recombination graph.](../../../../figures/verified_20261224/G09_M029_arg_pedigree_local_trees_graph_PMC10834162_fig1.jpg)
+
+*From pedigree to local trees and the ancestral recombination graph.* Brandt DYC, Huber CD, Chiang CWK et al. (2024). *Genome Biology and Evolution* 16, Fig. 1. [doi:10.1093/gbe/evae005](https://doi.org/10.1093/gbe/evae005) (PMC10834162). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 ARG methods (Relate, tsinfer with tsdate, SINGER) have been applied to four grape genomes only. ARGs for hundreds of samples, used for domestication timing and allele ages, were not found.

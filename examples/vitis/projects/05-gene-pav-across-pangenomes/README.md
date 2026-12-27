@@ -4,6 +4,19 @@
 
 Rank 5 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Layout of a graph pangenome study: building the graph, sources of missing heritability (incomplete LD, allelic and locus heterogeneity), and applications in genomic selection, marker-assisted selection and gene editing.](../../../../figures/verified_20261224/S13_pangenome2022_edfig1_graph_pangenome_breeding_layout.png)
+
+*Layout of a graph pangenome study: building the graph, sources of missing heritability (incomplete LD, allelic and locus heterogeneity), and applications in genomic selection, marker-assisted selection and gene editing.* Zhou Y et al. (2022). *Nature* 606, Extended Data Fig. 1. [doi:10.1038/s41586-022-04808-9](https://doi.org/10.1038/s41586-022-04808-9) (PMC9200638). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.](../../../../figures/verified_20261227/P29_denton2014_fig1_misassembly_misannotation.jpg)
+
+*Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.* Denton, Lugo-Martinez, Tucker, Schrider, Warren, Hahn et al. (2014). *PLoS Computational Biology*, Figure 1. [doi:10.1371/journal.pcbi.1003998](https://doi.org/10.1371/journal.pcbi.1003998) (PMC4256071). Licence: CC BY; reproduced unchanged.
+
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the scope update of 2026-11-26 or from the plan below, this section applies. Earlier text is kept unchanged.

@@ -11,6 +11,19 @@
 
 Rank 2 of 22 (score F 3 + N 2 + E 3 = 8; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Organisation of the Arabidopsis thaliana nucleolus organizer regions (NORs), which abut the telomeres, and of a single 45S rRNA gene repeat.](../../../../figures/verified_20261227/P02_fultz2023_fig1_arabidopsis_nor_organization.jpg)
+
+*Organisation of the Arabidopsis thaliana nucleolus organizer regions (NORs), which abut the telomeres, and of a single 45S rRNA gene repeat.* Fultz, McKinlay, Enganti, Pikaard (2023). *Science Advances*, Fig. 1. [doi:10.1126/sciadv.adj4509](https://doi.org/10.1126/sciadv.adj4509) (PMC10619934). Licence: CC BY 4.0; reproduced unchanged.
+
+![NOR2 of Arabidopsis is organised in distinct rDNA clusters: the NeighbourFinder approach and heat maps of neighbouring rDNA unit types.](../../../../figures/verified_20261227/P02_simsova2021_fig2_nor2_rdna_clusters.jpg)
+
+*NOR2 of Arabidopsis is organised in distinct rDNA clusters: the NeighbourFinder approach and heat maps of neighbouring rDNA unit types.* Sims, Sestini, Elgert, von Haeseler, Schlögelhofer (2021). *Nature Communications*, Fig. 2. [doi:10.1038/s41467-020-20728-6](https://doi.org/10.1038/s41467-020-20728-6) (PMC7810690). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 The number, position and assembled length of 45S and 5S rDNA arrays across near-complete grape and Vitaceae haplotypes have not been compiled [待确认].

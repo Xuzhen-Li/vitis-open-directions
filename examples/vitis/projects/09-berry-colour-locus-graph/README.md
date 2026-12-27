@@ -11,6 +11,19 @@
 
 Rank 9 of 22 (score F 3 + N 1 + E 3 = 7; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![The berry colour locus: the ~10 kb Gret1 retrotransposon inserted in the VvMYBA1 promoter (non-functional allele) compared with the allele that keeps only a solo LTR.](../../../../figures/verified_20261224/G01_M105_gret1_insertion_vvmyba1_alleles_PMC10249860_fig1a.png)
+
+*The berry colour locus: the ~10 kb Gret1 retrotransposon inserted in the VvMYBA1 promoter (non-functional allele) compared with the allele that keeps only a solo LTR.* Nakajima I, Kawahigashi H, Nishitani C et al. (2023). *PLOS ONE*, Fig. 1, panel (a). [doi:10.1371/journal.pone.0286698](https://doi.org/10.1371/journal.pone.0286698) (PMC10249860). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Alleles of VvMybA1: the functional allele, the non-functional white allele carrying Gret1, and the allele with a solo LTR.](../../../../figures/verified_20261224/G02_M105_vvmyba1_alleles_gret1_soloLTR_PMC12038235_fig1.jpg)
+
+*Alleles of VvMybA1: the functional allele, the non-functional white allele carrying Gret1, and the allele with a solo LTR.* Reynard JS, Brodard J, Roquis D et al. (2025). *Horticulture Research*, Fig. 1. [doi:10.1093/hr/uhaf069](https://doi.org/10.1093/hr/uhaf069) (PMC12038235). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 The colour locus and its somatic sports are well described. Genotyping its structural haplotypes from short reads through a graph, across public panels, was not found [待确认].

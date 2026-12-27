@@ -4,6 +4,23 @@
 
 Rank 14 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Signals of deletions, insertions, inversions and tandem duplications in four classes of detection methods: read depth, read pairs, split reads and de novo assembly.](../../../../figures/verified_20261224/S18_commons_sv_detection_signatures.png)
+
+*Signals of deletions, insertions, inversions and tandem duplications in four classes of detection methods: read depth, read pairs, split reads and de novo assembly.* Lorenzo Tattini, Romina D'Aurizio and Alberto Magi, from *Frontiers in Bioengineering and Biotechnology* 2015, [doi:10.3389/fbioe.2015.00092](https://doi.org/10.3389/fbioe.2015.00092). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Signatures_of_SVs_in_various_detection_methods.jpg). Licence: CC BY 4.0; converted from JPG to PNG, content unchanged.
+
+![The four-step pipeline used to build a rice TE insertion polymorphism (TIP) map, with transcriptional and epigenetic features of pangenome TEs.](../../../../figures/verified_20261227/P27_qian2025_fig2_rice_te_insertion_pipeline.jpg)
+
+*The four-step pipeline used to build a rice TE insertion polymorphism (TIP) map, with transcriptional and epigenetic features of pangenome TEs.* Qian, Zhou, Ouyang, Li, Li, Gan et al. (2025). *Nature Communications*, Fig. 2. [doi:10.1038/s41467-025-62887-4](https://doi.org/10.1038/s41467-025-62887-4) (PMC12357961). Licence: CC BY 4.0; reproduced unchanged.
+
+![Vitis amurensis, the Amur grape.](../../../../figures/verified_20261227/PH_vitis_amurensis.jpg)
+
+*Vitis amurensis, the Amur grape.* Photo: Doronenko, 2007. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_amurensis.jpg). Licence: CC BY 2.5; reproduced unchanged.
+
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged.

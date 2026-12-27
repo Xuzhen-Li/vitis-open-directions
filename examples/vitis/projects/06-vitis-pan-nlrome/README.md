@@ -4,6 +4,15 @@
 
 Rank 6 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Domain classes of NLR immune receptors.](../../../../figures/verified_20261224/G13_M102_nlr_domain_classes_PMC13666908_fig1.png)
+
+*Domain classes of NLR immune receptors.* Huang J (2026). *Plants*, Fig. 1. [doi:10.3390/plants15193007](https://doi.org/10.3390/plants15193007) (PMC13666908). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
+
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the plan below, this section applies. Earlier text is kept unchanged.
