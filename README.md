@@ -4,6 +4,18 @@
 
 Instead of presenting a static wish list of ideas, this repository defines a six-dimension audit workflow (data and resources; genome structure and organelles; variation and mobile elements; population, domestication and reproductive systems; expression, regulation and epigenetics; phenotype, function and cross-species comparison). For each candidate gap, it enforces four checks before any analysis begins: literature verification against opened DOIs, public-data availability via archive APIs, preregistered hypotheses and controls, and explicit stop rules. The grapevine example (`examples/vitis/`) applies this workflow end-to-end across public assemblies, pangenome graphs, resequencing panels, RNA-seq, and ancient DNA, pairing every kept direction with verified accessions, reusable analysis modules, and a record of directions checked and left out.
 
+## Figures
+
+Figures for the projects are shown inside each project page. The full set, grouped by project, is on the [figure gallery](figures/verified_20261224/README.md) ([中文](figures/verified_20261224/README.zh.md)).
+
+![An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.](figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.* Photo: AnRo0002, 2014. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A20140606Vitis_vinifera_subsp._sylvestris05.jpg). Licence: CC0; reproduced unchanged.
+
+![Vitis amurensis, the Amur grape.](figures/verified_20261227/PH_vitis_amurensis.jpg)
+
+*Vitis amurensis, the Amur grape.* Photo: Doronenko, 2007. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_amurensis.jpg). Licence: CC BY 2.5; reproduced unchanged.
+
 ## Where things are (layout of 2026-11-21)
 
 | Path | What it holds | Earlier path |

@@ -11,6 +11,23 @@
 
 Rank 7 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![General phenylpropanoid pathway and the flavonoid and stilbene branching pathways in grapevine.](../../../../figures/verified_20261227/P07_vannozzi2012_fig1_phenylpropanoid_stilbene_pathway.jpg)
+
+*General phenylpropanoid pathway and the flavonoid and stilbene branching pathways in grapevine.* Vannozzi, Dry, Fasoli, Zenoni, Lucchin (2012). *BMC Plant Biology*, Figure 1. [doi:10.1186/1471-2229-12-130](https://doi.org/10.1186/1471-2229-12-130) (PMC3433347). Licence: CC BY 2.0; reproduced unchanged.
+
+![Genomic organisation of a 690 kb multi-gene terpene synthase (VvTPS) cluster on grapevine chromosome 18.](../../../../figures/verified_20261227/P07_martin2010_fig2_tps_gene_cluster_chr18.jpg)
+
+*Genomic organisation of a 690 kb multi-gene terpene synthase (VvTPS) cluster on grapevine chromosome 18.* Martin, Aubourg, Schouwey, Daviet, Schalk, Toub et al. (2010). *BMC Plant Biology*, Figure 2. [doi:10.1186/1471-2229-10-226](https://doi.org/10.1186/1471-2229-10-226) (PMC3017849). Licence: CC BY 2.0; reproduced unchanged.
+
+![Numbers of VviTPS-like gene regions on primary contigs and haplotigs of the draft diploid genomes of Cabernet Sauvignon, Carménère and Chardonnay.](../../../../figures/verified_20261227/P07_smit2020_fig3_tps_counts_diploid_genomes.jpg)
+
+*Numbers of VviTPS-like gene regions on primary contigs and haplotigs of the draft diploid genomes of Cabernet Sauvignon, Carménère and Chardonnay.* Smit, Vivier, Young (2020). *Frontiers in Genetics*, FIGURE 3. [doi:10.3389/fgene.2020.00421](https://doi.org/10.3389/fgene.2020.00421) (PMC7216305). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 STS and TPS were catalogued in single references and compared among a few cultivars. Copy-number variation and birth–death rates across many near-complete haplotypes, with array-collapse checks, were not found.

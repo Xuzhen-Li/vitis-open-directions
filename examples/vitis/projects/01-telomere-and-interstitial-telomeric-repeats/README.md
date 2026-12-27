@@ -11,6 +11,23 @@
 
 Rank 1 of 22 (score F 3 + N 2 + E 3 = 8; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Repeat annotation in the PN_T2T grapevine reference genome: dataflow of centromere and telomere prediction, and the chromosomal distribution of telomeres, centromeres and TE types.](../../../../figures/verified_20261227/P01_shi2023_fig2_pnt2t_telomere_centromere_distribution.jpg)
+
+*Repeat annotation in the PN_T2T grapevine reference genome: dataflow of centromere and telomere prediction, and the chromosomal distribution of telomeres, centromeres and TE types.* Shi, Cao, Wang, Huang, Wang, Liu et al. (2023). *Horticulture Research*, Figure 2. [doi:10.1093/hr/uhad061](https://doi.org/10.1093/hr/uhad061) (PMC10199708). Licence: CC BY 4.0; reproduced unchanged.
+
+![tidk output: occurrence of a telomeric-repeat substring along the ten largest pseudomolecules of a Bombus sylvestris genome, with peaks at chromosome ends.](../../../../figures/verified_20261227/P01_tidk2025_fig1_telomeric_repeat_occurrence.jpg)
+
+*tidk output: occurrence of a telomeric-repeat substring along the ten largest pseudomolecules of a Bombus sylvestris genome, with peaks at chromosome ends.* Brown, Manuel Gonzalez de La Rosa, Blaxter, Kelso (2025). *Bioinformatics*, Figure 1. [doi:10.1093/bioinformatics/btaf049](https://doi.org/10.1093/bioinformatics/btaf049) (PMC11814493). Licence: CC BY 4.0; reproduced unchanged.
+
+![Schematic of the telomerase activity cycle with the Arabidopsis-type telomere template.](../../../../figures/verified_20261227/P01_peska2020_fig1_telomerase_cycle_schematic.jpg)
+
+*Schematic of the telomerase activity cycle with the Arabidopsis-type telomere template.* Peska, Garcia (2020). *Frontiers in Plant Science*, Figure 1. [doi:10.3389/fpls.2020.00117](https://doi.org/10.3389/fpls.2020.00117) (PMC7046594). Licence: CC BY; reproduced unchanged.
+
+
 ## Gap
 
 Telomere arrays are reported one assembly at a time. A comparison of telomere array length and interstitial telomeric repeat (ITS) positions across all public near-complete *Vitis* and Vitaceae haplotypes, with assembly technology as a covariate, was not found [待确认: repeat the search before writing].

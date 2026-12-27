@@ -4,6 +4,19 @@
 
 Not scored (see [RANKING.md](../../RANKING.md); opened 2026-12-16, after the frozen scores) · Layer: Tier 1 priority line · Origin: new · Status: plan, 2026-12-16 · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![SyRI workflow for identifying genomic rearrangements and local sequence differences from whole-genome alignments.](../../../../figures/verified_20261227/P29_syri2019_fig2_genome_difference_workflow.jpg)
+
+*SyRI workflow for identifying genomic rearrangements and local sequence differences from whole-genome alignments.* Goel, Sun, Jiao, Schneeberger (2019). *Genome Biology*, Fig. 2. [doi:10.1186/s13059-019-1911-0](https://doi.org/10.1186/s13059-019-1911-0) (PMC6913012). Licence: CC BY 4.0; reproduced unchanged.
+
+![Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.](../../../../figures/verified_20261227/P29_denton2014_fig1_misassembly_misannotation.jpg)
+
+*Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.* Denton, Lugo-Martinez, Tucker, Schrider, Warren, Hahn et al. (2014). *PLoS Computational Biology*, Figure 1. [doi:10.1371/journal.pcbi.1003998](https://doi.org/10.1371/journal.pcbi.1003998) (PMC4256071). Licence: CC BY; reproduced unchanged.
+
+
 ## Gap
 
 The same grape genotype is often published more than once, under different assembly or annotation versions. Gene presence/absence and structural-variant breakpoints that differ between those versions are pipeline noise. [Project 05](../05-gene-pav-across-pangenomes/README.md), [project 06](../06-vitis-pan-nlrome/README.md) and [project 17](../17-large-inversions-in-populations/README.md) need that noise as a number before they call a difference biological. Those projects had named the control and had not counted it.

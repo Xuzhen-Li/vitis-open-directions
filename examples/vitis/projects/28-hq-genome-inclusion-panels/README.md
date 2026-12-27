@@ -4,6 +4,23 @@
 
 Not scored (see [RANKING.md](../../RANKING.md); opened 2026-12-16, after the frozen scores) · Layer: Tier 0 data base · Origin: new · Status: plan, 2026-12-16 · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Merqury assembly spectrum plots for evaluating k-mer completeness of genome assemblies.](../../../../figures/verified_20261227/P28_rhie2020_fig2_merqury_assembly_spectrum.jpg)
+
+*Merqury assembly spectrum plots for evaluating k-mer completeness of genome assemblies.* Rhie, Walenz, Koren, Phillippy (2020). *Genome Biology*, Fig. 2. [doi:10.1186/s13059-020-02134-9](https://doi.org/10.1186/s13059-020-02134-9) (PMC7488777). Licence: CC BY 4.0; reproduced unchanged.
+
+![Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.](../../../../figures/verified_20261227/P30_cochetel2023_fig1_north_american_vitis_leaves_flowers.jpg)
+
+*Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.* Cochetel, Minio, Guarracino, Garcia, Figueroa-Balderas, Massonnet et al. (2023). *Genome Biology*, Fig. 1. [doi:10.1186/s13059-023-03133-2](https://doi.org/10.1186/s13059-023-03133-2) (PMC10729490). Licence: CC BY 4.0; reproduced unchanged.
+
+![Vitis riparia, the riverbank grape.](../../../../figures/verified_20261227/PH_vitis_riparia_usda.jpg)
+
+*Vitis riparia, the riverbank grape.* Photo: Bill Summers, USDA SCS, 1991. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_riparia_(USDA).jpg). Licence: public domain; reproduced unchanged.
+
+
 ## Gap
 
 Public Vitaceae assemblies are cited package by package. A project that compares haplotypes needs one written rule for which assemblies may enter, which FASTA shares coordinates with which gene annotation, and which versioned panel is drawn from that set. No such rule page existed in this repository. Counts below were fixed on 2026-12-16 from the public inventory that this project names rule D. This page does not report a biological result.

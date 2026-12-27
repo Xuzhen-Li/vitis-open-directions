@@ -2,6 +2,9 @@
 
 For a new maintainer or model taking over this repository. [中文](START_HERE.zh.md)
 
+Figures: each project page shows its figures near the top, and the [figure gallery](figures/verified_20261224/README.md) lists all of them by project, with sources and licences.
+
+
 This repository holds grapevine (*Vitis*) genomics projects that use public data only. Each project is a roadmap and preregistration framework: a research design, a public-data list, and a command sketch. It does not contain analysis scripts or a Snakemake/Nextflow workflow that can be run in one step. Some projects continue earlier attempts that stopped before a confirmed result; this page says where each one stands, what to do first, and the rules to follow. Nothing here contains results.
 
 Status as of 2026-11-21 (UTC+8). Items marked [to confirm] were not verified; the older [待确认] tag in other files means the same.

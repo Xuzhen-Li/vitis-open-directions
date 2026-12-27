@@ -4,6 +4,27 @@
 
 Not scored (see [RANKING.md](../../RANKING.md); opened 2026-12-16, after the frozen scores) · Layer: Tier 1 priority line · Origin: new · Status: plan, 2026-12-16 · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.](../../../../figures/verified_20261227/P30_cochetel2023_fig1_north_american_vitis_leaves_flowers.jpg)
+
+*Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.* Cochetel, Minio, Guarracino, Garcia, Figueroa-Balderas, Massonnet et al. (2023). *Genome Biology*, Fig. 1. [doi:10.1186/s13059-023-03133-2](https://doi.org/10.1186/s13059-023-03133-2) (PMC10729490). Licence: CC BY 4.0; reproduced unchanged.
+
+![Graph sensitivity assessment using phased hybrids and their parental North American Vitis species.](../../../../figures/verified_20261227/P30_cochetel2023_fig3_graph_sensitivity_hybrids.jpg)
+
+*Graph sensitivity assessment using phased hybrids and their parental North American Vitis species.* Cochetel, Minio, Guarracino, Garcia, Figueroa-Balderas, Massonnet et al. (2023). *Genome Biology*, Fig. 3. [doi:10.1186/s13059-023-03133-2](https://doi.org/10.1186/s13059-023-03133-2) (PMC10729490). Licence: CC BY 4.0; reproduced unchanged.
+
+![Vitis riparia, the riverbank grape.](../../../../figures/verified_20261227/PH_vitis_riparia_usda.jpg)
+
+*Vitis riparia, the riverbank grape.* Photo: Bill Summers, USDA SCS, 1991. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_riparia_(USDA).jpg). Licence: public domain; reproduced unchanged.
+
+![Grape phylloxera (root form) on a grapevine root.](../../../../figures/verified_20261227/PH_phylloxera_on_grapevine_root.jpg)
+
+*Grape phylloxera (root form) on a grapevine root.* Photo: Joachim Schmid, Forschungsanstalt Geisenheim, 2008. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reblaeuse_an_Wurzel.JPG). Licence: CC BY 3.0 de; reproduced unchanged.
+
+
 ## Gap
 
 Chromosome-level assemblies of grape hybrid rootstocks exist, and resistance loci have been published one gene or one cross at a time. A haplotype catalogue that keeps each hybrid combination as itself, and does not treat the combination as a species, was not the plan of [project 15](../15-graph-introgression/README.md). Project 15 (wild-to-cultivated graph introgression, and multi-species painting of hybrids) is archived. This folder continues only the part that the public assemblies can support: haplotype structure at loci already in the literature.

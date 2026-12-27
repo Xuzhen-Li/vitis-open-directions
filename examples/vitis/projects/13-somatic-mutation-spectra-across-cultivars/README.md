@@ -4,6 +4,23 @@
 
 Rank 13 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Clonal lineages in grapevine: somatic changes accumulate over successive rounds of vegetative propagation and give rise to distinct clonal lineages.](../../../../figures/verified_20261224/S01_clonal2025_fig1_clonal_propagation_lineages.png)
+
+*Clonal lineages in grapevine: somatic changes accumulate over successive rounds of vegetative propagation and give rise to distinct clonal lineages.* Callipo P et al. (2025). *Theoretical and Applied Genetics*, Fig. 1. [doi:10.1007/s00122-025-04986-w](https://doi.org/10.1007/s00122-025-04986-w) (PMC12321930). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Cell layers L1, L2 and L3 of the shoot apical meristem and a periclinal chimera, the basis for layer-specific somatic mutations in clonally propagated vines.](../../../../figures/verified_20261224/S07_chimera2013_fig1_periclinal_meristem_layers.png)
+
+*Cell layers L1, L2 and L3 of the shoot apical meristem and a periclinal chimera, the basis for layer-specific somatic mutations in clonally propagated vines.* Filippis I et al. (2013). *The Plant Journal*, Fig. 1. [doi:10.1111/tpj.12250](https://doi.org/10.1111/tpj.12250) (PMC4223383). Licence: CC BY (licence statement gives no version number); cropped from the published figure, content otherwise unchanged.
+
+![Genetic and methylation variation reconstruct clonal propagation history in Pinot noir: tanglegrams of somatic-SNP and CHG/CG methylation-polymorphism clustering trees, with distance heatmaps.](../../../../figures/verified_20261224/pinotnoir2026_fig6_clonal_history_tanglegram.png)
+
+*Genetic and methylation variation reconstruct clonal propagation history in Pinot noir: tanglegrams of somatic-SNP and CHG/CG methylation-polymorphism clustering trees, with distance heatmaps.* Callipo P, Robinson H, Schmidt M et al. (2026). A dual genome-methylome map of clonal evolution in grapevine. *Genome Biology* 27, Fig. 6. [doi:10.1186/s13059-026-04184-x](https://doi.org/10.1186/s13059-026-04184-x). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 Multi-clone somatic variation has been studied within single cultivars, most extensively in 23 Pinot noir clones. No comparison of mutation spectra across cultivars using a single pipeline was found, and no per-year somatic mutation rate for grape was found in our search [待确认]. Clone-specific SVs reported for Pinot noir lie mostly in repeat and centromere regions, so mapping artefacts must be excluded before any spectrum is built.

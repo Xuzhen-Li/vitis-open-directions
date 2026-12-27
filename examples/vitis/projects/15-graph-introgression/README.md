@@ -11,6 +11,23 @@
 
 Rank 15 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Population genealogy behind the ABBA–BABA (D) statistic and an introgression event.](../../../../figures/verified_20261224/S12_dstat2015_fig1a_abba_baba_genealogy.png)
+
+*Population genealogy behind the ABBA–BABA (D) statistic and an introgression event.* Martin SH, Davey JW, Jiggins CD (2015). *Molecular Biology and Evolution* 32, Fig. 1A. [doi:10.1093/molbev/msu269](https://doi.org/10.1093/molbev/msu269) (PMC4271521). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Relationship among grapevine groups and their heterozygosity: (A) phylogenetic tree with admixture analysis (K = 6); (B) PCA; (C) heterozygosity within five groups; (D) forward simulations under different propagation types.](../../../../figures/verified_20261224/introgression2023_fig1_phylogeny_admixture.png)
+
+*Relationship among grapevine groups and their heterozygosity: (A) phylogenetic tree with admixture analysis (K = 6); (B) PCA; (C) heterozygosity within five groups; (D) forward simulations under different propagation types.* Xiao H, Liu Z, Wang N et al. (2023). Adaptive and maladaptive introgression in grapevine domestication. *PNAS* 120, Fig. 1. [doi:10.1073/pnas.2222041120](https://doi.org/10.1073/pnas.2222041120). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
+
+![Phylogenetic history, introgression signals and geographic correlates of gene flow among North American Vitis: SVDquartets phylogeny with BEAST2 node ages and pairwise D-statistics.](../../../../figures/verified_20261224/navitis2026_fig2_phylogeny_introgression.png)
+
+*Phylogenetic history, introgression signals and geographic correlates of gene flow among North American Vitis: SVDquartets phylogeny with BEAST2 node ages and pairwise D-statistics.* Wang Y, Fiscus CJ, Landis JB et al. (2026). The dynamics of introgression and parallel adaptation across North American Vitis species. *PNAS* 123, Fig. 2. [doi:10.1073/pnas.2607754123](https://doi.org/10.1073/pnas.2607754123). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 Introgression into cultivated grape was mapped with SNPs on linear references. Introgression at the SV level on a graph pangenome, and multi-species haplotype painting of commercial hybrids and rootstocks on T2T or graph references, were not found.

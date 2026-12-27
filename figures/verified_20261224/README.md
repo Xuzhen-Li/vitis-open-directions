@@ -1,5 +1,7 @@
 # Verified figures for vitis-open-directions (added 2026-12-24)
 
+Update 2026-12-27: the figures on this page are now also shown inside the matching project pages, and 38 more verified figures were added in the section "Figures added 2026-12-27" below.
+
 [中文](README.zh.md) · [Figure credits](../../FIGURE_ATTRIBUTION_20261224.md)
 
 This page collects figures for the chapters of this repository: published paper figures, photographs and mechanism schematics. Each figure is listed under the chapter and section it belongs to. The existing chapter files were not changed; follow the link in each heading to read the chapter.
@@ -171,6 +173,216 @@ All figures are public domain, CC0 or CC BY. The source, licence and any change 
 ![Pan-mitogenome and structural variation in grapevine populations: (A) circular representation of the grapevine pan-mitogenome; (B) phylogenetic tree and mitochondrial gene content of 33 Vitis accessions.](cytonuclear2025_fig1_grape_pan_mitogenome.png)
 
 *Pan-mitogenome and structural variation in grapevine populations: (A) circular representation of the grapevine pan-mitogenome; (B) phylogenetic tree and mitochondrial gene content of 33 Vitis accessions.* Hou S, Xu X, Dong Y et al. (2025). The cytonuclear interactions during grapevine domestication. *Journal of Integrative Plant Biology* 67, Fig. 1. [doi:10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968). Licence: CC BY 4.0; reproduced unchanged.
+
+## Figures added 2026-12-27
+
+The figures below were added on 2026-12-27 for the projects that had no figure before, and for a few related projects. They are stored in [../verified_20261227/](../verified_20261227/) and are also shown inside the matching project pages. All are CC BY or public domain; the source, licence and any change are given under each figure.
+
+## Overview, added 2026-12-27 ([read the chapter](../../README.md))
+
+![Vitis amurensis, the Amur grape.](../verified_20261227/PH_vitis_amurensis.jpg)
+
+*Vitis amurensis, the Amur grape.* Photo: Doronenko, 2007. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_amurensis.jpg). Licence: CC BY 2.5; reproduced unchanged.
+
+## Project 01, added 2026-12-27: [01-telomere-and-interstitial-telomeric-repeats](../../examples/vitis/projects/01-telomere-and-interstitial-telomeric-repeats/README.md)
+
+![Repeat annotation in the PN_T2T grapevine reference genome: dataflow of centromere and telomere prediction, and the chromosomal distribution of telomeres, centromeres and TE types.](../verified_20261227/P01_shi2023_fig2_pnt2t_telomere_centromere_distribution.jpg)
+
+*Repeat annotation in the PN_T2T grapevine reference genome: dataflow of centromere and telomere prediction, and the chromosomal distribution of telomeres, centromeres and TE types.* Shi, Cao, Wang, Huang, Wang, Liu et al. (2023). *Horticulture Research*, Figure 2. [doi:10.1093/hr/uhad061](https://doi.org/10.1093/hr/uhad061) (PMC10199708). Licence: CC BY 4.0; reproduced unchanged.
+
+![tidk output: occurrence of a telomeric-repeat substring along the ten largest pseudomolecules of a Bombus sylvestris genome, with peaks at chromosome ends.](../verified_20261227/P01_tidk2025_fig1_telomeric_repeat_occurrence.jpg)
+
+*tidk output: occurrence of a telomeric-repeat substring along the ten largest pseudomolecules of a Bombus sylvestris genome, with peaks at chromosome ends.* Brown, Manuel Gonzalez de La Rosa, Blaxter, Kelso (2025). *Bioinformatics*, Figure 1. [doi:10.1093/bioinformatics/btaf049](https://doi.org/10.1093/bioinformatics/btaf049) (PMC11814493). Licence: CC BY 4.0; reproduced unchanged.
+
+![Schematic of the telomerase activity cycle with the Arabidopsis-type telomere template.](../verified_20261227/P01_peska2020_fig1_telomerase_cycle_schematic.jpg)
+
+*Schematic of the telomerase activity cycle with the Arabidopsis-type telomere template.* Peska, Garcia (2020). *Frontiers in Plant Science*, Figure 1. [doi:10.3389/fpls.2020.00117](https://doi.org/10.3389/fpls.2020.00117) (PMC7046594). Licence: CC BY; reproduced unchanged.
+
+## Project 02, added 2026-12-27: [02-rdna-arrays](../../examples/vitis/projects/02-rdna-arrays/README.md)
+
+![Organisation of the Arabidopsis thaliana nucleolus organizer regions (NORs), which abut the telomeres, and of a single 45S rRNA gene repeat.](../verified_20261227/P02_fultz2023_fig1_arabidopsis_nor_organization.jpg)
+
+*Organisation of the Arabidopsis thaliana nucleolus organizer regions (NORs), which abut the telomeres, and of a single 45S rRNA gene repeat.* Fultz, McKinlay, Enganti, Pikaard (2023). *Science Advances*, Fig. 1. [doi:10.1126/sciadv.adj4509](https://doi.org/10.1126/sciadv.adj4509) (PMC10619934). Licence: CC BY 4.0; reproduced unchanged.
+
+![NOR2 of Arabidopsis is organised in distinct rDNA clusters: the NeighbourFinder approach and heat maps of neighbouring rDNA unit types.](../verified_20261227/P02_simsova2021_fig2_nor2_rdna_clusters.jpg)
+
+*NOR2 of Arabidopsis is organised in distinct rDNA clusters: the NeighbourFinder approach and heat maps of neighbouring rDNA unit types.* Sims, Sestini, Elgert, von Haeseler, Schlögelhofer (2021). *Nature Communications*, Fig. 2. [doi:10.1038/s41467-020-20728-6](https://doi.org/10.1038/s41467-020-20728-6) (PMC7810690). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 04, added 2026-12-27: [04-virus-discovery-in-public-data](../../examples/vitis/projects/04-virus-discovery-in-public-data/README.md)
+
+![Identification of viruses and viroids from grapevine transcriptomes: analysis procedure, berry tissues sampled, and contigs assigned to each virus.](../verified_20261227/P04_jo2015_fig1_virus_detection_transcriptome_workflow.jpg)
+
+*Identification of viruses and viroids from grapevine transcriptomes: analysis procedure, berry tissues sampled, and contigs assigned to each virus.* Jo, Choi, Kyong Cho, Yoon, Choi, Kyong Cho (2015). *Scientific Reports*, Figure 1. [doi:10.1038/srep15841](https://doi.org/10.1038/srep15841) (PMC4623741). Licence: CC BY 4.0; reproduced unchanged.
+
+![Benchmark of high-throughput sequencing for virus detection in grapevine: detection sensitivity over in silico dilutions and diagnostic statistics of assemblers and ensembles.](../verified_20261227/P04_htsv2024_fig1_detection_sensitivity_benchmark.jpg)
+
+*Benchmark of high-throughput sequencing for virus detection in grapevine: detection sensitivity over in silico dilutions and diagnostic statistics of assemblers and ensembles.* Stevens, Al Rwahnih, Tomassoli (2024). *Viruses*, Figure 1. [doi:10.3390/v16121957](https://doi.org/10.3390/v16121957) (PMC11680390). Licence: CC BY 4.0; reproduced unchanged.
+
+![Schematic of a virome study of three Indian grapevine cultivars using mRNA and sRNA-seq datasets.](../verified_20261227/P04_sidharthan2020_fig1_grapevine_virome_schematic.jpg)
+
+*Schematic of a virome study of three Indian grapevine cultivars using mRNA and sRNA-seq datasets.* Sidharthan, Sevanthi, Jaiswal, Baranwal (2020). *Frontiers in Microbiology*, FIGURE 1. [doi:10.3389/fmicb.2020.01232](https://doi.org/10.3389/fmicb.2020.01232) (PMC7289960). Licence: CC BY; reproduced unchanged.
+
+## Project 05, added 2026-12-27: [05-gene-pav-across-pangenomes](../../examples/vitis/projects/05-gene-pav-across-pangenomes/README.md)
+
+![Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.](../verified_20261227/P29_denton2014_fig1_misassembly_misannotation.jpg)
+
+*Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.* Denton, Lugo-Martinez, Tucker, Schrider, Warren, Hahn et al. (2014). *PLoS Computational Biology*, Figure 1. [doi:10.1371/journal.pcbi.1003998](https://doi.org/10.1371/journal.pcbi.1003998) (PMC4256071). Licence: CC BY; reproduced unchanged.
+
+## Project 07, added 2026-12-27: [07-metabolic-gene-families](../../examples/vitis/projects/07-metabolic-gene-families/README.md)
+
+![General phenylpropanoid pathway and the flavonoid and stilbene branching pathways in grapevine.](../verified_20261227/P07_vannozzi2012_fig1_phenylpropanoid_stilbene_pathway.jpg)
+
+*General phenylpropanoid pathway and the flavonoid and stilbene branching pathways in grapevine.* Vannozzi, Dry, Fasoli, Zenoni, Lucchin (2012). *BMC Plant Biology*, Figure 1. [doi:10.1186/1471-2229-12-130](https://doi.org/10.1186/1471-2229-12-130) (PMC3433347). Licence: CC BY 2.0; reproduced unchanged.
+
+![Genomic organisation of a 690 kb multi-gene terpene synthase (VvTPS) cluster on grapevine chromosome 18.](../verified_20261227/P07_martin2010_fig2_tps_gene_cluster_chr18.jpg)
+
+*Genomic organisation of a 690 kb multi-gene terpene synthase (VvTPS) cluster on grapevine chromosome 18.* Martin, Aubourg, Schouwey, Daviet, Schalk, Toub et al. (2010). *BMC Plant Biology*, Figure 2. [doi:10.1186/1471-2229-10-226](https://doi.org/10.1186/1471-2229-10-226) (PMC3017849). Licence: CC BY 2.0; reproduced unchanged.
+
+![Numbers of VviTPS-like gene regions on primary contigs and haplotigs of the draft diploid genomes of Cabernet Sauvignon, Carménère and Chardonnay.](../verified_20261227/P07_smit2020_fig3_tps_counts_diploid_genomes.jpg)
+
+*Numbers of VviTPS-like gene regions on primary contigs and haplotigs of the draft diploid genomes of Cabernet Sauvignon, Carménère and Chardonnay.* Smit, Vivier, Young (2020). *Frontiers in Genetics*, FIGURE 3. [doi:10.3389/fgene.2020.00421](https://doi.org/10.3389/fgene.2020.00421) (PMC7216305). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 08, added 2026-12-27: [08-harmonised-sample-panel](../../examples/vitis/projects/08-harmonised-sample-panel/README.md)
+
+![First-degree relationship network of 335 Vitis accessions from the resequencing of 472 accessions.](../verified_20261227/P08_liang2019_fig5_first_degree_relationship_network.jpg)
+
+*First-degree relationship network of 335 Vitis accessions from the resequencing of 472 accessions.* Liang, Duan, Sheng, Zhu, Ni, Shao et al. (2019). *Nature Communications*, Fig. 5. [doi:10.1038/s41467-019-09135-8](https://doi.org/10.1038/s41467-019-09135-8) (PMC6416300). Licence: CC BY 4.0; reproduced unchanged.
+
+![Using linkage information to compare sequencing datasets and detect sample swaps and misannotations.](../verified_20261227/P08_yoo2020_fig1_sample_swap_detection_schematic.jpg)
+
+*Using linkage information to compare sequencing datasets and detect sample swaps and misannotations.* Javed, Farjoun, Fennell, Epstein, Bernstein, Shoresh (2020). *Nature Communications*, Fig. 1. [doi:10.1038/s41467-020-17453-5](https://doi.org/10.1038/s41467-020-17453-5) (PMC7391710). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 11, added 2026-12-27: [11-sequence-to-function-models](../../examples/vitis/projects/11-sequence-to-function-models/README.md)
+
+![Overview of gene expression prediction models built from proximal gene sequence in crop plant reference genomes.](../verified_20261227/P11_peleke2024_fig1_expression_prediction_model_overview.jpg)
+
+*Overview of gene expression prediction models built from proximal gene sequence in crop plant reference genomes.* Peleke, Zumkeller, Gültas, Schmitt, Szymański (2024). *Nature Communications*, Fig. 1. [doi:10.1038/s41467-024-47744-0](https://doi.org/10.1038/s41467-024-47744-0) (PMC11045779). Licence: CC BY 4.0; reproduced unchanged.
+
+![Overview of the agronomic nucleotide transformer, a foundational language model for edible plant genomes.](../verified_20261227/P11_mendozarev2024_fig1_agront_overview.jpg)
+
+*Overview of the agronomic nucleotide transformer, a foundational language model for edible plant genomes.* Mendoza-Revilla, Trop, Gonzalez, Roller, Dalla-Torre, de Almeida et al. (2024). *Communications Biology*, Fig. 1. [doi:10.1038/s42003-024-06465-2](https://doi.org/10.1038/s42003-024-06465-2) (PMC11233511). Licence: CC BY 4.0; reproduced unchanged.
+
+![Overview of PlantCAD2, a DNA foundation model for interpreting genomes across flowering plants.](../verified_20261227/P11_plantcad2_2026_fig1_model_overview.png)
+
+*Overview of PlantCAD2, a DNA foundation model for interpreting genomes across flowering plants.* Zhai, Gokaslan, Hsu, Chen, Liu, Marroquin et al. (2026). *Cell Genomics*, Figure 1. [doi:10.1016/j.xgen.2026.101329](https://doi.org/10.1016/j.xgen.2026.101329) (PMC13576720). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
+
+## Project 14, added 2026-12-27: [14-te-insertion-polymorphisms-cultivated](../../examples/vitis/projects/14-te-insertion-polymorphisms-cultivated/README.md)
+
+![The four-step pipeline used to build a rice TE insertion polymorphism (TIP) map, with transcriptional and epigenetic features of pangenome TEs.](../verified_20261227/P27_qian2025_fig2_rice_te_insertion_pipeline.jpg)
+
+*The four-step pipeline used to build a rice TE insertion polymorphism (TIP) map, with transcriptional and epigenetic features of pangenome TEs.* Qian, Zhou, Ouyang, Li, Li, Gan et al. (2025). *Nature Communications*, Fig. 2. [doi:10.1038/s41467-025-62887-4](https://doi.org/10.1038/s41467-025-62887-4) (PMC12357961). Licence: CC BY 4.0; reproduced unchanged.
+
+![Vitis amurensis, the Amur grape.](../verified_20261227/PH_vitis_amurensis.jpg)
+
+*Vitis amurensis, the Amur grape.* Photo: Doronenko, 2007. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_amurensis.jpg). Licence: CC BY 2.5; reproduced unchanged.
+
+## Project 18, added 2026-12-27: [18-vitis-muscadinia-centromeres](../../examples/vitis/projects/18-vitis-muscadinia-centromeres/README.md)
+
+![Schematic of plant centromere architectures and intraspecies centromere diversity in Arabidopsis.](../verified_20261227/P18_naish2024_fig1_plant_centromere_architectures.jpg)
+
+*Schematic of plant centromere architectures and intraspecies centromere diversity in Arabidopsis.* Naish (2024). *The New Phytologist*, Fig. 1. [doi:10.1111/nph.20149](https://doi.org/10.1111/nph.20149) (PMC11579429). Licence: CC BY 4.0; reproduced unchanged.
+
+![Schematic of centromeric repeat units in the PN_T2T grapevine genome and the distribution of repeat unit lengths.](../verified_20261227/P18_shi2023_fig3_pnt2t_centromeric_repeat_units.jpg)
+
+*Schematic of centromeric repeat units in the PN_T2T grapevine genome and the distribution of repeat unit lengths.* Shi, Cao, Wang, Huang, Wang, Liu et al. (2023). *Horticulture Research*, Figure 3. [doi:10.1093/hr/uhad061](https://doi.org/10.1093/hr/uhad061) (PMC10199708). Licence: CC BY 4.0; reproduced unchanged.
+
+![Higher-order repeat (HOR) analysis of an Arabidopsis centromere with TRASH.](../verified_20261227/P18_trash2023_fig5_arabidopsis_centromere_hor.jpg)
+
+*Higher-order repeat (HOR) analysis of an Arabidopsis centromere with TRASH.* Wlodzimierz, Hong, Henderson, Alkan (2023). *Bioinformatics*, Figure 5. [doi:10.1093/bioinformatics/btad308](https://doi.org/10.1093/bioinformatics/btad308) (PMC10199239). Licence: CC BY 4.0; reproduced unchanged.
+
+![The 'Common Muscadine' grape (Muscadinia rotundifolia), a hand-coloured engraving after a drawing by Augusta Innes Withers, from John Lindley's Pomological Magazine (1827–1828).](../verified_20261227/PH_muscadinia_rotundifolia_common_muscadine_engraving.jpeg)
+
+*The 'Common Muscadine' grape (Muscadinia rotundifolia), a hand-coloured engraving after a drawing by Augusta Innes Withers, from John Lindley's Pomological Magazine (1827–1828).* Engraving: Augusta Innes Withers; scan: BernardM. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_Muscadine_grape_RHS.jpeg). Licence: public domain; reproduced unchanged.
+
+## Project 19, added 2026-12-27: [19-public-rnaseq-on-t2t](../../examples/vitis/projects/19-public-rnaseq-on-t2t/README.md)
+
+![MybA1-correlated genes in grapevine berries, shown with the VitExpress transcriptomic platform.](../verified_20261227/P19_djari2024_fig3_myba1_expression_vitexpress.jpg)
+
+*MybA1-correlated genes in grapevine berries, shown with the VitExpress transcriptomic platform.* Djari, Madignier, Di Valentin, Gillet, Frasse, Djouhri et al. (2024). *Proceedings of the National Academy of Sciences of the United States of America*, Fig. 3. [doi:10.1073/pnas.2403750121](https://doi.org/10.1073/pnas.2403750121) (PMC11161759). Licence: CC BY 4.0; reproduced unchanged.
+
+![Workflow for discovering cis-eQTL signals during fruit ripening in grape.](../verified_20261227/P19_martinezgarcia2022_fig3_cis_eqtl_workflow.jpg)
+
+*Workflow for discovering cis-eQTL signals during fruit ripening in grape.* Martínez-García, Mas-Gómez, Wegrzyn, Botía (2022). *Scientific Reports*, Figure 3. [doi:10.1038/s41598-022-11689-5](https://doi.org/10.1038/s41598-022-11689-5) (PMC9076688). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 23, added 2026-12-27: [23-family-parentage](../../examples/vitis/projects/23-family-parentage/README.md)
+
+![Network of the main parent–offspring relationships among Italian grapevine varieties, arranged by geographic area.](../verified_20261227/P23_donofrio2020_fig1_italian_parentage_network.jpg)
+
+*Network of the main parent–offspring relationships among Italian grapevine varieties, arranged by geographic area.* D’Onofrio, Tumino, Gardiman, Crespan, Bignami, de Palma et al. (2020). *Frontiers in Plant Science*, FIGURE 1. [doi:10.3389/fpls.2020.605934](https://doi.org/10.3389/fpls.2020.605934) (PMC7874015). Licence: CC BY 4.0; reproduced unchanged.
+
+![Distribution of Mendelian error counts in pairs of apple individuals tested as parent–offspring duos, used to calibrate pedigree reconstruction.](../verified_20261227/P23_muranty2020_fig1_mendelian_error_parent_offspring.jpg)
+
+*Distribution of Mendelian error counts in pairs of apple individuals tested as parent–offspring duos, used to calibrate pedigree reconstruction.* Muranty, Denancé, Feugey, Crépin, Barbier, Tartarini et al. (2020). *BMC Plant Biology*, Fig. 1. [doi:10.1186/s12870-019-2171-6](https://doi.org/10.1186/s12870-019-2171-6) (PMC6941274). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 25, added 2026-12-27: [25-te-annotation-methods](../../examples/vitis/projects/25-te-annotation-methods/README.md)
+
+![The Extensive de-novo TE Annotator (EDTA) pipeline.](../verified_20261227/P25_ou2019_fig5_edta_workflow.jpg)
+
+*The Extensive de-novo TE Annotator (EDTA) pipeline.* Ou, Su, Liao, Chougule, Agda, Hellinga et al. (2019). *Genome Biology*, Fig. 5. [doi:10.1186/s13059-019-1905-y](https://doi.org/10.1186/s13059-019-1905-y) (PMC6913007). Licence: CC BY 4.0; reproduced unchanged.
+
+![Annotation and classification performance of general repeat annotators compared with the curated rice TE annotation.](../verified_20261227/P25_ou2019_fig2_repeat_annotator_benchmark.jpg)
+
+*Annotation and classification performance of general repeat annotators compared with the curated rice TE annotation.* Ou, Su, Liao, Chougule, Agda, Hellinga et al. (2019). *Genome Biology*, Fig. 2. [doi:10.1186/s13059-019-1905-y](https://doi.org/10.1186/s13059-019-1905-y) (PMC6913007). Licence: CC BY 4.0; reproduced unchanged.
+
+![Overview of the steps in manual curation of a putative TE family.](../verified_20261227/P25_goubert2022_fig2_manual_curation_overview.jpg)
+
+*Overview of the steps in manual curation of a putative TE family.* Goubert, Craig, Bilat, Peona, Vogan, Protasio (2022). *Mobile DNA*, Fig. 2. [doi:10.1186/s13100-021-00259-7](https://doi.org/10.1186/s13100-021-00259-7) (PMC8969392). Licence: CC BY 4.0; reproduced unchanged.
+
+![TEtrimmer improves the discovery of intact TEs compared with EDTA and RepeatModeler2.](../verified_20261227/P25_qian2025_fig6_tetrimmer_benchmark_intact_tes.jpg)
+
+*TEtrimmer improves the discovery of intact TEs compared with EDTA and RepeatModeler2.* Qian, Xue, Ou, Mann, Storer, Fürtauer et al. (2025). *Nature Communications*, Fig. 6. [doi:10.1038/s41467-025-63889-y](https://doi.org/10.1038/s41467-025-63889-y) (PMC12462492). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 27, added 2026-12-27: [27-model-based-te-and-tandem-repeats](../../examples/vitis/projects/27-model-based-te-and-tandem-repeats/README.md)
+
+![HiTE evaluation: percentage of the rice genome masked by each major TE subclass, compared with manual curation.](../verified_20261227/P27_hite2024_fig5_te_landscape_masked_fraction.jpg)
+
+*HiTE evaluation: percentage of the rice genome masked by each major TE subclass, compared with manual curation.* Hu, Ni, Xu, Zou, Chang, Gao et al. (2024). *Nature Communications*, Fig. 5. [doi:10.1038/s41467-024-49912-8](https://doi.org/10.1038/s41467-024-49912-8) (PMC11219922). Licence: CC BY 4.0; reproduced unchanged.
+
+![The four-step pipeline used to build a rice TE insertion polymorphism (TIP) map, with transcriptional and epigenetic features of pangenome TEs.](../verified_20261227/P27_qian2025_fig2_rice_te_insertion_pipeline.jpg)
+
+*The four-step pipeline used to build a rice TE insertion polymorphism (TIP) map, with transcriptional and epigenetic features of pangenome TEs.* Qian, Zhou, Ouyang, Li, Li, Gan et al. (2025). *Nature Communications*, Fig. 2. [doi:10.1038/s41467-025-62887-4](https://doi.org/10.1038/s41467-025-62887-4) (PMC12357961). Licence: CC BY 4.0; reproduced unchanged.
+
+## Project 28, added 2026-12-27: [28-hq-genome-inclusion-panels](../../examples/vitis/projects/28-hq-genome-inclusion-panels/README.md)
+
+![Merqury assembly spectrum plots for evaluating k-mer completeness of genome assemblies.](../verified_20261227/P28_rhie2020_fig2_merqury_assembly_spectrum.jpg)
+
+*Merqury assembly spectrum plots for evaluating k-mer completeness of genome assemblies.* Rhie, Walenz, Koren, Phillippy (2020). *Genome Biology*, Fig. 2. [doi:10.1186/s13059-020-02134-9](https://doi.org/10.1186/s13059-020-02134-9) (PMC7488777). Licence: CC BY 4.0; reproduced unchanged.
+
+![Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.](../verified_20261227/P30_cochetel2023_fig1_north_american_vitis_leaves_flowers.jpg)
+
+*Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.* Cochetel, Minio, Guarracino, Garcia, Figueroa-Balderas, Massonnet et al. (2023). *Genome Biology*, Fig. 1. [doi:10.1186/s13059-023-03133-2](https://doi.org/10.1186/s13059-023-03133-2) (PMC10729490). Licence: CC BY 4.0; reproduced unchanged.
+
+![Vitis riparia, the riverbank grape.](../verified_20261227/PH_vitis_riparia_usda.jpg)
+
+*Vitis riparia, the riverbank grape.* Photo: Bill Summers, USDA SCS, 1991. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_riparia_(USDA).jpg). Licence: public domain; reproduced unchanged.
+
+## Project 29, added 2026-12-27: [29-assembly-republish-concordance](../../examples/vitis/projects/29-assembly-republish-concordance/README.md)
+
+![SyRI workflow for identifying genomic rearrangements and local sequence differences from whole-genome alignments.](../verified_20261227/P29_syri2019_fig2_genome_difference_workflow.jpg)
+
+*SyRI workflow for identifying genomic rearrangements and local sequence differences from whole-genome alignments.* Goel, Sun, Jiao, Schneeberger (2019). *Genome Biology*, Fig. 2. [doi:10.1186/s13059-019-1911-0](https://doi.org/10.1186/s13059-019-1911-0) (PMC6913012). Licence: CC BY 4.0; reproduced unchanged.
+
+![Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.](../verified_20261227/P29_denton2014_fig1_misassembly_misannotation.jpg)
+
+*Examples of misassembly leading to misannotation: the expected assembly compared with common misassembly errors.* Denton, Lugo-Martinez, Tucker, Schrider, Warren, Hahn et al. (2014). *PLoS Computational Biology*, Figure 1. [doi:10.1371/journal.pcbi.1003998](https://doi.org/10.1371/journal.pcbi.1003998) (PMC4256071). Licence: CC BY; reproduced unchanged.
+
+## Project 30, added 2026-12-27: [30-rootstock-resistance-haplotypes](../../examples/vitis/projects/30-rootstock-resistance-haplotypes/README.md)
+
+![Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.](../verified_20261227/P30_cochetel2023_fig1_north_american_vitis_leaves_flowers.jpg)
+
+*Leaves and flowers of nine wild North American Vitis species used for a super-pangenome.* Cochetel, Minio, Guarracino, Garcia, Figueroa-Balderas, Massonnet et al. (2023). *Genome Biology*, Fig. 1. [doi:10.1186/s13059-023-03133-2](https://doi.org/10.1186/s13059-023-03133-2) (PMC10729490). Licence: CC BY 4.0; reproduced unchanged.
+
+![Graph sensitivity assessment using phased hybrids and their parental North American Vitis species.](../verified_20261227/P30_cochetel2023_fig3_graph_sensitivity_hybrids.jpg)
+
+*Graph sensitivity assessment using phased hybrids and their parental North American Vitis species.* Cochetel, Minio, Guarracino, Garcia, Figueroa-Balderas, Massonnet et al. (2023). *Genome Biology*, Fig. 3. [doi:10.1186/s13059-023-03133-2](https://doi.org/10.1186/s13059-023-03133-2) (PMC10729490). Licence: CC BY 4.0; reproduced unchanged.
+
+![Vitis riparia, the riverbank grape.](../verified_20261227/PH_vitis_riparia_usda.jpg)
+
+*Vitis riparia, the riverbank grape.* Photo: Bill Summers, USDA SCS, 1991. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_riparia_(USDA).jpg). Licence: public domain; reproduced unchanged.
+
+![Grape phylloxera (root form) on a grapevine root.](../verified_20261227/PH_phylloxera_on_grapevine_root.jpg)
+
+*Grape phylloxera (root form) on a grapevine root.* Photo: Joachim Schmid, Forschungsanstalt Geisenheim, 2008. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reblaeuse_an_Wurzel.JPG). Licence: CC BY 3.0 de; reproduced unchanged.
 
 ## Further reading: recent papers (2023–2026)
 

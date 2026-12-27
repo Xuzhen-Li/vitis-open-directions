@@ -4,6 +4,15 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium to Long [draft] · Origin: continued: design written earlier, restarted here from public data under a new preregistration · Status: draft, 2026-11-25 · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Linkage within families and the decay of linkage disequilibrium in populations over generations.](../../../../figures/verified_20261224/S16_commons_linkage_and_LD_decay.png)
+
+*Linkage within families and the decay of linkage disequilibrium in populations over generations.* William S. Bush and Jason H. Moore, from *PLOS Computational Biology* 2012, [doi:10.1371/journal.pcbi.1002822](https://doi.org/10.1371/journal.pcbi.1002822). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linkage_and_Linkage_Disequilibrium.png). Licence: CC BY 3.0; reproduced unchanged.
+
+
 ## Gap
 
 Grape genetic maps come from bi-parental crosses and are given in cM at marker resolution. A fine-scale, population-specific LD-based recombination map on PN_T2T, estimated separately for wild and cultivated groups and compared descriptively with published maps, was not found [待确认: repeat the search before writing].

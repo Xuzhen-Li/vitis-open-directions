@@ -4,6 +4,19 @@
 
 Rank 19 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![MybA1-correlated genes in grapevine berries, shown with the VitExpress transcriptomic platform.](../../../../figures/verified_20261227/P19_djari2024_fig3_myba1_expression_vitexpress.jpg)
+
+*MybA1-correlated genes in grapevine berries, shown with the VitExpress transcriptomic platform.* Djari, Madignier, Di Valentin, Gillet, Frasse, Djouhri et al. (2024). *Proceedings of the National Academy of Sciences of the United States of America*, Fig. 3. [doi:10.1073/pnas.2403750121](https://doi.org/10.1073/pnas.2403750121) (PMC11161759). Licence: CC BY 4.0; reproduced unchanged.
+
+![Workflow for discovering cis-eQTL signals during fruit ripening in grape.](../../../../figures/verified_20261227/P19_martinezgarcia2022_fig3_cis_eqtl_workflow.jpg)
+
+*Workflow for discovering cis-eQTL signals during fruit ripening in grape.* Martínez-García, Mas-Gómez, Wegrzyn, Botía (2022). *Scientific Reports*, Figure 3. [doi:10.1038/s41598-022-11689-5](https://doi.org/10.1038/s41598-022-11689-5) (PMC9076688). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 Grape expression atlases were built on older references, and eQTL studies are small or tied to one condition. Splicing QTL were not found for grape. A multi-tissue pan-eQTL on graph genotypes is limited by the lack of matched genotypes and expression.

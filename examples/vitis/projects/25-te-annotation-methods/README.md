@@ -4,6 +4,27 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: continued: outline written earlier, restarted here from published sources · Status: draft, 2026-11-25 · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![The Extensive de-novo TE Annotator (EDTA) pipeline.](../../../../figures/verified_20261227/P25_ou2019_fig5_edta_workflow.jpg)
+
+*The Extensive de-novo TE Annotator (EDTA) pipeline.* Ou, Su, Liao, Chougule, Agda, Hellinga et al. (2019). *Genome Biology*, Fig. 5. [doi:10.1186/s13059-019-1905-y](https://doi.org/10.1186/s13059-019-1905-y) (PMC6913007). Licence: CC BY 4.0; reproduced unchanged.
+
+![Annotation and classification performance of general repeat annotators compared with the curated rice TE annotation.](../../../../figures/verified_20261227/P25_ou2019_fig2_repeat_annotator_benchmark.jpg)
+
+*Annotation and classification performance of general repeat annotators compared with the curated rice TE annotation.* Ou, Su, Liao, Chougule, Agda, Hellinga et al. (2019). *Genome Biology*, Fig. 2. [doi:10.1186/s13059-019-1905-y](https://doi.org/10.1186/s13059-019-1905-y) (PMC6913007). Licence: CC BY 4.0; reproduced unchanged.
+
+![Overview of the steps in manual curation of a putative TE family.](../../../../figures/verified_20261227/P25_goubert2022_fig2_manual_curation_overview.jpg)
+
+*Overview of the steps in manual curation of a putative TE family.* Goubert, Craig, Bilat, Peona, Vogan, Protasio (2022). *Mobile DNA*, Fig. 2. [doi:10.1186/s13100-021-00259-7](https://doi.org/10.1186/s13100-021-00259-7) (PMC8969392). Licence: CC BY 4.0; reproduced unchanged.
+
+![TEtrimmer improves the discovery of intact TEs compared with EDTA and RepeatModeler2.](../../../../figures/verified_20261227/P25_qian2025_fig6_tetrimmer_benchmark_intact_tes.jpg)
+
+*TEtrimmer improves the discovery of intact TEs compared with EDTA and RepeatModeler2.* Qian, Xue, Ou, Mann, Storer, Fürtauer et al. (2025). *Nature Communications*, Fig. 6. [doi:10.1038/s41467-025-63889-y](https://doi.org/10.1038/s41467-025-63889-y) (PMC12462492). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Scope update (2026-12-16)
 
 Added 2026-12-16. Where this section differs from the scope update of 2026-11-26 or from the plan below, this section applies. Earlier text is kept unchanged.

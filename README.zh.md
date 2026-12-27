@@ -4,6 +4,18 @@
 
 本仓库不是一份静态的选题清单，而是围绕六个维度（数据与资源、基因组结构与细胞器、多尺度变异与可移动元件、群体演化/驯化与繁殖系统、表达/调控与表观遗传、表型/功能与跨物种比较）建立的缺口审计工作流。在启动任何分析之前，每个候选方向都必须经过四道核查：基于已打开 DOI 的文献真实性检验、通过数据库 API 核实的公开数据可用性检查、预注册的假设与对照标准，以及明确的止损规则。葡萄范例（`examples/vitis/`）将该流程完整落地于公开基因组组装、图泛基因组、重测序群体、转录组与古 DNA 数据，为每个保留方向配套了已核查的登录号、可复用分析模块，以及核查后未收入方向的排除依据。
 
+## 配图
+
+各项目的配图已放进对应的项目页面。按项目归类的全部配图见[配图页](figures/verified_20261224/README.zh.md)（[English](figures/verified_20261224/README.md)）。
+
+![德国 Ketscher Rheininsel 自然保护区里罕见的野生葡萄（Vitis vinifera subsp. sylvestris）老藤。](figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*德国 Ketscher Rheininsel 自然保护区里罕见的野生葡萄（Vitis vinifera subsp. sylvestris）老藤。* 图片：AnRo0002，2014 年。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A20140606Vitis_vinifera_subsp._sylvestris05.jpg)。许可：CC0；原样转载，未改动。
+
+![山葡萄（Vitis amurensis）。](figures/verified_20261227/PH_vitis_amurensis.jpg)
+
+*山葡萄（Vitis amurensis）。* 图片：Doronenko，2007 年。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitis_amurensis.jpg)。许可：CC BY 2.5；原样转载，未改动。
+
 ## 东西在哪（2026-11-21 起的目录结构）
 
 | 路径 | 内容 | 原路径 |

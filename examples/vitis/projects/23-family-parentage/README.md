@@ -4,6 +4,19 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: continued: design written earlier, restarted here from public data under a new preregistration · Status: draft, 2026-11-25 · Progress: [STATUS.md](STATUS.md)
 
+## Figures
+
+Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
+
+![Network of the main parent–offspring relationships among Italian grapevine varieties, arranged by geographic area.](../../../../figures/verified_20261227/P23_donofrio2020_fig1_italian_parentage_network.jpg)
+
+*Network of the main parent–offspring relationships among Italian grapevine varieties, arranged by geographic area.* D’Onofrio, Tumino, Gardiman, Crespan, Bignami, de Palma et al. (2020). *Frontiers in Plant Science*, FIGURE 1. [doi:10.3389/fpls.2020.605934](https://doi.org/10.3389/fpls.2020.605934) (PMC7874015). Licence: CC BY 4.0; reproduced unchanged.
+
+![Distribution of Mendelian error counts in pairs of apple individuals tested as parent–offspring duos, used to calibrate pedigree reconstruction.](../../../../figures/verified_20261227/P23_muranty2020_fig1_mendelian_error_parent_offspring.jpg)
+
+*Distribution of Mendelian error counts in pairs of apple individuals tested as parent–offspring duos, used to calibrate pedigree reconstruction.* Muranty, Denancé, Feugey, Crépin, Barbier, Tartarini et al. (2020). *BMC Plant Biology*, Fig. 1. [doi:10.1186/s12870-019-2171-6](https://doi.org/10.1186/s12870-019-2171-6) (PMC6941274). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Gap
 
 Grape parentage has been inferred from SSR and SNP-array panels, and published lists name many parent-offspring links. A check of those reported links against whole-genome public resequencing, with clones, aliases and sports collapsed first and with meiosis counts kept separate from edge counts, was not found [待确认: repeat the search before writing].
