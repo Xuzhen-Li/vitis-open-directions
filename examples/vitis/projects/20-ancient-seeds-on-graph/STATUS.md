@@ -64,3 +64,19 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 4 (population, domestication and reproductive system). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Noraz 2026 (Nat Commun, [doi:10.1038/s41467-026-70166-z](https://doi.org/10.1038/s41467-026-70166-z)) (49 ancient seeds from France) and Pérez-Jordà 2026 (Curr Biol, [doi:10.1016/j.cub.2026.08.039](https://doi.org/10.1016/j.cub.2026.08.039)) (28 seeds from Iberia and Sardinia) are published; see also the commentary Ramos-Madrigal 2026 (Curr Biol, [doi:10.1016/j.cub.2026.09.054](https://doi.org/10.1016/j.cub.2026.09.054)).
+
+**Updated plan:** If restarted, genotype complex loci in low-coverage ancient samples with [COSIGT](https://github.com/davidebolo1993/cosigt) (Bolognini 2026 (Genome Biol, [doi:10.1186/s13059-026-04242-4](https://doi.org/10.1186/s13059-026-04242-4))), estimate ancient–modern kinship with [mixKIN](https://github.com/mskilic/mixKIN) (Kılıç 2026 (bioRxiv, [doi:10.64898/2026.10.13.758828](https://doi.org/10.64898/2026.10.13.758828))) and evaluate by simulation following Lefeuvre 2026 (Genome Biol, [doi:10.1186/s13059-026-04016-y](https://doi.org/10.1186/s13059-026-04016-y)). Data: [PRJEB94459](https://www.ebi.ac.uk/ena/browser/view/PRJEB94459), [PRJNA489970](https://www.ebi.ac.uk/ena/browser/view/PRJNA489970). A stronger biological option is a time series of diversity and clonal accumulation across the combined ancient seed sets.
+
+**Required changes and references:**
+
+- Trim damaged ends or confirm with transversions only, so that deamination is not read as somatic mutation or load.
+- Calibrate graph mapping and imputation false positives on modern samples downsampled to 0.1×–2×.
+- [grapevine-adna/docs/WORKFLOW.md](https://github.com/Xuzhen-Li/grapevine-adna/blob/main/docs/WORKFLOW.md) and [grapevine-adna/docs/04_capture_shotgun_lowcov.md](https://github.com/Xuzhen-Li/grapevine-adna/blob/main/docs/04_capture_shotgun_lowcov.md) are workflow notes; [grapevine-adna/scripts/02_map_adna.v2.sh](https://github.com/Xuzhen-Li/grapevine-adna/blob/main/scripts/02_map_adna.v2.sh) and [grapevine-adna/scripts/06_pseudohaploid.py](https://github.com/Xuzhen-Li/grapevine-adna/blob/main/scripts/06_pseudohaploid.py) are starter scripts, not a validated pipeline. Plot template: [paper-viz/figures/genome/damage-curve](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/damage-curve).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

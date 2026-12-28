@@ -11,6 +11,16 @@
 
 Rank 22 of 22 (score F 1 + N 1 + E 2 = 4; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Massonnet 2025 (Nat Commun, [doi:10.1038/s41467-025-61387-9](https://doi.org/10.1038/s41467-025-61387-9)) already compared the sex-determining region across Vitaceae genera.
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. No new run is planned.
+
+The older plan below is kept as a record.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

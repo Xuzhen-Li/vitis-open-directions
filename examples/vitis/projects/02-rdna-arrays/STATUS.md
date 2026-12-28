@@ -87,3 +87,19 @@ Added as appended lines; the text above is unchanged.
 Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: keep. Optional merge with project 01 into one repeat-array paper (A2 in INDEX.md) [to confirm]. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
 
 If the transcribed spacers of the rDNA unit (ITS1, ITS2) are discussed here, name them as ITS1 and ITS2: ITS in projects 01 and 18 means interstitial telomeric repeats.
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 genome-scale study of grapevine 45S or 5S rDNA arrays was found.
+
+**Updated plan:** The earlier block was missing paired long reads. [PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789) (72 PacBio samples) and [PRJNA1219332](https://www.ebi.ac.uk/ena/browser/view/PRJNA1219332) (26 PacBio samples) now cover that gap. Follow the rDNA unit reconstruction of Vitales 2026 (Plant J, [doi:10.1111/tpj.71174](https://doi.org/10.1111/tpj.71174)), with [TideCluster](https://github.com/kavonrtep/TideCluster) (Novák 2026 (bioRxiv, [doi:10.64898/2026.11.06.764801](https://doi.org/10.64898/2026.11.06.764801))) and [ModDotPlot](https://github.com/marbl/ModDotPlot). Narrow the question to whether clonal propagation slows concerted evolution of rDNA, and fold it into the repeat-DNA study with [project 18](../18-vitis-muscadinia-centromeres/README.md) and [project 01](../01-telomere-and-interstitial-telomeric-repeats/README.md).
+
+**Required changes and references:**
+
+- Handle rDNA satellites separately in any HMM-Flagger mask so that real arrays are not labelled collapsed.
+- Normalise array copy estimates by coverage and platform.
+- Background: [genomics-theory-book/theories/concerted-evolution](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/concerted-evolution); plot template: [paper-viz/figures/genome/genome-dotplot](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/genome-dotplot).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

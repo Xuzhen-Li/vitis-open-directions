@@ -44,5 +44,9 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 
 - [04. Virus discovery across public grape RNA-seq and unmapped reads](../../projects/04-virus-discovery-in-public-data/)
 - [11. Sequence-to-expression models and plant foundation models evaluated on grape](../../projects/11-sequence-to-function-models/)
-- [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
+- [19. Cross-species allele-specific expression and cis/trans regulatory divergence](../../projects/19-public-rnaseq-on-t2t/)
 - [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)
+
+## 2026-12-28 update
+
+New expression inputs: [PRJNA565689](https://www.ebi.ac.uk/ena/browser/view/PRJNA565689) (475 RNA-seq samples), [PRJNA1457451](https://www.ebi.ac.uk/ena/browser/view/PRJNA1457451) (Pixie single-nucleus atlas) and [PRJNA1295527](https://www.ebi.ac.uk/ena/browser/view/PRJNA1295527) (powdery-mildew single-nucleus atlas).

@@ -54,3 +54,7 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 
 - [13. Somatic mutation spectra across grape cultivars, with rates where clone dates are known](../../projects/13-somatic-mutation-spectra-across-cultivars/)
 - [16. Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](../../projects/16-graph-sv-load/)
+
+## 2026-12-28 update
+
+PRJNA847341 is listed as WGS in ENA but its title describes amplicon sequencing; hold it until the data type is confirmed. PRJEB106155 was submitted as BAM (24 ONT GridION runs and 1 PacBio Revio run); whether `MM`/`ML` tags are present is [to confirm]. [PRJNA1440530](https://www.ebi.ac.uk/ena/browser/view/PRJNA1440530) adds Carménère clones.

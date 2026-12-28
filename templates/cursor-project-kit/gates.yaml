@@ -1,0 +1,23 @@
+# Go/No-Go gates for PROJECT_ID
+# Thresholds marked proposed_default_lock_before_run are starting values.
+# Confirm or change them before any pilot result is seen, then set lock_status to locked.
+project_id: "PROJECT_ID"
+schema_version: "2.0"
+lock_status: "draft"
+random_seed: 20261228
+pilot_chromosome: "chr19"
+primary_fdr_q: 0.05
+fdr_method: "Benjamini-Hochberg"
+preflight:
+  require_reference_sha256: true
+  require_exact_chromosome_names: true
+  require_locked_preregistration: true
+  max_sample_drop_rate: 0.15
+gates:
+  - id: "G1"
+    metric: "pilot_metric_example"
+    operator: ">="
+    threshold: 0.9
+    basis: "proposed_default_lock_before_run"
+    on_fail: "STOP"
+pass_token: "results/00_preflight/GATE_PASSED.json"

@@ -42,3 +42,7 @@ SLiM 1 CPU, 8–32 GB per replicate (array over replicates); inference 16 CPU, 6
 ## Used by projects
 
 - [10. Ancestral recombination graphs for hundreds of grape genomes and domestication timing](../../projects/10-arg-domestication-timing/)
+
+## 2026-12-28 update
+
+Remove relatives with KING kinship >= 0.0884 and gate on phasing switch error before ARG inference.

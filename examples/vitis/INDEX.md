@@ -4,6 +4,10 @@ How to read this page from 2026-12-16. The working list is **30 projects: 17 act
 
 Assembly input for a new comparison is rule D in [project 28](projects/28-hq-genome-inclusion-panels/README.md), not a fresh copy of an old package. Short reads stay on the old module names, in this order: DS10, then whole-genome runs in DS12 that are not already in DS10, then DS02 after the same deduplication. DS11 stays blocked.
 
+## 2026-12-28 update
+
+The catalogue now has 38 projects. The audit classes and the recommended execution order are in [projects/README.md](projects/README.md) and take precedence over the 2026-12-16 layers below.
+
 ## Tier 0. Data base
 
 | # | Project | Panel |
@@ -80,7 +84,7 @@ Paper identifiers already in use are kept. Projects 28, 29 and 30 use new identi
 | R1 | [18](projects/18-vitis-muscadinia-centromeres/) | Centromeres of Vitis and Muscadinia | Gated on the N proportion and two CENH3 runs |
 | R2 | [18](projects/18-vitis-muscadinia-centromeres/) | The Vitis side of the chr7 fusion | Gated with R1 |
 | S1 | [19](projects/19-public-rnaseq-on-t2t/) | A uniform T2T expression atlas from public RNA-seq | Gated; opened only if 17 or 14 needs it |
-| S2 | [19](projects/19-public-rnaseq-on-t2t/) | Expression and splicing QTL from public grape RNA-seq | Gated with S1 |
+| S2 | [19](projects/19-public-rnaseq-on-t2t/) | Expression and splicing QTL from public grape RNA-seq | Retired 2026-12-28 |
 | S3 | [19](projects/19-public-rnaseq-on-t2t/) | Allele-specific expression in heterozygous grape cultivars | Gated with S1 |
 | P1 (23) | [23](projects/23-family-parentage/) | Testing reported grape pedigrees with public whole-genome data | Gated on the project 08 clone table |
 | R1 (24) | [24](projects/24-recombination-maps/) | Linkage-disequilibrium recombination landscapes | Gated on project 17 |

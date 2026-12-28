@@ -46,6 +46,10 @@ BAM/CRAM, gVCF, joint VCF
 - [13. Somatic mutation spectra across grape cultivars, with rates where clone dates are known](../../projects/13-somatic-mutation-spectra-across-cultivars/)
 - [15. Introgression on a graph pangenome: wild-to-cultivated and hybrid cultivars](../../projects/15-graph-introgression/)
 - [16. Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](../../projects/16-graph-sv-load/)
-- [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
+- [19. Cross-species allele-specific expression and cis/trans regulatory divergence](../../projects/19-public-rnaseq-on-t2t/)
 - [21. Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers](../../projects/21-gwas-meta-and-cross-ancestry-prediction/)
 - [22. Population-level evolution of the sex-determining region (demoted)](../../projects/22-sex-region-population-level/)
+
+## 2026-12-28 update
+
+Produce one joint call set from raw reads with an all-sites VCF and a callable mask (`panel_single_callset`). Never merge the MAF-filtered PRJEB123002 VCF into it.

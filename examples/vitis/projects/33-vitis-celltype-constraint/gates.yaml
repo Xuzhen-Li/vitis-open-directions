@@ -1,0 +1,47 @@
+# Go/No-Go gates for 33-vitis-celltype-constraint
+# Thresholds marked proposed_default_lock_before_run are starting values.
+# Confirm or change them before any pilot result is seen, then set lock_status to locked.
+project_id: "33-vitis-celltype-constraint"
+schema_version: "2.0"
+lock_status: "draft"
+random_seed: 20261228
+pilot_chromosome: "chr19"
+primary_fdr_q: 0.05
+fdr_method: "Benjamini-Hochberg"
+preflight:
+  require_reference_sha256: true
+  require_exact_chromosome_names: true
+  require_locked_preregistration: true
+  max_sample_drop_rate: 0.15
+gates:
+  - id: "G1"
+    metric: "atlas_label_agreement"
+    operator: ">="
+    threshold: 0.9
+    basis: "proposed_default_lock_before_run"
+    on_fail: "STOP"
+  - id: "G2"
+    metric: "max_vif"
+    operator: "<="
+    threshold: 5
+    basis: "review_specified"
+    on_fail: "RESIDUALISE_OR_STRATIFY"
+  - id: "G3"
+    metric: "permutation_count"
+    operator: ">="
+    threshold: 5000
+    basis: "review_specified"
+    on_fail: "STOP"
+  - id: "G4"
+    metric: "control_leaf_samples"
+    operator: ">="
+    threshold: 2
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DROP_REPLICATION"
+  - id: "G5"
+    metric: "gai_exclusion_effect_sign_agreement"
+    operator: "=="
+    threshold: 1
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DOWNGRADE_TO_EXPLORATORY"
+pass_token: "results/00_preflight/GATE_PASSED.json"

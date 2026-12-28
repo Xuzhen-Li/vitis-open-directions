@@ -6,7 +6,7 @@ Written 2026-11-21 (UTC+8). Four lines of work were earlier described in this re
 |---|---|---|---|
 | Family parentage and relationship checks | [project 23](projects/23-family-parentage/STATUS.md) | Plan fixed | Design that keeps pedigree evidence, offspring, meioses and informative intervals apart; public route through DS10, DS12, DS02 and the DS18 trio |
 | Pedigree and linkage-disequilibrium recombination maps | [project 24](projects/24-recombination-maps/STATUS.md) | Plan fixed | Design that keeps a recent pedigree quantity and a historical LD-based quantity apart; public route through published maps and public panels |
-| TE annotation methods, library curation and automation | [project 25](projects/25-te-annotation-methods/STATUS.md) | Plan fixed | Outline of a methods-centred survey; grape assemblies and pangenomes as case studies; split with project 14 and the vitis-te catalogue |
+| TE annotation methods, library curation and automation | [project 25](projects/25-te-annotation-methods/STATUS.md) | Plan fixed | Outline of a methods-centred survey; grape assemblies and pangenomes as case studies; split with project 14 and the TE-Lib catalogue |
 | Mitochondrial genomes, NUMTs and heteroplasmy | [project 26](projects/26-mitochondrial-genomes/README.md) | Not started | Current scope (README, 2026-11-26): (a) mitochondrial assembly graphs, (b) NUMT and NUPT masks, (d) heteroplasmy only after (a) and (b). Option (c), a maternal phylogeny, is out of scope |
 
 ## Modules used by the four pages

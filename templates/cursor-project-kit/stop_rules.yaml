@@ -1,0 +1,17 @@
+# Stop rules for PROJECT_ID. A triggered rule ends the run; thresholds are never relaxed after results are seen.
+project_id: "PROJECT_ID"
+stop_report: "results/00_preflight/STOP_TRIGGERED.md"
+rules:
+  - id: "S_MIXED_CALLSET"
+    condition: "precalled_vcf_merged_with_recalled_wgs == 1"
+    action: "STOP"
+  - id: "S_SAMPLE_DROP"
+    condition: "step_sample_drop_rate > 0.15"
+    action: "STOP"
+  - id: "S_MISSING_METRIC"
+    condition: "any required gate metric is missing"
+    action: "STOP"
+  - id: "S_G1"
+    condition: "pilot_metric_example < 0.9"
+    action: "STOP"
+deviation_policy: "Any unregistered change is logged in a new deviation file and the affected result is labelled post hoc."

@@ -1,0 +1,19 @@
+figures:
+  Fig1:
+    title: "Figure title"
+    panels:
+      Fig1A:
+        description: "What the panel shows"
+        input_tsv: "results/tables_for_figures/fig1a.tsv"
+        unit_of_analysis: "genotype"
+        statistical_test: "test name"
+        covariates: ["study_id", "mean_depth"]
+        fdr: "Benjamini-Hochberg within the primary family"
+        template: "paper-viz/figures/layout/composite-figure"
+tables:
+  Table1:
+    description: "Sample and assembly panel summary"
+    input_tsv: "results/tables_for_figures/table1.tsv"
+  TableS1:
+    description: "Population panel audit for panel_dedup_clone, panel_unrelated_2nd and panel_single_callset"
+    input_tsv: "results/tables_for_figures/tableS1.tsv"

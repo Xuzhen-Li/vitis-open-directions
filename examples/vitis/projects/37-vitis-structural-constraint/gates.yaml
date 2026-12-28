@@ -1,0 +1,35 @@
+# Go/No-Go gates for 37-vitis-structural-constraint
+# Thresholds marked proposed_default_lock_before_run are starting values.
+# Confirm or change them before any pilot result is seen, then set lock_status to locked.
+project_id: "37-vitis-structural-constraint"
+schema_version: "2.0"
+lock_status: "draft"
+random_seed: 20261228
+pilot_chromosome: "chr19"
+primary_fdr_q: 0.05
+fdr_method: "Benjamini-Hochberg"
+preflight:
+  require_reference_sha256: true
+  require_exact_chromosome_names: true
+  require_locked_preregistration: true
+  max_sample_drop_rate: 0.15
+gates:
+  - id: "G1"
+    metric: "models_with_mean_plddt_ge_70_fraction"
+    operator: ">="
+    threshold: 0.6
+    basis: "proposed_default_lock_before_run"
+    on_fail: "STOP"
+  - id: "G2"
+    metric: "score_training_test_overlap_chromosomes"
+    operator: "=="
+    threshold: 0
+    basis: "review_specified"
+    on_fail: "STOP"
+  - id: "G3"
+    metric: "unrelated_samples_per_group"
+    operator: ">="
+    threshold: 20
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DESCRIPTIVE_ONLY"
+pass_token: "results/00_preflight/GATE_PASSED.json"

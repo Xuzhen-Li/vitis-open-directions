@@ -1,5 +1,9 @@
 # Ranking
 
+## 2026-12-28 update
+
+The catalogue now has 38 projects. The audit classes and the recommended execution order are in [projects/README.md](projects/README.md) and take precedence over the 2026-12-16 layers below.
+
 ## How to read this page (2026-12-16)
 
 Read the layer, then the latest dated block on that project's STATUS page. A high score in the appendix is not a signal to start. Projects 23 to 30 are not scored, and this page does not add F/N/E scores for them.
@@ -47,7 +51,7 @@ Each row is the condition that opens the project. Until that condition is writte
 | 24 | [Pedigree and linkage-disequilibrium recombination maps in grape](projects/24-recombination-maps/) | Family maps stay closed until 23 returns a usable public family. The linkage-disequilibrium map is not opened before recombination suppression is tested in 17. |
 | 03 | [Endogenous florendovirus insertions across grape haplotypes](projects/03-endogenous-florendoviruses/) | Virus-protein seed accessions are locked in a new preregistration, and the P2 pilot of project 17 has not exposed a coordinate failure. Hybrids stay out. Not scheduled this round. |
 | 13 | [Somatic mutation spectra across grape cultivars, with rates where clone dates are known](projects/13-somatic-mutation-spectra-across-cultivars/) | Dated, independent clone branches reach the minimum written in the preregistration. Until then the project stays paused. The three explanations of the chromosome 2 loss of heterozygosity stay side by side. |
-| 19 | [Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](projects/19-public-rnaseq-on-t2t/) | Project 17 or 14 needs an expression check. Only then consider `PRJNA260535` and `PRJNA434655`. Neither is downloaded this round. |
+| 19 | [Cross-species allele-specific expression and cis/trans regulatory divergence](projects/19-public-rnaseq-on-t2t/) | Project 17 or 14 needs an expression check. Only then consider `PRJNA260535` and `PRJNA434655`. Neither is downloaded this round. |
 
 ## Archived / Closed
 
@@ -122,7 +126,7 @@ Scores were set by one integrator from the literature checks and then compared w
 | 16 | [Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](projects/16-graph-sv-load/) | 2 | 2 | 2 | 6 | Medium | 16 | Load on linear references has already been studied; the contribution is a method improvement (less reference bias, one genotyping pipeline) and a test that separates inherited from clonal SVs. |
 | 17 | [Large inversions: discovery in assemblies, population genotyping and suppressed recombination](projects/17-large-inversions-in-populations/) | 2 | 2 | 2 | 6 | Medium | 17 | Inversions appear in SV studies and single T2T assemblies; a population-scale inversion atlas was not found. F = 2 because breakpoint validation requires long reads, which exist for only part of the panel [待确认: long-read coverage per accession]. |
 | 18 | [Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](projects/18-vitis-muscadinia-centromeres/) | 2 | 2 | 2 | 6 | Medium | 18 | A cross-genus comparison was not found; CENH3 data exist only for Chardonnay and no *Muscadinia* assembly is gap-free, so feasibility is partial. |
-| 19 | [Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](projects/19-public-rnaseq-on-t2t/) | 2 | 2 | 2 | 6 | Medium | 19 | The atlas is quick; sQTL was not found for grape; pan-eQTL is limited by genotype–expression pairing, so the work splits into three papers of different risk. |
+| 19 | [Cross-species allele-specific expression and cis/trans regulatory divergence](projects/19-public-rnaseq-on-t2t/) | 2 | 2 | 2 | 6 | Medium | 19 | The atlas is quick; sQTL was not found for grape; pan-eQTL is limited by genotype–expression pairing, so the work splits into three papers of different risk. |
 | 20 | [Archaeological grape seeds: graph mapping and low-coverage imputation](projects/20-ancient-seeds-on-graph/) | 2 | 2 | 2 | 6 | Medium | 20 | Several ancient datasets are public; graph-based mapping and imputation for grape seeds were not found. |
 | 21 | [Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers](projects/21-gwas-meta-and-cross-ancestry-prediction/) | 1 | 2 | 2 | 5 | Medium | 21 | The gaps hold in the literature checks, but whether phenotypes and summary statistics are public is unknown, so an inventory comes first. |
 | 22 | [Population-level evolution of the sex-determining region (demoted)](projects/22-sex-region-population-level/) | 1 | 1 | 2 | 4 | Medium | 22 | Demoted: the cross-genus comparison is done; what remains needs reliable sex records in wild panels, or new experiments. |

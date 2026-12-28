@@ -40,3 +40,7 @@ PAV matrix with evidence class per cell
 - [05. Gene presence/absence across grape pangenomes under one pipeline](../../projects/05-gene-pav-across-pangenomes/)
 - [06. A genus-wide NLR catalogue with integrated domains and collapse checks](../../projects/06-vitis-pan-nlrome/)
 - [07. Copy number and birth–death of stilbene and aroma gene families (STS, TPS, CCD, LOX)](../../projects/07-metabolic-gene-families/)
+
+## 2026-12-28 update
+
+Project 05 decomposes PAV error sources; project 34 adds sequence-resolved copy-number genotyping with [ctyper](https://github.com/Walfred-MA/Ctyper) and [PATs](https://github.com/Walfred-MA/PATs).

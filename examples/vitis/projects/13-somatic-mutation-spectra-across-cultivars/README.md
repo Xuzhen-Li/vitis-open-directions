@@ -4,6 +4,27 @@
 
 Rank 13 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Callipo 2026 (Genome Biol, [doi:10.1186/s13059-026-04184-x](https://doi.org/10.1186/s13059-026-04184-x)) (23 Pinot noir clones), Garcia 2026 (bioRxiv, [doi:10.64898/2026.04.03.716224](https://doi.org/10.64898/2026.04.03.716224)) (Chilean Carménère clones), Tello 2025 (Hortic Res, [doi:10.1093/hr/uhaf237](https://doi.org/10.1093/hr/uhaf237)) (Tempranillo), Robinson 2026 (bioRxiv, [doi:10.64898/2026.11.05.764487](https://doi.org/10.64898/2026.11.05.764487)) (206 Riesling clones), Alañón-Sánchez 2026 (BMC Plant Biol, [doi:10.1186/s12870-026-08212-7](https://doi.org/10.1186/s12870-026-08212-7)) (11 large somatic SVs, including a fixed reciprocal translocation, in a Tempranillo variant) and the review Callipo 2025 (Theor Appl Genet, [doi:10.1007/s00122-025-04986-w](https://doi.org/10.1007/s00122-025-04986-w)).
+
+**Updated plan:** Reframe as cell-layer-fixed somatic mutation, mitotic LOH and somatic selection across cultivars under one pipeline. Assign mutations to layers with [vafSOMA](https://github.com/jlab-code/vafSOMA) (Zhou 2026 (bioRxiv, [doi:10.64898/2026.11.02.763622](https://doi.org/10.64898/2026.11.02.763622))) and [simSOMA](https://github.com/jlab-code/simSOMA) (Johannes 2026 (bioRxiv, [doi:10.64898/2026.06.28.735079](https://doi.org/10.64898/2026.06.28.735079))), following Goel 2024 (Genome Biol, [doi:10.1186/s13059-024-03337-0](https://doi.org/10.1186/s13059-024-03337-0)), Beaulieu 2026 (Plant Cell, [doi:10.1093/plcell/koag288](https://doi.org/10.1093/plcell/koag288)) and Davis 2025 (bioRxiv, [doi:10.1101/2025.07.24.664184](https://doi.org/10.1101/2025.07.24.664184)). Add [PRJNA1440530](https://www.ebi.ac.uk/ena/browser/view/PRJNA1440530) and [PRJEB59893](https://www.ebi.ac.uk/ena/browser/view/PRJEB59893) (Merlot chimera, Sichel 2023 (BMC Genomics, [doi:10.1186/s12864-023-09453-8](https://doi.org/10.1186/s12864-023-09453-8))). Clonal mitotic LOH belongs here and in [project 16](../16-graph-sv-load/README.md), not in [project 35](../35-vitis-gene-conversion/README.md).
+
+**Required changes and references:**
+
+- Grapevine is an L1/L2 periclinal chimera. Run vafSOMA only within one tissue type and one high-depth platform cohort, state where the input layer proportions come from, ignore layers flagged unresolvable, and first validate VAF peaks on [PRJEB59893](https://www.ebi.ac.uk/ena/browser/view/PRJEB59893).
+- Replace the human trinucleotide [dndscv](https://github.com/im3sanger/dndscv) model with a plant 5-mer plus CG/CHG methylation expectation (shared with [project 36](../36-vitis-mutation-spectra/README.md)). Rebuild the reference on PN_T2T with `buildref` and disable human covariates.
+- Primary test is genome-wide and predefined gene-set aggregated dN/dS. Lock a minimum number of coding somatic mutations; below it, stop the somatic-selection inference.
+- Align each cultivar to its own or a close haplotype-resolved reference where possible, downsample to matched depth, and apply a mappability mask plus germline-heterozygote and LOH filters.
+- Hold [PRJNA847341](https://www.ebi.ac.uk/ena/browser/view/PRJNA847341) until its data type is confirmed: ENA lists WGS but the title says amplicon sequencing.
+- Background: [genomics-theory-book/theories/chimera-tunica-corpus-meristem-layers](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/chimera-tunica-corpus-meristem-layers), [genomics-theory-book/theories/diplontic-selection](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/diplontic-selection); plot template: [paper-viz/figures/genome/mutation-spectrum](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/mutation-spectrum).
+
+**Target journals for the updated plan:** Genome Biology; The Plant Cell (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

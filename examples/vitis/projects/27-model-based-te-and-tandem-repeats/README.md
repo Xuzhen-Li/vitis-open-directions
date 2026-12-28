@@ -4,6 +4,26 @@
 
 Not scored (see [RANKING.md](../../RANKING.md); added after the ranking of projects 01 to 22) · Tier: Large [plan] · Origin: new · Status: plan, 2026-12-04 · Progress: [STATUS.md](STATUS.md)
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** The preprint of Wang 2026 (Nat Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)) describes TE composition in 29 Vitaceae genomes and relates LTR subfamilies to genome size; Yu 2026 (Nat Commun, [doi:10.1038/s41467-026-74005-z](https://doi.org/10.1038/s41467-026-74005-z)) reports LTR retrotransposon expansion in Cyphostemma.
+
+**Updated plan:** Move from a TE landscape description to a testable birth–removal model. With the [project 25](../25-te-annotation-methods/README.md) library, estimate intact-LTR insertion ages and solo-LTR proportions on the 249 primary assemblies and test whether removal varies with effective population size. Short tandem repeats move to [project 31](../31-vitis-str-variation/README.md).
+
+**Required changes and references:**
+
+- Aggregate by species (or use species as a random effect) and fit PGLS on the species tree; do not treat 249 assemblies as independent.
+- Stratify by local recombination rate from [project 24](../24-recombination-maps/README.md) and by Gypsy versus Copia, and bin by insertion age.
+- Insertion age is computed only for intact LTRs with paired LTRs; solo-LTRs are reported as proportions only.
+- Include assembly contiguity (N50 or T2T flag) as a covariate and count one haplotype per genotype.
+- [TE-Lib/scripts/01_ltr_insertion_age.py](https://github.com/Xuzhen-Li/TE-Lib/blob/main/scripts/01_ltr_insertion_age.py) is a demonstration script with no default substitution rate. Plot templates: [paper-viz/figures/genome/ks-ltr-age](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/ks-ltr-age), [paper-viz/figures/genome/te-composition](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/te-composition).
+
+**Target journals for the updated plan:** Molecular Biology and Evolution; New Phytologist (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

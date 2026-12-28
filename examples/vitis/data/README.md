@@ -31,3 +31,7 @@ Each public dataset is prepared once here and reused by the projects.
 Snapshot of all Vitaceae assemblies in NCBI: [`assemblies_vitaceae_ncbi_20261114.tsv`](assemblies_vitaceae_ncbi_20261114.tsv).
 
 A checked list of public download links and archive lookups is in [`DOWNLOADS.md`](DOWNLOADS.md) (2026-11-20, UTC+8).
+
+## 2026-12-28 update
+
+The datasets checked for the 2026-12-28 overhaul are listed in [docs/SOURCES_CHECKED_20261228.tsv](../../../docs/SOURCES_CHECKED_20261228.tsv). Population analyses use the three panels defined in [project 08](../projects/08-harmonised-sample-panel/README.md).

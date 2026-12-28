@@ -4,6 +4,25 @@
 
 Rank 16 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Peng 2025 (PNAS, [doi:10.1073/pnas.2422487122](https://doi.org/10.1073/pnas.2422487122)) compared hemizygous genes in clonal and sexual crops; Xiao 2025 (Nat Commun, [doi:10.1038/s41467-025-56817-7](https://doi.org/10.1038/s41467-025-56817-7)) analysed how reproduction mode affects purging; Callipo 2026 (Genome Biol, [doi:10.1186/s13059-026-04184-x](https://doi.org/10.1186/s13059-026-04184-x)) reports 4,037 SVs among clones; Fiscus 2025 (New Phytol, [doi:10.1111/nph.70238](https://doi.org/10.1111/nph.70238)) studied load in V. arizonica; Alañón-Sánchez 2026 (BMC Plant Biol, [doi:10.1186/s12870-026-08212-7](https://doi.org/10.1186/s12870-026-08212-7)) describes large somatic SVs in one Tempranillo variant.
+
+**Updated plan:** Separate inherited from clonally acquired SVs on the same haplotype, calibrated on the [PRJNA1244791](https://www.ebi.ac.uk/ena/browser/view/PRJNA1244791) trio and genotyped with both [Varigraph](https://github.com/JiaoLab2021/varigraph) (Du 2025 (Mol Plant, [doi:10.1016/j.molp.2025.08.001](https://doi.org/10.1016/j.molp.2025.08.001))) and [PanGenie](https://github.com/eblerjana/pangenie). Extend to phase-resolved sheltered load: test repulsion versus coupling phase of deleterious variants on long-read phased haplotypes.
+
+**Required changes and references:**
+
+- Use the three population panels from [project 08](../08-harmonised-sample-panel/README.md): `panel_dedup_clone` (KING kinship < 0.354), `panel_unrelated_2nd` (KING kinship < 0.0884, the primary panel for SFS, selection and recombination work) and `panel_single_callset` (variants re-called from raw reads with one pipeline). Never merge the pre-called [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) set (filtered at MAF >= 0.05; 429 of its 547 accessions reuse Dong 2023 reads) with re-called WGS for SFS, rare-variant, load, STR or CNV analyses.
+- A clonally acquired SV requires presence in some clones of the lineage and callable reference support of at least the preregistered depth at the breakpoint in the parent or sister clones.
+- Add at least one external paired long/short-read set from [PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789) to measure cross-cultivar error.
+- Phase-of-load tests use only HiFi+Hi-C or trio-phased assemblies, never statistically phased short reads.
+- PlantCAD2 breakpoint scores are supplementary until training-set leakage is checked.
+- Notes: [vitis-popgen/docs/ideas/04_graph_sv_popgen.md](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/docs/ideas/04_graph_sv_popgen.md), [vitis-popgen/docs/ideas/05_pgs_and_load.md](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/docs/ideas/05_pgs_and_load.md); starter: [vitis-pangenome/pipeline/10_syri_pan_sv_merge.py](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/10_syri_pan_sv_merge.py); plot template: [paper-viz/figures/genome/sv-size](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/sv-size).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

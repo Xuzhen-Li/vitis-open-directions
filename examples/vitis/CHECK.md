@@ -231,3 +231,10 @@ NGDC accessions (PRJCA*, CRA*) are rendered by JavaScript and were not read [待
 - 107 non-public local catalogue rows were removed from the project 27 dropped-assembly table. The table is now [`examples/vitis/projects/27-model-based-te-and-tandem-repeats/data/genomes/catalogue_dropped_512_reasons.tsv`](projects/27-model-based-te-and-tandem-repeats/data/genomes/catalogue_dropped_512_reasons.tsv): 512 public dropped rows. The public initial screen is 669 = 157 kept + 512 dropped. A search of the whole repository, including `.md` and `.tsv`, for the internal names, hosts and local path fragments used in that screen returned 0 hits.
 - Sections 1 to 6 and 8 were not rerun. The DOI set was not re-scanned on 2026-12-15. The 2026-11-14 DOI table and the note in section 10 still stand: this file does not show that later DOI strings resolve.
 - [INDEX.md](INDEX.md) now has rows for projects 23 to 26 and a DS23 column. Whether every project-to-module link still matches every module back-link is [to confirm]; that equality check was not repeated.
+
+## 12. Overhaul addendum, 2026-12-28 (UTC+8)
+
+- Projects 01 to 30 received a 2026-12-28 overlap audit and projects 31 to 38 were added. No file was removed.
+- Sources used in the overhaul are listed in [docs/SOURCES_CHECKED_20261228.tsv](../../docs/SOURCES_CHECKED_20261228.tsv).
+- Links to the former vitis-te repository now point to TE-Lib.
+- Relative links across the repository were resolved after these changes; anchors after # were not checked.

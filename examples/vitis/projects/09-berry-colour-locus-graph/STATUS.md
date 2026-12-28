@@ -65,3 +65,17 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 6 (phenotype, function and cross-species comparison). Proposed on 2026-11-21: proposed to move out of the main line and become a teaching and test example for graph genotyping (AM07) [to confirm]. Until the maintainer decides, it stays a Quick project. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** The colour locus is well studied, most recently Reynard 2025 (Hortic Res, [doi:10.1093/hr/uhaf069](https://doi.org/10.1093/hr/uhaf069)).
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived and keep as a teaching example for graph genotyping.
+
+**Required changes and references:**
+
+- Starter reference: [vitis-pangenome/pipeline/15_pangenie_genotype.sh](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/15_pangenie_genotype.sh).
+
+The older plan below is kept as a record.

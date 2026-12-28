@@ -61,3 +61,13 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 4 (population, domestication and reproductive system). Proposed on 2026-11-21: downgraded, as already recorded in RANKING.md, unless enough wild sex records are found. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Massonnet 2025 (Nat Commun, [doi:10.1038/s41467-025-61387-9](https://doi.org/10.1038/s41467-025-61387-9)) already compared the sex-determining region across Vitaceae genera.
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. No new run is planned.
+
+The older plan below is kept as a record.

@@ -35,4 +35,4 @@ trimmed reads, MultiQC HTML
 - [08. A harmonised identity table for public grape resequencing panels](../../projects/08-harmonised-sample-panel/)
 - [11. Sequence-to-expression models and plant foundation models evaluated on grape](../../projects/11-sequence-to-function-models/)
 - [13. Somatic mutation spectra across grape cultivars, with rates where clone dates are known](../../projects/13-somatic-mutation-spectra-across-cultivars/)
-- [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
+- [19. Cross-species allele-specific expression and cis/trans regulatory divergence](../../projects/19-public-rnaseq-on-t2t/)

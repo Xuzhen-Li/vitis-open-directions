@@ -36,3 +36,7 @@ window statistics, outlier regions
 ## Used by projects
 
 - [12. Convergent domestication: grape compared with other crops in one pipeline](../../projects/12-convergent-domestication-cross-crop/)
+
+## 2026-12-28 update
+
+Run on `panel_unrelated_2nd` within `panel_single_callset`. Use block jackknife or circular block-shift permutation and LD-clumped sweep loci.

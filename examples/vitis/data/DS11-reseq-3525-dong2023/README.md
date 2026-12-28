@@ -40,3 +40,7 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 
 - [08. A harmonised identity table for public grape resequencing panels](../../projects/08-harmonised-sample-panel/)
 - [10. Ancestral recombination graphs for hundreds of grape genomes and domestication timing](../../projects/10-arg-domestication-timing/)
+
+## 2026-12-28 update
+
+PRJEB123002 reuses 429 Dong 2023 accessions. Whether the DS11 block also covers that derived call set is [to confirm].

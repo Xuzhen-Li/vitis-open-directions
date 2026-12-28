@@ -36,3 +36,7 @@ ROH tables, load per sample
 ## Used by projects
 
 - [16. Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](../../projects/16-graph-sv-load/)
+
+## 2026-12-28 update
+
+Use outgroup-polarised R_X/Y and report masked heterozygous and realised homozygous load separately (project 37).

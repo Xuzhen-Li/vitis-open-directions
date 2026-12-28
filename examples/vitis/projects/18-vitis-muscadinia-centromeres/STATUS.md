@@ -78,3 +78,21 @@ Added as appended lines; the text above is unchanged.
 Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: keep. Runs in parallel with projects 01 and 02 once it is no longer paused. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
 
 ITS on this page means interstitial telomeric repeats, not the transcribed spacers ITS1 and ITS2 of the rDNA unit.
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** The preprint of Wang 2026 (Nat Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)) describes Euvitis chromosome 7 as an end-to-end fusion of V. rotundifolia chromosomes 7 and 20 and uses the CENH3 ChIP-seq of [PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789); Callipo 2026 (Genome Biol, [doi:10.1186/s13059-026-04184-x](https://doi.org/10.1186/s13059-026-04184-x)) links clonal SVs to centromeric repeats.
+
+**Updated plan:** Drop the chr7 fusion point as the main line. Study mutation dynamics of centromeric satellite arrays on T2T haplotypes and clonal long reads, following Dong 2026 (Nature, [doi:10.1038/s41586-026-11046-w](https://doi.org/10.1038/s41586-026-11046-w)), Xie 2025 (Nat Genet, [doi:10.1038/s41588-025-02365-1](https://doi.org/10.1038/s41588-025-02365-1)), Chen 2025 (Nat Plants, [doi:10.1038/s41477-025-02131-5](https://doi.org/10.1038/s41477-025-02131-5)) and Wehrkamp 2026 (Genome Biol, [doi:10.1186/s13059-026-04127-6](https://doi.org/10.1186/s13059-026-04127-6)). Tools: [HiCAT](https://github.com/xjtu-omics/HiCAT), [ModDotPlot](https://github.com/marbl/ModDotPlot) (Sweeten 2024 (Bioinformatics, [doi:10.1093/bioinformatics/btae493](https://doi.org/10.1093/bioinformatics/btae493))), [StainedGlass](https://github.com/vollgerlab/StainedGlass), [CentriVision](https://github.com/lkiko/CentriVision) (Lan 2026 (Plant Commun, [doi:10.1016/j.xplc.2025.101689](https://doi.org/10.1016/j.xplc.2025.101689); registered online 2025-12-29, issue year 2026)), [TideCluster](https://github.com/kavonrtep/TideCluster). Combine with [project 01](../01-telomere-and-interstitial-telomeric-repeats/README.md) and [project 02](../02-rdna-arrays/README.md) as one repeat-DNA study.
+
+**Required changes and references:**
+
+- Muscadinia rotundifolia is diploid (2n=40, x=20); Euvitis is 2n=38, x=19.
+- Correct for coverage, platform (HiFi versus ONT) and read-length distribution; use non-centromeric tandem repeats as a negative control.
+- Background: [genomics-theory-book/theories/centromere-drive](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/centromere-drive), [TE-Lib/docs/types/non_te_repeats.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/docs/types/non_te_repeats.md); plot template: [paper-viz/figures/genome/coverage-track](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/coverage-track).
+
+**Target journals for the updated plan:** Genome Biology; Molecular Biology and Evolution; Nature Plants if a mechanism is shown (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

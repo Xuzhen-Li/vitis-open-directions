@@ -11,6 +11,25 @@
 
 Rank 10 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 grapevine ARG study was found. The earlier line was archived because its dating calibration failed.
+
+**Updated plan:** Do not restart direct dating. Ask about relative time and structure as support for [project 17](../17-large-inversions-in-populations/README.md): estimate branch lengths with [SINGER](https://github.com/popgenmethods/SINGER) (Deng 2025 (Nat Genet, [doi:10.1038/s41588-025-02317-9](https://doi.org/10.1038/s41588-025-02317-9))) and [POLEGON](https://github.com/YunDeng98/POLEGON) (Deng 2025 (PNAS, [doi:10.1073/pnas.2504461122](https://doi.org/10.1073/pnas.2504461122))), assess phasing error following Wang 2025 (bioRxiv, [doi:10.1101/2025.11.24.690249](https://doi.org/10.1101/2025.11.24.690249)), and scan for recombination-suppressed segments following Ignatieva 2025 (MBE, [doi:10.1093/molbev/msaf190](https://doi.org/10.1093/molbev/msaf190)). Other tools: [tskit](https://github.com/tskit-dev/tskit) (Jeffery 2026 (Nat Methods, [doi:10.1038/s41592-026-03325-1](https://doi.org/10.1038/s41592-026-03325-1))), [tsinfer](https://github.com/tskit-dev/tsinfer), [tsdate](https://github.com/tskit-dev/tsdate), [Relate](https://github.com/MyersGroup/relate), [Threads](https://github.com/PalamaraLab/threads) (Gunnarsson ÁF 2024 (bioRxiv, [doi:10.1101/2024.08.31.610248](https://doi.org/10.1101/2024.08.31.610248))).
+
+**Required changes and references:**
+
+- Use the three population panels from [project 08](../08-harmonised-sample-panel/README.md): `panel_dedup_clone` (KING kinship < 0.354), `panel_unrelated_2nd` (KING kinship < 0.0884, the primary panel for SFS, selection and recombination work) and `panel_single_callset` (variants re-called from raw reads with one pipeline). Never merge the pre-called [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) set (filtered at MAF >= 0.05; 429 of its 547 accessions reuse Dong 2023 reads) with re-called WGS for SFS, rare-variant, load, STR or CNV analyses.
+- Run the main ARG scan on wild outcrossing samples after removing relatives with KING kinship >= 0.0884.
+- SINGER accepts only phased, high-quality genomes and drops sites with missingness. Phase with SHAPEIT5 and a published genetic map, not a pyrho map. Measure switch error on families verified in [project 23](../23-family-parentage/README.md) and lock a maximum switch-error rate before branch-length analysis.
+- Every ARG-based recombination-suppression candidate must be confirmed by a long-read breakpoint or heterozygous inversion from [project 17](../17-large-inversions-in-populations/README.md).
+- Date clonal samples by their sexual origin rather than sampling year.
+- [vitis-popgen/scripts/10_demography_prep.py](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/scripts/10_demography_prep.py) is explicitly not a valid MSMC input and must not be used in production. Notes: [vitis-popgen/docs/ideas/01_arg_methods.md](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/docs/ideas/01_arg_methods.md); background: [genomics-theory-book/theories/coalescent](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/coalescent); plot template: [paper-viz/figures/population-genetics/psmc-ne](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/population-genetics/psmc-ne).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

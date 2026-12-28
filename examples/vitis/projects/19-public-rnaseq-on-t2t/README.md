@@ -1,8 +1,26 @@
-# 19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression
+# 19. Cross-species allele-specific expression and cis/trans regulatory divergence
 
-中文：公开 RNA-seq 在 T2T 上重算：表达图谱、eQTL/sQTL 与等位特异表达
+中文：跨物种等位特异表达与顺式/反式调控分化
 
 Rank 19 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: new · Status: draft v0.3.2, 2026-11-14
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Guo 2025 (Nat Genet, [doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7)) mapped SV-eQTLs; Zhang 2026 (Plant Physiol, [doi:10.1093/plphys/kiag330](https://doi.org/10.1093/plphys/kiag330)) reports allele-specific alternative splicing; Pagliarini 2026 (BMC bioinformatics, [doi:10.1186/s12859-026-06398-z](https://doi.org/10.1186/s12859-026-06398-z)) clusters 98 cultivars by allele-specific expression; Mandelli 2026 (bioRxiv, [doi:10.64898/2026.01.29.702617](https://doi.org/10.64898/2026.01.29.702617)) studies haplotype-specific responses; [IVES 72029](https://ives-openscience.eu/72029/) (2026-11-04) is building a grapevine isoform catalogue. Haplotype and 3D regulatory background: Peng 2026 (Adv Sci, [doi:10.1002/advs.202521838](https://doi.org/10.1002/advs.202521838)) (haplotype-resolved 3D genome), the pan-3D genome analysis of Wang 2026 (Nat Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)), and Song 2026 (Research Square, [doi:10.21203/rs.3.rs-10505264/v1](https://doi.org/10.21203/rs.3.rs-10505264/v1)).
+
+**Updated plan:** Reframe as cross-species allele-specific expression and cis/trans regulatory divergence, following Zhao 2026 (Genome Biol, [doi:10.1186/s13059-026-04279-5](https://doi.org/10.1186/s13059-026-04279-5)) and Deb 2026 (bioRxiv, [doi:10.64898/2026.07.31.742149](https://doi.org/10.64898/2026.07.31.742149)), using interspecific hybrids in [PRJNA565689](https://www.ebi.ac.uk/ena/browser/view/PRJNA565689). Long-read isoforms use [IsoQuant](https://github.com/ablab/IsoQuant), [SQANTI3](https://github.com/ConesaLab/SQANTI3) and [longrnaseq](https://github.com/NIB-SI/longrnaseq). The earlier eQTL/sQTL plan below is retired.
+
+**Required changes and references:**
+
+- Build a dual-parent personalised diploid reference for each hybrid and apply WASP filtering. Remove sites whose 1:1 simulated parental reads or matched DNA reads fall outside [0.45, 0.55].
+- Audit [PRJNA565689](https://www.ebi.ac.uk/ena/browser/view/PRJNA565689) metadata first [to confirm]: admit only genotype-confirmed F1 hybrids with both parents from the same study and developmental stage and at least 3 biological replicates per group. If fewer than 2 such combinations exist, drop cis/trans decomposition and keep only within-hybrid beta-binomial ASE.
+- Estimate cis and trans from independent replicate splits so that measurement error cannot create a false compensatory correlation; apply BH-FDR across genes.
+- A future eQTL/sQTL study would need one tissue and one stage, at least 80 unrelated genotypes, hidden factors, genetic PCs, kinship correction and per-gene permutation.
+- Notes: [gene-structure-annotation/docs/notes/isoquant.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/notes/isoquant.md), [gene-structure-annotation/docs/notes/sqanti3.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/notes/sqanti3.md); plot templates: [paper-viz/figures/genome/sashimi-plot](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/sashimi-plot), [paper-viz/figures/schematic/rnaseq-stages](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/schematic/rnaseq-stages).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
 
 ## Figures
 

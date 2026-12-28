@@ -44,4 +44,4 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 - [16. Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](../../projects/16-graph-sv-load/)
 - [17. Large inversions: discovery in assemblies, population genotyping and suppressed recombination](../../projects/17-large-inversions-in-populations/)
 - [18. Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](../../projects/18-vitis-muscadinia-centromeres/)
-- [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
+- [19. Cross-species allele-specific expression and cis/trans regulatory divergence](../../projects/19-public-rnaseq-on-t2t/)

@@ -37,4 +37,8 @@ cis-eQTL and sQTL tables with permutation-based FDR
 
 ## Used by projects
 
-- [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
+- [19. Cross-species allele-specific expression and cis/trans regulatory divergence](../../projects/19-public-rnaseq-on-t2t/)
+
+## 2026-12-28 update
+
+This module is no longer part of project 19. Any future use needs one tissue and stage, at least 80 unrelated genotypes, hidden factors, genetic PCs, kinship correction and per-gene permutation.
