@@ -4,6 +4,25 @@
 
 Rank 14 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Ma 2026 (Nat Commun, [doi:10.1038/s41467-026-70026-w](https://doi.org/10.1038/s41467-026-70026-w)) studied graph-based TE variation in V. amurensis; Pierre 2026 (G3, [doi:10.1093/g3journal/jkag168](https://doi.org/10.1093/g3journal/jkag168)) compared TE content among cultivars; Ren 2025 (New Phytol, [doi:10.1111/nph.70264](https://doi.org/10.1111/nph.70264)) studied TE polymorphism in Tetrastigma. Cochetel 2025 (Genome Biol, [doi:10.1186/s13059-025-03858-2](https://doi.org/10.1186/s13059-025-03858-2)) quantified allele-specific methylation on a parent–offspring sequence graph of Cabernet Sauvignon, but not at TE insertions.
+
+**Updated plan:** Reframe as allele-specific epigenetic consequences of TE insertions and graph complexity. Genotype and map methylation together with [GraffiTE](https://github.com/cgroza/GraffiTE) v1.1 (Goubert 2026 (bioRxiv, [doi:10.64898/2026.11.06.764993](https://doi.org/10.64898/2026.11.06.764993))), following Zhuo 2026 (Genome Res, [doi:10.1101/gr.281571.125](https://doi.org/10.1101/gr.281571.125)), Guo 2026 (Nat Commun, [doi:10.1038/s41467-026-79325-8](https://doi.org/10.1038/s41467-026-79325-8)) and Zhu 2026 (bioRxiv, [doi:10.64898/2026.07.24.740502](https://doi.org/10.64898/2026.07.24.740502)); graph complexity follows Haleem 2026 (bioRxiv, [doi:10.64898/2026.11.26.769393](https://doi.org/10.64898/2026.11.26.769393)). The unit is the TE insertion site, comparing inserted and empty alleles.
+
+**Required changes and references:**
+
+- Check the submitted BAMs of [PRJEB106155](https://www.ebi.ac.uk/ena/browser/view/PRJEB106155) (25 runs) and [PRJEB100755](https://www.ebi.ac.uk/ena/browser/view/PRJEB100755) (15 runs) for `MM`/`ML` tags before starting [to confirm]. ENA-generated FASTQ cannot be used; GraffiTE drops FASTQ samples from the methylation result. If tags are absent, stop the allele-specific methylation arm or switch to bisulfite data.
+- Confirm whether plant CHG/CHH methylation is covered beyond the default CpG setting.
+- Use the empty-site homologous flank within each heterozygote as the paired control, in a mixed model over distance bins (0–2 kb versus 5–10 kb).
+- Reference: [TE-Lib/book/chapters/08-insertion-polymorphisms-tips.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/book/chapters/08-insertion-polymorphisms-tips.md), [TE-Lib/book/chapters/09-phenotype-and-domestication.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/book/chapters/09-phenotype-and-domestication.md), [vitis-pangenome/docs/DUAL_GRAPH.md](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/docs/DUAL_GRAPH.md); starter: [vitis-pangenome/pipeline/12_minigraph_cactus.sh](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/12_minigraph_cactus.sh); plot template: [paper-viz/figures/genome/pangenome-bubbles](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/pangenome-bubbles).
+
+**Target journals for the updated plan:** Genome Biology; New Phytologist; Horticulture Research (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
@@ -100,7 +119,7 @@ Before any data are analysed, fill in [`docs/PREREGISTRATION.md`](../../../../te
 | DS10, DS12 | Cultivated and wild short-read panels for graph genotyping |
 | DS01 | PN_T2T coordinates and its TE annotation |
 
-New public data: none needed. The TE library comes from the public vitis-te catalogue; it is not rebuilt here.
+New public data: none needed. The TE library comes from the public TE-Lib catalogue; it is not rebuilt here.
 
 ## Analysis steps
 
@@ -114,7 +133,7 @@ Shared modules, in order:
 
 Project-specific steps:
 
-- Use a curated TE library from vitis-te (not built here).
+- Use a curated TE library from TE-Lib (not built here).
 - Call insertions among haplotypes (AM19).
 - Genotype in short-read panels through the graph (AM07).
 - Classify solo and intact LTRs.
@@ -123,7 +142,7 @@ Project-specific steps:
 
 | Step | Work | Tools (paper) | Output |
 |---|---|---|---|
-| 1 | Take a curated grape TE library (vitis-te) and annotate every haplotype | RepeatMasker, EDTA ([Ou et al. 2019](https://doi.org/10.1186/s13059-019-1905-y)) | TE annotations |
+| 1 | Take a curated grape TE library (TE-Lib) and annotate every haplotype | RepeatMasker, EDTA ([Ou et al. 2019](https://doi.org/10.1186/s13059-019-1905-y)) | TE annotations |
 | 2 | Call TE insertions among haplotypes from whole-genome alignments | SyRI, AM19 tools | TIP catalogue |
 | 3 | Add TIPs to the graph and genotype short-read panels | PanGenie ([Ebler et al. 2022](https://doi.org/10.1038/s41588-022-01043-w)) or vg (AM07) | TIP genotypes |
 | 4 | Check genotyping by downsampling samples with assemblies | vg, custom | Accuracy table |

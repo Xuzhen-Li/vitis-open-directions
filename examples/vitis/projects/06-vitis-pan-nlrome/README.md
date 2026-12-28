@@ -4,6 +4,20 @@
 
 Rank 6 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Guo 2025 (Nat Genet, [doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7)) already built an NLR repertoire across 72 accessions. The preprint Wang 2026 (bioRxiv, [doi:10.64898/2026.04.20.719760](https://doi.org/10.64898/2026.04.20.719760)) of Wang 2026 (Nat Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)) has a dedicated Pan-NLRome section and links NLR expansion to Helitrons. See also Massonnet 2025 (G3, [doi:10.1093/g3journal/jkaf250](https://doi.org/10.1093/g3journal/jkaf250)) and Marsan 2025 (Theor Appl Genet, [doi:10.1007/s00122-025-04959-z](https://doi.org/10.1007/s00122-025-04959-z)).
+
+**Updated plan:** Crowded / Pivot recommended. Archive or keep only as a methods validation set. The usable remainder, the ratio of DNA copies to intact coding copies in NLR neighbourhoods following Xiong 2026 (bioRxiv, [doi:10.64898/2026.09.10.750634](https://doi.org/10.64898/2026.09.10.750634)) and Teasdale 2025 (Cell Host Microbe, [doi:10.1016/j.chom.2025.07.011](https://doi.org/10.1016/j.chom.2025.07.011)), moves to [project 34](../34-vitis-paralog-resolved-cnv/README.md).
+
+**Required changes and references:**
+
+- [gene-function-annotation/pipeline/F8_run.sh](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/pipeline/F8_run.sh) and [gene-function-annotation/pipeline/F8b_nlr_to_families.py](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/pipeline/F8b_nlr_to_families.py) give a candidate list from InterProScan output, not an NLR cluster CNV pipeline.
+
+The older plan below is kept as a record.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

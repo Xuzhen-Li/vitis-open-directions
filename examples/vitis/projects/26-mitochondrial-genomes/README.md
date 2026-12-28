@@ -11,6 +11,21 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: new · Status: draft, 2026-11-25; the defining question is open · Progress: [STATUS.md](STATUS.md)
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Hou 2025 (JIPB, [doi:10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968)) built pan-mitogenomes and pan-plastomes for 33 accessions and identified NUMTs and NUPTs; Rudolf Pilih 2026 (IJMS, [doi:10.3390/ijms27031583](https://doi.org/10.3390/ijms27031583)) analysed chloroplast SNVs in 409 cultivars.
+
+**Updated plan:** If restarted, study only mitochondrial assembly-graph complexity and recombination potential, following Brown 2026 (bioRxiv, [doi:10.64898/2026.10.26.761860](https://doi.org/10.64898/2026.10.26.761860)), assembling with [Oatk](https://github.com/c-zhou/oatk) (Zhou 2025 (Genome Biol, [doi:10.1186/s13059-025-03676-6](https://doi.org/10.1186/s13059-025-03676-6))) on [PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789) and [PRJNA1219332](https://www.ebi.ac.uk/ena/browser/view/PRJNA1219332).
+
+**Required changes and references:**
+
+- [grapevine-plastid/scripts/wrappers/04_run_oatk.sh](https://github.com/Xuzhen-Li/grapevine-plastid/blob/main/scripts/wrappers/04_run_oatk.sh) is an unrun wrapper with an Arabidopsis example command; write grapevine parameters separately.
+- Notes: [grapevine-plastid/docs/03_graphs_conformations.md](https://github.com/Xuzhen-Li/grapevine-plastid/blob/main/docs/03_graphs_conformations.md), [grapevine-plastid/docs/05_numt_nupt.md](https://github.com/Xuzhen-Li/grapevine-plastid/blob/main/docs/05_numt_nupt.md), [grapevine-plastid/docs/09_pangenome_popgen.md](https://github.com/Xuzhen-Li/grapevine-plastid/blob/main/docs/09_pangenome_popgen.md).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

@@ -11,6 +11,23 @@
 
 Rank 11 of 22 (score F 2 + N 3 + E 1 = 6; see docs/RANKING.md) · Tier: Large (E = 1, more than 4 months or a high-risk step) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** The conference poster [IVES 64160](https://ives-openscience.eu/64160/) (2026-06-22) retrained DeepCRE on 163 public grapevine RNA-seq samples for sequence-to-expression prediction.
+
+**Updated plan:** Drop the standalone transfer benchmark. Use plant DNA foundation models only as a shared scoring module: [PlantCAD2](https://github.com/plantcad/plantcad) (Zhai 2026 (Cell Genom, [doi:10.1016/j.xgen.2026.101329](https://doi.org/10.1016/j.xgen.2026.101329))), [AgroNT](https://github.com/instadeepai/nucleotide-transformer), [GPN](https://github.com/songlab-cal/gpn) and [Evo 2](https://github.com/ArcInstitute/evo2) (Brixi 2026 (Nature, [doi:10.1038/s41586-026-10176-5](https://doi.org/10.1038/s41586-026-10176-5)); plant evaluation Kato 2026 (bioRxiv, [doi:10.64898/2026.03.24.714098](https://doi.org/10.64898/2026.03.24.714098))). [AlphaGenome](https://github.com/google-deepmind/alphagenome) (Avsec 2026 (Nature, [doi:10.1038/s41586-025-10014-0](https://doi.org/10.1038/s41586-025-10014-0))) is a method reference only.
+
+**Required changes and references:**
+
+- Before any use, check whether PN40024 or other Vitaceae genomes are in the pretraining set [to confirm]. If they are, demote the scores to supplementary.
+- Do not use a conservation-trained model to validate conservation, and do not treat embedding distance as regulatory evidence.
+- PlantCAD2-Large needs roughly 15–51 GB of GPU memory at length 8192 and batch 16–64. Evo 2 40B needs several H100 GPUs and is not run locally.
+- Plot templates: [paper-viz/figures/schematic/genomic-fm-eval](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/schematic/genomic-fm-eval), [paper-viz/figures/schematic/genomic-language-model](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/schematic/genomic-language-model).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

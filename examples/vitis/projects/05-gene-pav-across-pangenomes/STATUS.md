@@ -82,3 +82,23 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: keep. Suggested merge with project 06 into one paper in two parts, sharing de-duplication and the distance matrix [to confirm]. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Pierre 2026 (G3, [doi:10.1093/g3journal/jkag168](https://doi.org/10.1093/g3journal/jkag168)) reports that 55.3% of genes are dispensable and that about 12.6% of genes are classified differently from another study. Background: Liu 2024 (Nat Genet, [doi:10.1038/s41588-024-01967-5](https://doi.org/10.1038/s41588-024-01967-5)).
+
+**Updated plan:** Stop reporting how many genes are PAV and instead quantify where PAV calls come from. Annotate one assembly set with [TOGA2](https://github.com/hillerlab/TOGA2), [GeneCAD](https://github.com/plantcad/genecad) (Liu 2025 (bioRxiv, [doi:10.1101/2025.10.31.685877](https://doi.org/10.1101/2025.10.31.685877))), [PlantGeneAnn](https://github.com/qzzhang0131/PlantGeneAnn) (Zhang 2026 (bioRxiv, [doi:10.64898/2026.06.25.733695](https://doi.org/10.64898/2026.06.25.733695))) and [Tiberius](https://github.com/Gaius-Augustus/Tiberius), mask assembly errors with [HMM-Flagger](https://github.com/mobinasri/flagger) (Asri 2026 (bioRxiv, [doi:10.64898/2026.02.27.708355](https://doi.org/10.64898/2026.02.27.708355))), and use the same-genotype republication differences of [project 29](../29-assembly-republish-concordance/README.md) as the noise floor. [project 06](../06-vitis-pan-nlrome/README.md) is no longer the second section of this paper. The harmonised annotation and error mask produced here are the upstream input of [project 32](../32-vitis-de-novo-genes/README.md).
+
+**Required changes and references:**
+
+- Fit a hierarchical variance decomposition (GLMM) that splits PAV variance into annotator, assembly-error regions, republication noise and residual PAV.
+- HMM-Flagger needs reads aligned to each assembly; assemblies without matching long reads cannot be masked. Annotate centromeric and rDNA satellites separately and enable `--runBiasDetection`.
+- GeneCAD requires an NVIDIA Ampere/Ada/Hopper GPU with at least 16 GB; PlantGeneAnn requires a CUDA GPU with mamba-ssm, causal-conv1d and FlashAttention.
+- Soft-mask with a trusted curated TE library and RepeatMasker `-xsmall`, and record the library sha256.
+- Starter references: [gene-structure-annotation/pipeline/structure_qa/run_structure_qa.py](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/structure_qa/run_structure_qa.py) (its example BUSCO/OMArk values are simulated), [gene-structure-annotation/docs/notes/toga2.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/notes/toga2.md), [gene-structure-annotation/docs/cases/vitis-t2t-s1-s5.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/cases/vitis-t2t-s1-s5.md). [vitis-pangenome/pipeline/06_panacus_pav.sh](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/06_panacus_pav.sh) only draws sequence-level growth curves and is not a gene-PAV table. Plot templates: [paper-viz/figures/genome/pav-heatmap](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/pav-heatmap), [paper-viz/figures/composition/upset](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/composition/upset).
+
+**Target journals for the updated plan:** Genome Biology; GigaScience; G3 (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

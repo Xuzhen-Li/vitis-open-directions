@@ -69,3 +69,13 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 4 (population, domestication and reproductive system). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Wang 2026 (PNAS, [doi:10.1073/pnas.2607754123](https://doi.org/10.1073/pnas.2607754123)) estimates that about 14% of the genome on average comes from introgression across 639 accessions of 48 Vitis species; Guo 2025 (Nat Genet, [doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7)) already did a haplotype-aware hybridisation history.
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. The hybrid-rootstock haplotype part moves to [project 30](../30-rootstock-resistance-haplotypes/README.md).
+
+The older plan below is kept as a record.

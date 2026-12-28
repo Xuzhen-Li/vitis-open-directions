@@ -11,6 +11,16 @@
 
 Rank 7 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Petersen 2026 (bioRxiv, [doi:10.64898/2026.08.03.742548](https://doi.org/10.64898/2026.08.03.742548)) finds that TPS expression rather than copy number explains aroma differences; Lin 2026 (J Exp Bot, [doi:10.1093/jxb/erag448](https://doi.org/10.1093/jxb/erag448)) resolves haplotype-specific TPS expression in Riesling.
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. STS and TPS arrays serve as example loci in [project 34](../34-vitis-paralog-resolved-cnv/README.md) and [project 35](../35-vitis-gene-conversion/README.md).
+
+The older plan below is kept as a record.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

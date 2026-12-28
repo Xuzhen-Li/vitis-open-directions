@@ -24,9 +24,13 @@ Each reusable analysis step is written once here as a command sketch inside the 
 | [AM18](AM18-long-read-sv/) | Long-read SV calling | 06, 15, 16, 17 |
 | [AM19](AM19-te-insertion-polymorphism/) | TE insertion polymorphisms among haplotypes | 14, 27 |
 | [AM20](AM20-somatic-variants/) | Somatic variants among clones and mutation spectra | 13 |
-| [AM21](AM21-eqtl-and-sqtl/) | eQTL and splicing QTL | 19 |
+| [AM21](AM21-eqtl-and-sqtl/) | eQTL and splicing QTL | none active (retired from 19 on 2026-12-28) |
 | [AM22](AM22-sequence-to-function-models/) | Sequence-to-expression models and plant foundation models | 11, 27 |
 | [AM23](AM23-cross-crop-convergence/) | Cross-crop orthology and convergence tests | 12 |
 | [AM24](AM24-gwas-meta-and-prediction/) | GWAS meta-analysis and genomic prediction | 21 |
 | [AM25](AM25-small-rna-phasirna/) | Small-RNA and phasiRNA loci | 22 |
 | [AM26](AM26-phasing-polarisation-recombination/) | Phasing, ancestral states and recombination rates | 10, 16, 19 |
+
+## 2026-12-28 update
+
+The 2026-12-28 overhaul adds notes to the modules below. Execution gates are in [templates/cursor-project-kit](../../../templates/cursor-project-kit/README.md).

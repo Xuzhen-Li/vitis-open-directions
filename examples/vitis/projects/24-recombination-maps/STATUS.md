@@ -84,3 +84,20 @@ All entries below were opened as Crossref records on 2026-11-21 (abstract level;
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 4 (population, domestication and reproductive system). Proposed on 2026-11-21: method line linked to projects 23 and 10. LD-based and pedigree recombination rates are kept apart. Correction, 2026-12-15: the README exists. There is still no F/N/E score; whether to add one is [to confirm]. Read it together with [METHOD_LINES.md](../../METHOD_LINES.md). This is a proposal, not a decision: nothing in RANKING.md changes and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 population-level LD recombination map of grapevine was found. The OPEN label applies to a population LD map; an earlier 2019 study of recombination in an interspecific hybrid exists (Delame 2019, Theor Appl Genet; DOI not rechecked [to confirm]).
+
+**Updated plan:** Estimate LD recombination with [pyrho](https://github.com/popgenmethods/pyrho) and pedigree recombination from families verified in [project 23](../23-family-parentage/README.md), following the fine-scale landscape of Triay 2026 (bioRxiv, [doi:10.64898/2026.12.14.774011](https://doi.org/10.64898/2026.12.14.774011)). The output feeds [project 35](../35-vitis-gene-conversion/README.md).
+
+**Required changes and references:**
+
+- Use the three population panels from [project 08](../08-harmonised-sample-panel/README.md): `panel_dedup_clone` (KING kinship < 0.354), `panel_unrelated_2nd` (KING kinship < 0.0884, the primary panel for SFS, selection and recombination work) and `panel_single_callset` (variants re-called from raw reads with one pipeline). Never merge the pre-called [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) set (filtered at MAF >= 0.05; 429 of its 547 accessions reuse Dong 2023 reads) with re-called WGS for SFS, rare-variant, load, STR or CNV analyses.
+- The primary pyrho analysis is restricted to wild outcrossing populations: V. vinifera subsp. sylvestris or wild North American or East Asian Vitis. Cultivated populations are a comparison only and must not be passed on as the true recombination rate.
+- Cross-validate the wild LD map against the pedigree map from [project 23](../23-family-parentage/README.md). pyrho also needs demographic parameters.
+- [vitis-popgen/scripts/03_ld_prune.py](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/scripts/03_ld_prune.py) is a toy script. Background: [genomics-theory-book/theories/begun-aquadro-recombination-diversity](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/begun-aquadro-recombination-diversity); plot templates: [paper-viz/figures/population-genetics/ld-decay](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/population-genetics/ld-decay), [paper-viz/figures/population-genetics/window-scan](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/population-genetics/window-scan).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

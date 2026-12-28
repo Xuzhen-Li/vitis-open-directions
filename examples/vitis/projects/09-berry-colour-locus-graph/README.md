@@ -11,6 +11,20 @@
 
 Rank 9 of 22 (score F 3 + N 1 + E 3 = 7; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: new · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** The colour locus is well studied, most recently Reynard 2025 (Hortic Res, [doi:10.1093/hr/uhaf069](https://doi.org/10.1093/hr/uhaf069)).
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived and keep as a teaching example for graph genotyping.
+
+**Required changes and references:**
+
+- Starter reference: [vitis-pangenome/pipeline/15_pangenie_genotype.sh](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/15_pangenie_genotype.sh).
+
+The older plan below is kept as a record.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

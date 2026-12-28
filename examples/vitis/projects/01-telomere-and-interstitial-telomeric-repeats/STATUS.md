@@ -93,3 +93,19 @@ Added as appended lines; the text above is unchanged.
 Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: keep. Optional merge with project 02 into one repeat-array paper (A2 in INDEX.md) [to confirm]. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
 
 ITS on this page means interstitial telomeric repeats, not the transcribed spacers ITS1 and ITS2 of the rDNA unit.
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 genome-wide telomere or interstitial telomeric repeat study of grapevine was found. The nearest is Iannuzzi 2026 (Plants, [doi:10.3390/plants15131988](https://doi.org/10.3390/plants15131988)), which compares telomere length by qPCR in one cultivar under water treatments.
+
+**Updated plan:** Keep the earlier scan closed until a new preregistered pilot passes. The pilot estimates telomere length directly from the 72 PacBio samples of [PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789) with [Topsicle](https://github.com/jaeyoungchoilab/Topsicle) (Nguyen 2025 (Genome Biol, [doi:10.1186/s13059-025-03783-4](https://doi.org/10.1186/s13059-025-03783-4))) and keeps the decoy-motif negative control. On its own this is a specialist paper; the preferred route is a joint repeat-DNA study with [project 18](../18-vitis-muscadinia-centromeres/README.md) and [project 02](../02-rdna-arrays/README.md).
+
+**Required changes and references:**
+
+- Lock the decoy-motif pass line before the pilot and do not change it after results are seen.
+- Correct for read-length and platform differences between long-read sets.
+- Reference: [TE-Lib/docs/types/non_te_repeats.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/docs/types/non_te_repeats.md); plot template: [paper-viz/figures/genome/chromosome-ideogram](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/chromosome-ideogram).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

@@ -4,6 +4,21 @@
 
 Not scored (see docs/RANKING.md; projects 23 to 26 were added after the ranking) · Tier: Medium [draft] · Origin: continued: outline written earlier, restarted here from published sources · Status: draft, 2026-11-25 · Progress: [STATUS.md](STATUS.md)
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Wang 2025 (Research Square, [doi:10.21203/rs.3.rs-5867196/v1](https://doi.org/10.21203/rs.3.rs-5867196/v1)) introduced PanTE and reports about 26% more TE annotation than EDTA on grapevine; Kania 2026 (Mobile DNA, [doi:10.1186/s13100-026-00405-z](https://doi.org/10.1186/s13100-026-00405-z)) provides a general TE benchmarking workflow.
+
+**Updated plan:** Keep as internal infrastructure that releases a versioned TE library for [project 14](../14-te-insertion-polymorphisms-cultivated/README.md) and [project 27](../27-model-based-te-and-tandem-repeats/README.md). Compare [panHiTE](https://github.com/CSU-KangHu/HiTE) (Hu 2026 (Plant Commun, [doi:10.1016/j.xplc.2025.101669](https://doi.org/10.1016/j.xplc.2025.101669); registered online 2025-12-10, issue year 2026)), [EarlGrey](https://github.com/TobyBaril/EarlGrey), [TEtrimmer](https://github.com/qjiangzhao/TEtrimmer) and [EDTA](https://github.com/oushujun/EDTA).
+
+**Required changes and references:**
+
+- Record the sha256 of each library version. Soft-masking uses the trusted curated library with RepeatMasker `-xsmall`.
+- Reference: [TE-Lib/docs/WORKFLOW.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/docs/WORKFLOW.md), [TE-Lib/docs/detection/tools_and_pipelines.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/docs/detection/tools_and_pipelines.md), [gene-structure-annotation/docs/TRUSTED_TE_PATH.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md). [TE-Lib/scripts/03_run_edta.sh](https://github.com/Xuzhen-Li/TE-Lib/blob/main/scripts/03_run_edta.sh), [TE-Lib/scripts/04_run_repeatmodeler_repeatmasker.sh](https://github.com/Xuzhen-Li/TE-Lib/blob/main/scripts/04_run_repeatmodeler_repeatmasker.sh) and [TE-Lib/scripts/05_run_tesorter.sh](https://github.com/Xuzhen-Li/TE-Lib/blob/main/scripts/05_run_tesorter.sh) are command wrappers.
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).
@@ -129,7 +144,7 @@ Each paper: introduction from the gap above; one section per method family; data
 ## Risks and novelty check
 
 - Risk: The field moves fast; a preprint cut-off date must be fixed.
-- Risk: Overlap with project 14 and the vitis-te catalogue; the split in docs/DEFAULTS.md applies.
+- Risk: Overlap with project 14 and the TE-Lib catalogue; the split in docs/DEFAULTS.md applies.
 - Risk: Several recent survey articles on TE annotation may exist [待确认].
 - Novelty: checked against the existing work above (Crossref-verified DOIs). Repeat the search before writing; anything marked [待确认] is not yet verified.
 

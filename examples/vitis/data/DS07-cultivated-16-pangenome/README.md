@@ -8,7 +8,7 @@ Haplotyped assemblies of 15 cultivars plus PN40024, with HiFi, short reads and R
 |---|---|
 | Assemblies, annotations, graph | [doi:10.57745/ckd4h5](https://doi.org/10.57745/ckd4h5) (Recherche Data Gouv) |
 | HiFi | [PRJEB100755](https://www.ebi.ac.uk/ena/browser/view/PRJEB100755) (15 runs, 142.9 GB) |
-| Short reads | [PRJEB95058](https://www.ebi.ac.uk/ena/browser/view/PRJEB95058) (205 runs, 1,225.9 GB) |
+| Short reads | [PRJEB95058](https://www.ebi.ac.uk/ena/browser/view/PRJEB95058) (205 runs, 1,225.9 GB; ENA on 2026-12-28 lists 205 samples in 206 runs) |
 | RNA-seq | [PRJEB107006](https://www.ebi.ac.uk/ena/browser/view/PRJEB107006) (72 runs, 388.0 GB) |
 
 Sizes are sums of `fastq_bytes` from the ENA portal API or file sizes from the Zenodo API, read on 2026-11-14 (UTC+8). They are download sizes, not disk needs after processing.
@@ -45,3 +45,7 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 - [07. Copy number and birth–death of stilbene and aroma gene families (STS, TPS, CCD, LOX)](../../projects/07-metabolic-gene-families/)
 - [14. TE insertion polymorphisms in cultivated grape from graph genotyping](../../projects/14-te-insertion-polymorphisms-cultivated/)
 - [17. Large inversions: discovery in assemblies, population genotyping and suppressed recombination](../../projects/17-large-inversions-in-populations/)
+
+## 2026-12-28 update
+
+Merge PRJEB95058 runs per BioSample. PRJEB100755 has 15 PacBio Revio runs submitted as BAM; methylation tags are [to confirm]. PRJEB107006 has 72 RNA-seq samples from 16 cultivars.

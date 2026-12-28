@@ -4,6 +4,69 @@
 
 本仓库围绕六个维度开展缺口审计：数据与资源；基因组结构与细胞器；变异与可移动元件；群体、驯化与繁殖系统；表达、调控与表观遗传；表型、功能与跨物种比较。每个候选方向在分析启动前均须经过四项核查：依据已打开的 DOI 核查既有文献、通过数据库 API 验证公开数据的可用性、预注册研究假设与对照，以及设定明确的止损规则。葡萄范例（`examples/vitis/`）将这一流程应用于公开基因组组装、图泛基因组、重测序群体、RNA-seq 数据集和古 DNA 数据。所有保留方向均附有已核实的登录号与可复用分析模块，同时记录经核查后未予收入的方向。
 
+## 2026-12-28 翻新：38 个项目
+
+项目目录现有 38 个公开数据项目：原有 30 个项目都已对照 2025–2026 年文献做了查重，另新增 8 个方向（31–38）。原有 30 个项目中，9 个为 `OPEN`，14 个为 `PARTIAL_OVERLAP_REFRAME`，7 个为 `SCOOPED_OR_CROWDED`。目标是准备一批对照严格、可以逐个执行并写成 1 区论文的研究。各项目页上的期刊建议在投稿前需按当年分区核对。
+
+### 建议执行顺序
+
+1. 底座：[28 组装面板](examples/vitis/projects/28-hq-genome-inclusion-panels/README.md) 和 [08 样本面板](examples/vitis/projects/08-harmonised-sample-panel/README.md)，随后是 [23 亲本核验](examples/vitis/projects/23-family-parentage/README.md)、[24 重组图谱](examples/vitis/projects/24-recombination-maps/README.md) 和 [25 TE 文库](examples/vitis/projects/25-te-annotation-methods/README.md)。
+2. 优先新方向：[31 STR 变异](examples/vitis/projects/31-vitis-str-variation/README.md)、[32 从头起源基因](examples/vitis/projects/32-vitis-de-novo-genes/README.md)、[33 细胞类型约束](examples/vitis/projects/33-vitis-celltype-constraint/README.md)、[34 序列分辨拷贝数](examples/vitis/projects/34-vitis-paralog-resolved-cnv/README.md) 和 [35 基因转换](examples/vitis/projects/35-vitis-gene-conversion/README.md)。先做有长读长真值集的 31。32 排在 05 之后，35 排在 24 之后。
+3. 翻新后的重点旧项目：[05](examples/vitis/projects/05-gene-pav-across-pangenomes/README.md)+[29](examples/vitis/projects/29-assembly-republish-concordance/README.md) PAV 误差审计、[13 体细胞突变](examples/vitis/projects/13-somatic-mutation-spectra-across-cultivars/README.md)、[17](examples/vitis/projects/17-large-inversions-in-populations/README.md)+[10](examples/vitis/projects/10-arg-domestication-timing/README.md) 大倒位、[18](examples/vitis/projects/18-vitis-muscadinia-centromeres/README.md)+[01](examples/vitis/projects/01-telomere-and-interstitial-telomeric-repeats/README.md)+[02](examples/vitis/projects/02-rdna-arrays/README.md) 重复 DNA、[16 SV 负荷](examples/vitis/projects/16-graph-sv-load/README.md) 和 [20 古 DNA](examples/vitis/projects/20-ancient-seeds-on-graph/README.md)。
+4. 后续新方向：[36 突变谱](examples/vitis/projects/36-vitis-mutation-spectra/README.md)、[37 结构约束](examples/vitis/projects/37-vitis-structural-constraint/README.md) 和 [38 古三倍化基因](examples/vitis/projects/38-vitaceae-paleologs/README.md)。
+
+### 在 Cursor 中运行项目
+
+1. 阅读项目的 `README.md` 和 `STATUS.md` 中最新一条记录。
+2. 把 [cursor-project-kit](templates/cursor-project-kit/README.md) 复制到新的工作目录。31–38 号项目已附预填的 `manifest.yaml`、`gates.yaml` 和 `stop_rules.yaml`。
+3. 锁定预注册和门槛数值，再对单条染色体的试点运行 `00_preflight.sh`。
+4. 门槛通过后再逐步执行。
+
+群体分析使用三档面板：`panel_dedup_clone`、`panel_unrelated_2nd`（KING kinship < 0.0884）和 `panel_single_callset`。经过 MAF 过滤的 PRJEB123002 变异集不与重新 calling 的 WGS 合并。核验过的来源见 [SOURCES_CHECKED_20261228.tsv](docs/SOURCES_CHECKED_20261228.tsv)，关联仓库说明见 [CROSS_REPO_INTEGRATION.md](docs/CROSS_REPO_INTEGRATION.md)。
+
+### 项目目录
+
+| # | 项目 | 2026-12-28 分类 |
+|---|---|---|
+| 01 | [近完整葡萄单倍型的端粒与间质端粒重复](examples/vitis/projects/01-telomere-and-interstitial-telomeric-repeats/README.md) | OPEN |
+| 02 | [近完整葡萄组装中的 45S/5S rDNA 阵列](examples/vitis/projects/02-rdna-arrays/README.md) | OPEN |
+| 03 | [葡萄泛基因组中的内源 florendovirus](examples/vitis/projects/03-endogenous-florendoviruses/README.md) | OPEN |
+| 04 | [在全部公开葡萄测序数据中找病毒](examples/vitis/projects/04-virus-discovery-in-public-data/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 05 | [统一流程下的葡萄基因有/无：哪些是真的](examples/vitis/projects/05-gene-pav-across-pangenomes/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 06 | [带塌缩核查和整合结构域的葡萄属泛 NLR 组](examples/vitis/projects/06-vitis-pan-nlrome/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 07 | [芪合酶与香气基因家族（STS、TPS、CCD、LOX）的拷贝数与生灭](examples/vitis/projects/07-metabolic-gene-families/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 08 | [公开重测序群体的统一样本身份表](examples/vitis/projects/08-harmonised-sample-panel/README.md) | OPEN |
+| 09 | [果皮颜色位点的图基因组分型](examples/vitis/projects/09-berry-colour-locus-graph/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 10 | [数百样本级祖先重组图（ARG）与驯化定年](examples/vitis/projects/10-arg-domestication-timing/README.md) | OPEN |
+| 11 | [葡萄序列到表达模型与植物基础模型的跨物种迁移评估](examples/vitis/projects/11-sequence-to-function-models/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 12 | [葡萄与其他作物统一流程的趋同驯化比较](examples/vitis/projects/12-convergent-domestication-cross-crop/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 13 | [跨品种体细胞突变谱（有日期时估速率）](examples/vitis/projects/13-somatic-mutation-spectra-across-cultivars/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 14 | [栽培葡萄的图泛基因组 TE 插入多态（含 solo-LTR）](examples/vitis/projects/14-te-insertion-polymorphisms-cultivated/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 15 | [图泛基因组上的野生到栽培渗入与杂交品种单倍型着色](examples/vitis/projects/15-graph-introgression/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 16 | [图上分型的结构变异：有性起源继承的与克隆期新增的半合子 SV 分布与负担](examples/vitis/projects/16-graph-sv-load/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 17 | [大倒位：组装发现、群体分型与重组抑制](examples/vitis/projects/17-large-inversions-in-populations/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 18 | [Vitis 与 Muscadinia 着丝粒比较及 chr7 融合点核查](examples/vitis/projects/18-vitis-muscadinia-centromeres/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 19 | [跨物种等位特异表达与顺式/反式调控分化](examples/vitis/projects/19-public-rnaseq-on-t2t/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 20 | [古葡萄种子：图参照比对与低覆盖填补](examples/vitis/projects/20-ancient-seeds-on-graph/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 21 | [公开 GWAS 荟萃、跨祖先基因组预测与 SV 标记](examples/vitis/projects/21-gwas-meta-and-cross-ancestry-prediction/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 22 | [性别决定区的群体层面演化（降级）](examples/vitis/projects/22-sex-region-population-level/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
+| 23 | [公开葡萄记录上的亲子与亲缘关系质控](examples/vitis/projects/23-family-parentage/README.md) | OPEN |
+| 24 | [葡萄的系谱与连锁不平衡重组图谱](examples/vitis/projects/24-recombination-maps/README.md) | OPEN |
+| 25 | [转座子注释方法、文库整理与自动化](examples/vitis/projects/25-te-annotation-methods/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 26 | [葡萄线粒体基因组、核内线粒体插入与异质](examples/vitis/projects/26-mitochondrial-genomes/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 27 | [基于模型的葡萄科参考基因组转座元件与串联重复序列演化分析](examples/vitis/projects/27-model-based-te-and-tandem-repeats/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 28 | [葡萄科公开高质量基因组的纳入标准与版本化面板](examples/vitis/projects/28-hq-genome-inclusion-panels/README.md) | OPEN |
+| 29 | [同一葡萄基因型再发布组装的一致性与流程噪声](examples/vitis/projects/29-assembly-republish-concordance/README.md) | OPEN |
+| 30 | [葡萄杂交砧木已知抗性位点的单倍型结构目录](examples/vitis/projects/30-rootstock-resistance-haplotypes/README.md) | PARTIAL_OVERLAP_REFRAME |
+| 31 | [葡萄全基因组短串联重复变异：突变谱、群体结构与等位特异效应](examples/vitis/projects/31-vitis-str-variation/README.md) | 新增 |
+| 32 | [葡萄属从头起源基因的产生与周转](examples/vitis/projects/32-vitis-de-novo-genes/README.md) | 新增 |
+| 33 | [葡萄细胞类型分辨的演化约束](examples/vitis/projects/33-vitis-celltype-constraint/README.md) | 新增 |
+| 34 | [葡萄重复基因的序列分辨拷贝数单倍型](examples/vitis/projects/34-vitis-paralog-resolved-cnv/README.md) | 新增 |
+| 35 | [葡萄基因组中的等位与异位基因转换](examples/vitis/projects/35-vitis-gene-conversion/README.md) | 新增 |
+| 36 | [葡萄序列背景依赖的突变谱与甲基化相关突变](examples/vitis/projects/36-vitis-mutation-spectra/README.md) | 新增 |
+| 37 | [基于蛋白质结构的葡萄编码变异约束](examples/vitis/projects/37-vitis-structural-constraint/README.md) | 新增 |
+| 38 | [葡萄科古三倍化来源基因的保留与驯化](examples/vitis/projects/38-vitaceae-paleologs/README.md) | 新增 |
+
 ## 配图
 
 各项目的配图分别置于对应的项目页面中，按项目汇总的完整配图见[配图页](figures/verified_20261224/README.zh.md)（[English](figures/verified_20261224/README.md)）。
@@ -22,13 +85,13 @@
 |---|---|---|
 | [framework/](framework/) | 六维方法（[GAP_FRAMEWORK.zh.md](framework/GAP_FRAMEWORK.zh.md)）、打分细则（[EVALUATION_RUBRIC.zh.md](framework/EVALUATION_RUBRIC.zh.md)）及迁移至其他物种的操作步骤（[SPECIES_TRANSFER_GUIDE.zh.md](framework/SPECIES_TRANSFER_GUIDE.zh.md)），提供中英文两版 | 新增 |
 | [templates/](templates/) | 预注册、证据日志、数据准备、集群作业、缺口审计与物种数据盘点表等空白模板 | `docs/`（前四个） |
-| [examples/vitis/](examples/vitis/) | 葡萄完整范例，包含数据集、分析步骤、30 个项目（17 个在办或门控 + 13 个已归档）、索引、排序、默认值、未收入清单、一致性核查及项目至六个维度的映射；可从 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 开始 | `data/`、`analyses/`、`projects/`、`docs/`、`CHECK.md` |
+| [examples/vitis/](examples/vitis/) | 葡萄完整范例，包含数据集、分析步骤、38 个项目（30 个已查重 + 8 个新增）、索引、排序、默认值、未收入清单、一致性核查及项目至六个维度的映射；可从 [examples/vitis/README.zh.md](examples/vitis/README.zh.md) 开始 | `data/`、`analyses/`、`projects/`、`docs/`、`CHECK.md` |
 
 旧页面正文中残留的纯文本路径（例如 `docs/RANKING.md` 或 `data/DOWNLOADS.md`）对应调整前的目录结构。在现行结构下，`data/`、`analyses/` 和 `projects/` 均已归入 `examples/vitis/`，`CHECK.md` 及原 `docs/` 中与葡萄相关的页面同样位于 `examples/vitis/`；四份通用模板（`docs/PREREGISTRATION.md`、`docs/EVIDENCE_LOG_TEMPLATE.md`、`docs/DATA_PREP.md`、`docs/HPC_JOBS.md`）现存放于 `templates/`。所有 Markdown 链接均已更新。
 
 ## 葡萄范例
 
-葡萄（*Vitis*）范例汇集了仅依托公开数据即可开展的基因组学研究方向。每个方向都是一份研究路线图与预注册方案，列出研究设计、公开数据清单和命令提纲。本仓库不提供可直接运行的分析脚本，也不包含一键式的 Snakemake/Nextflow 流程。[English](README.md)
+葡萄（*Vitis*）范例汇集了仅依托公开数据即可开展的基因组学研究方向。每个方向都是一份研究路线图与预注册方案，列出研究设计、公开数据清单和命令提纲。本仓库不提供可直接运行的分析脚本，也不包含一键式的 Snakemake/Nextflow 流程；cursor-project-kit 只提供预检门槛脚本。[English](README.md)
 
 本仓库作为以下三个工具与方法目录仓库的分析指南。这三个目录仓库负责介绍具体软件与流程，本仓库则说明选用的公开数据、执行的分析步骤以及各项目要回答的问题；具体工具的说明留在目录仓库中，此处仅作链接。
 
@@ -77,7 +140,7 @@
 | 16 | [图上分型的结构变异：有性起源继承的与克隆期新增的半合子 SV 分布与负担](examples/vitis/projects/16-graph-sv-load/) | 中 | 1 | 续做 |
 | 17 | [大倒位：组装发现、群体分型与重组抑制](examples/vitis/projects/17-large-inversions-in-populations/) | 中 | 1 | 续做 |
 | 18 | [Vitis 与 Muscadinia 着丝粒比较及 chr7 融合点核查](examples/vitis/projects/18-vitis-muscadinia-centromeres/) | 中 | 2 | 续做 |
-| 19 | [公开 RNA-seq 在 T2T 上重算：表达图谱、eQTL/sQTL 与等位特异表达](examples/vitis/projects/19-public-rnaseq-on-t2t/) | 中 | 3 | 新 |
+| 19 | [跨物种等位特异表达与顺式/反式调控分化](examples/vitis/projects/19-public-rnaseq-on-t2t/) | 中 | 3 | 新 |
 | 20 | [古葡萄种子：图参照比对与低覆盖填补](examples/vitis/projects/20-ancient-seeds-on-graph/) | 中 | 1 | 新 |
 | 21 | [公开 GWAS 荟萃、跨祖先基因组预测与 SV 标记](examples/vitis/projects/21-gwas-meta-and-cross-ancestry-prediction/) | 中 | 3 | 新 |
 | 22 | [性别决定区的群体层面演化（降级）](examples/vitis/projects/22-sex-region-population-level/) | 中 | 1 | 新 |
@@ -89,6 +152,14 @@
 | 28 | [葡萄科公开高质量基因组的纳入标准与版本化面板](examples/vitis/projects/28-hq-genome-inclusion-panels/) | 第 0 层，未打分 | 1 | 新 |
 | 29 | [同一葡萄基因型再发布组装的一致性与流程噪声](examples/vitis/projects/29-assembly-republish-concordance/) | 第 1 层，未打分 | 1 | 新 |
 | 30 | [葡萄杂交砧木已知抗性位点的单倍型结构目录](examples/vitis/projects/30-rootstock-resistance-haplotypes/) | 第 1 层，未打分 | 1 | 新 |
+| 31 | [葡萄全基因组短串联重复变异：突变谱、群体结构与等位特异效应](examples/vitis/projects/31-vitis-str-variation/) | 新方向，未打分 | 1 | 新 |
+| 32 | [葡萄属从头起源基因的产生与周转](examples/vitis/projects/32-vitis-de-novo-genes/) | 新方向，未打分 | 1 | 新 |
+| 33 | [葡萄细胞类型分辨的演化约束](examples/vitis/projects/33-vitis-celltype-constraint/) | 新方向，未打分 | 1 | 新 |
+| 34 | [葡萄重复基因的序列分辨拷贝数单倍型](examples/vitis/projects/34-vitis-paralog-resolved-cnv/) | 新方向，未打分 | 1 | 新 |
+| 35 | [葡萄基因组中的等位与异位基因转换](examples/vitis/projects/35-vitis-gene-conversion/) | 新方向，未打分 | 1 | 新 |
+| 36 | [葡萄序列背景依赖的突变谱与甲基化相关突变](examples/vitis/projects/36-vitis-mutation-spectra/) | 新方向，未打分 | 1 | 新 |
+| 37 | [基于蛋白质结构的葡萄编码变异约束](examples/vitis/projects/37-vitis-structural-constraint/) | 新方向，未打分 | 1 | 新 |
+| 38 | [葡萄科古三倍化来源基因的保留与驯化](examples/vitis/projects/38-vitaceae-paleologs/) | 新方向，未打分 | 1 | 新 |
 
 ## 范围
 

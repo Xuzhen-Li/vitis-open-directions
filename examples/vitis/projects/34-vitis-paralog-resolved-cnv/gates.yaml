@@ -1,0 +1,41 @@
+# Go/No-Go gates for 34-vitis-paralog-resolved-cnv
+# Thresholds marked proposed_default_lock_before_run are starting values.
+# Confirm or change them before any pilot result is seen, then set lock_status to locked.
+project_id: "34-vitis-paralog-resolved-cnv"
+schema_version: "2.0"
+lock_status: "draft"
+random_seed: 20261228
+pilot_chromosome: "chr19"
+primary_fdr_q: 0.05
+fdr_method: "Benjamini-Hochberg"
+preflight:
+  require_reference_sha256: true
+  require_exact_chromosome_names: true
+  require_locked_preregistration: true
+  max_sample_drop_rate: 0.15
+gates:
+  - id: "G1"
+    metric: "holdout_max_kinship"
+    operator: "<="
+    threshold: 0.0883
+    basis: "review_specified"
+    on_fail: "STOP"
+  - id: "G2"
+    metric: "array_copy_number_r2"
+    operator: ">="
+    threshold: 0.85
+    basis: "review_specified"
+    on_fail: "DROP_ARRAY"
+  - id: "G3"
+    metric: "intact_vs_pseudogene_accuracy"
+    operator: ">="
+    threshold: 0.8
+    basis: "review_specified"
+    on_fail: "DROP_ARRAY"
+  - id: "G4"
+    metric: "admitted_array_fraction"
+    operator: ">="
+    threshold: 0.3
+    basis: "proposed_default_lock_before_run"
+    on_fail: "FALLBACK_LONG_READ_DIRECT"
+pass_token: "results/00_preflight/GATE_PASSED.json"

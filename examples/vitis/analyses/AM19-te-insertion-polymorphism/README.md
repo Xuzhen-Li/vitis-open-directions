@@ -13,7 +13,7 @@ Each tool is listed once, at its latest release on 2026-11-14 (UTC+8): Bioconda 
 
 ## Steps
 
-Use a curated Vitis TE library (built in vitis-te, not here). Call insertion presence/absence among haplotype assemblies from assembly alignments, then genotype the insertions in short-read panels through a graph.
+Use a curated Vitis TE library (built in TE-Lib, not here). Call insertion presence/absence among haplotype assemblies from assembly alignments, then genotype the insertions in short-read panels through a graph.
 
 ## Command sketch
 
@@ -32,9 +32,13 @@ TE insertion VCF across haplotypes and samples
 ## Catalogue entries
 
 - [vitis-pangenome §4b SVs and TE insertions](https://github.com/Xuzhen-Li/vitis-pangenome#section-4)
-- [vitis-te (TE library)](https://github.com/Xuzhen-Li/vitis-te)
+- [TE-Lib (formerly vitis-te)](https://github.com/Xuzhen-Li/TE-Lib)
 
 ## Used by projects
 
 - [14. TE insertion polymorphisms in cultivated grape from graph genotyping](../../projects/14-te-insertion-polymorphisms-cultivated/)
 - [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)
+
+## 2026-12-28 update
+
+GraffiTE v1.1 `--epigenomes` needs submitted BAMs with `MM`/`ML` tags; FASTQ samples are dropped from the methylation result.

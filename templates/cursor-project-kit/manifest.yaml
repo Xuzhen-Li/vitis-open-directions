@@ -1,0 +1,52 @@
+project_id: "PROJECT_ID"
+schema_version: "2.0"
+reference_lock:
+  accession: "GCF_030704535.1"
+  name: "PN_T2T"
+  chromosome_names: "chr01-chr19"
+  chromosome_map: "config/chr_name_map.tsv"
+  sha256_fasta: "LOCK_BEFORE_RUN"
+assembly_policy:
+  source: "project 28 rule D"
+  exclude_unphased_polyploids: true
+  separate_hybrid_assemblies: true
+  karyotype:
+    Euvitis: "2n=38, x=19"
+    Muscadinia: "2n=40, x=20, diploid"
+  blacklist:
+    - id: "GCA_965260645"
+      reason: "labelled Thermoanaerobacter sp. NA1 in ENA"
+    - id: "PRJNA847341"
+      reason: "ENA lists WGS but the title says amplicon sequencing"
+datasets:
+  - accession: "PRJNA393611"
+    type: "raw_wgs"
+    url: "https://www.ebi.ac.uk/ena/browser/view/PRJNA393611"
+    note: "example entry"
+population_policy:
+  panels:
+    panel_dedup_clone:
+      rule: "KING kinship < 0.354; keep one sample per clone group by highest mean depth, then lowest missingness"
+    panel_unrelated_2nd:
+      rule: "KING kinship < 0.0884; greedy maximum independent set"
+      primary_for: ["sfs", "rare_variants", "load", "selection_scans", "recombination"]
+    panel_single_callset:
+      rule: "one joint call from raw FASTQ/BAM with an all-sites VCF and a callable mask"
+  precalled_vcf:
+    PRJEB123002:
+      filter: "MAF >= 0.05"
+      reuse: "429 of 547 accessions reuse Dong 2023 reads"
+      policy: "forbidden_to_merge_with_recalled_wgs"
+      allowed_use: "separate external replication of common variants only, after the DS11 decision"
+  merge_runs_by: "BioSample"
+  cross_project_dedup: "project 08 identity table"
+  comparison_normalisation: "hypergeometric projection or equal-size, equal-coverage sampling"
+  uncertainty: "1-5 Mb block jackknife"
+  individual_model_covariates: ["GRM_or_10_PCs", "study_id", "mean_depth", "missing_rate"]
+software:
+  - name: "TOOL"
+    url: "URL"
+    version: "LOCK_BEFORE_RUN"
+steps:
+  - id: "01_example"
+    task: "describe the step"

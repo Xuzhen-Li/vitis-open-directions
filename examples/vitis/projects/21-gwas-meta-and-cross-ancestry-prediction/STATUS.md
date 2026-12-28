@@ -65,3 +65,13 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 6 (phenotype, function and cross-species comparison). Proposed on 2026-11-21: downgraded: start only after the inventory of public phenotypes and summary statistics passes [to confirm]. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Grapevine genomic prediction is crowded: Wang 2026 (Plant Genome, [doi:10.1002/tpg2.70335](https://doi.org/10.1002/tpg2.70335)), Gan 2025 (Hortic Res, [doi:10.1093/hr/uhaf128](https://doi.org/10.1093/hr/uhaf128)), Francisco 2026 (bioRxiv, [doi:10.64898/2026.07.11.737951](https://doi.org/10.64898/2026.07.11.737951)) and [VitisGP arXiv:2610.40668](https://arxiv.org/abs/2610.40668) (1,197 cultivars, 26 phenotype tasks). GWAS work includes de Oliveira 2026 (PLoS One, [doi:10.1371/journal.pone.0343491](https://doi.org/10.1371/journal.pone.0343491)) and Khan 2026 (bioRxiv, [doi:10.64898/2026.08.16.745120](https://doi.org/10.64898/2026.08.16.745120)).
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. No new run is planned.
+
+The older plan below is kept as a record.

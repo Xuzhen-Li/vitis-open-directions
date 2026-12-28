@@ -4,6 +4,21 @@
 
 Not scored (see [RANKING.md](../../RANKING.md); opened 2026-12-16, after the frozen scores) · Layer: Tier 1 priority line · Origin: new · Status: plan, 2026-12-16 · Progress: [STATUS.md](STATUS.md)
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No concordance audit of repeatedly published assemblies of the same grapevine genotype was found.
+
+**Updated plan:** Join [project 05](../05-gene-pav-across-pangenomes/README.md) as its noise-floor section and use HMM-Flagger to separate assembly errors from real differences.
+
+**Required changes and references:**
+
+- Enter the joint hierarchical variance decomposition of [project 05](../05-gene-pav-across-pangenomes/README.md).
+- Starter: [gene-structure-annotation/pipeline/structure_qa/qa08_te_overlap.py](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/structure_qa/qa08_te_overlap.py); plot template: [paper-viz/figures/schematic/assembly-compare](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/schematic/assembly-compare).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

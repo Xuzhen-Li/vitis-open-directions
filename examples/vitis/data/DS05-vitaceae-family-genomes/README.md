@@ -15,7 +15,7 @@ Sizes are sums of `fastq_bytes` from the ENA portal API or file sizes from the Z
 
 ## Licence and reuse
 
-Zenodo CC BY 4.0; figshare licence [待确认]; INSDC no restrictions.
+Zenodo CC BY 4.0; figshare CC BY 4.0 (DataCite, checked 2026-12-28); INSDC no restrictions.
 
 ## Download (sketch)
 
@@ -44,3 +44,7 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 - [03. Endogenous florendovirus insertions across grape haplotypes](../../projects/03-endogenous-florendoviruses/)
 - [18. Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](../../projects/18-vitis-muscadinia-centromeres/)
 - [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)
+
+## 2026-12-28 update
+
+GCA_965260645 (V046) in PRJEB88780 is labelled Thermoanaerobacter sp. NA1 in ENA and is excluded until checked. Keep polyploid lineages separate from diploid assemblies.

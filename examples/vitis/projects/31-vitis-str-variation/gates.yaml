@@ -1,0 +1,47 @@
+# Go/No-Go gates for 31-vitis-str-variation
+# Thresholds marked proposed_default_lock_before_run are starting values.
+# Confirm or change them before any pilot result is seen, then set lock_status to locked.
+project_id: "31-vitis-str-variation"
+schema_version: "2.0"
+lock_status: "draft"
+random_seed: 20261228
+pilot_chromosome: "chr19"
+primary_fdr_q: 0.05
+fdr_method: "Benjamini-Hochberg"
+preflight:
+  require_reference_sha256: true
+  require_exact_chromosome_names: true
+  require_locked_preregistration: true
+  max_sample_drop_rate: 0.15
+gates:
+  - id: "G1"
+    metric: "paired_calibration_samples"
+    operator: ">="
+    threshold: 72
+    basis: "review_specified"
+    on_fail: "STOP"
+  - id: "G2"
+    metric: "stratum_genotype_concordance"
+    operator: ">="
+    threshold: 0.9
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DROP_STRATUM"
+  - id: "G3"
+    metric: "stratum_allele_length_r2"
+    operator: ">="
+    threshold: 0.9
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DROP_STRATUM"
+  - id: "G4"
+    metric: "admitted_locus_fraction"
+    operator: ">="
+    threshold: 0.5
+    basis: "proposed_default_lock_before_run"
+    on_fail: "FALLBACK_LONG_READ_ONLY"
+  - id: "G5"
+    metric: "clonal_longread_samples"
+    operator: ">="
+    threshold: 10
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DROP_CLONAL_ARM"
+pass_token: "results/00_preflight/GATE_PASSED.json"

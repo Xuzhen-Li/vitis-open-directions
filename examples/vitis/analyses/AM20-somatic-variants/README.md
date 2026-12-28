@@ -38,3 +38,7 @@ per-clone somatic call sets, LOH table, masked-region and callable-bp tables, se
 ## Used by projects
 
 - [13. Somatic mutation spectra across grape cultivars, with rates where clone dates are known](../../projects/13-somatic-mutation-spectra-across-cultivars/)
+
+## 2026-12-28 update
+
+Control L1/L2 chimerism by analysing one tissue and platform at a time, and use a plant 5-mer plus methylation background for dN/dS.

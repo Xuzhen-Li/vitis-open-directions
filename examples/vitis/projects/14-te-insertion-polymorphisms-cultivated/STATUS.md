@@ -6,7 +6,7 @@
 
 ## Where it stands
 
-A full design and a locked preregistration existed for an assembly-based version of this project. No main-set output was ever produced. The line stopped while fixing the annotation step and the rules for clones. Parts of the idea overlap with the TE catalogue repository (vitis-te); the default split is in docs/DEFAULTS.md [to confirm whether to merge].
+A full design and a locked preregistration existed for an assembly-based version of this project. No main-set output was ever produced. The line stopped while fixing the annotation step and the rules for clones. Parts of the idea overlap with the TE catalogue repository (TE-Lib); the default split is in docs/DEFAULTS.md [to confirm whether to merge].
 
 ## Design settled earlier (reference only; write a new preregistration before running)
 
@@ -26,7 +26,7 @@ A full design and a locked preregistration existed for an assembly-based version
 
 ## Next steps
 
-1. Use the default split in docs/DEFAULTS.md: build the insertion library here; reuse vitis-te documents and scripts after reading them [to confirm].
+1. Use the default split in docs/DEFAULTS.md: build the insertion library here; reuse TE-Lib documents and scripts after reading them [to confirm].
 2. AM01, AM05; build a manifest with sequence checksums and check them before the first run.
 3. Test the EDTA fix on synthetic sequence only; then run the pilot on two assemblies to set parameters.
 4. Run controls before the main set; use AM19 and AM07 for graph genotyping of insertions.
@@ -80,9 +80,28 @@ A full design and a locked preregistration existed for an assembly-based version
 Added as appended lines; the text above is unchanged.
 
 - The DS02 row in Public inputs abbreviates the accession list. Use the exact list in [data/DOWNLOADS.md](../../data/DOWNLOADS.md) and do not expand it as a range; PRJNA1130635 was not found there.
-- Split with the vitis-te catalogue: by default this project builds its own insertion library from public assemblies and does not wait for a file from vitis-te, because the catalogue has no standalone TE library FASTA at the recorded commit (data/DOWNLOADS.md). The methods survey of TE annotation is [project 25](../25-te-annotation-methods/STATUS.md). The default is in [docs/DEFAULTS.md](../../DEFAULTS.md); merging the two projects is still the maintainer decision [to confirm].
+- Split with the TE-Lib catalogue: by default this project builds its own insertion library from public assemblies and does not wait for a file from TE-Lib, because the catalogue has no standalone TE library FASTA at the recorded commit (data/DOWNLOADS.md). The methods survey of TE annotation is [project 25](../25-te-annotation-methods/STATUS.md). The default is in [docs/DEFAULTS.md](../../DEFAULTS.md); merging the two projects is still the maintainer decision [to confirm].
 - LTR age: state the unit of r. If r is per site per year, T = d / 2r is already in years and no generation time is needed. A generation time is needed only if r is per site per generation. For a perennial that is often propagated by cuttings, generation time needs its own definition. Prefer a published per-year rate range [to confirm the source].
 
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 3 (variation and mobile elements). Proposed on 2026-11-21: keep. Split from project 25: project 14 is the analysis and builds its own insertion library; project 25 is the methods survey. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Ma 2026 (Nat Commun, [doi:10.1038/s41467-026-70026-w](https://doi.org/10.1038/s41467-026-70026-w)) studied graph-based TE variation in V. amurensis; Pierre 2026 (G3, [doi:10.1093/g3journal/jkag168](https://doi.org/10.1093/g3journal/jkag168)) compared TE content among cultivars; Ren 2025 (New Phytol, [doi:10.1111/nph.70264](https://doi.org/10.1111/nph.70264)) studied TE polymorphism in Tetrastigma. Cochetel 2025 (Genome Biol, [doi:10.1186/s13059-025-03858-2](https://doi.org/10.1186/s13059-025-03858-2)) quantified allele-specific methylation on a parent–offspring sequence graph of Cabernet Sauvignon, but not at TE insertions.
+
+**Updated plan:** Reframe as allele-specific epigenetic consequences of TE insertions and graph complexity. Genotype and map methylation together with [GraffiTE](https://github.com/cgroza/GraffiTE) v1.1 (Goubert 2026 (bioRxiv, [doi:10.64898/2026.11.06.764993](https://doi.org/10.64898/2026.11.06.764993))), following Zhuo 2026 (Genome Res, [doi:10.1101/gr.281571.125](https://doi.org/10.1101/gr.281571.125)), Guo 2026 (Nat Commun, [doi:10.1038/s41467-026-79325-8](https://doi.org/10.1038/s41467-026-79325-8)) and Zhu 2026 (bioRxiv, [doi:10.64898/2026.07.24.740502](https://doi.org/10.64898/2026.07.24.740502)); graph complexity follows Haleem 2026 (bioRxiv, [doi:10.64898/2026.11.26.769393](https://doi.org/10.64898/2026.11.26.769393)). The unit is the TE insertion site, comparing inserted and empty alleles.
+
+**Required changes and references:**
+
+- Check the submitted BAMs of [PRJEB106155](https://www.ebi.ac.uk/ena/browser/view/PRJEB106155) (25 runs) and [PRJEB100755](https://www.ebi.ac.uk/ena/browser/view/PRJEB100755) (15 runs) for `MM`/`ML` tags before starting [to confirm]. ENA-generated FASTQ cannot be used; GraffiTE drops FASTQ samples from the methylation result. If tags are absent, stop the allele-specific methylation arm or switch to bisulfite data.
+- Confirm whether plant CHG/CHH methylation is covered beyond the default CpG setting.
+- Use the empty-site homologous flank within each heterozygote as the paired control, in a mixed model over distance bins (0–2 kb versus 5–10 kb).
+- Reference: [TE-Lib/book/chapters/08-insertion-polymorphisms-tips.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/book/chapters/08-insertion-polymorphisms-tips.md), [TE-Lib/book/chapters/09-phenotype-and-domestication.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/book/chapters/09-phenotype-and-domestication.md), [vitis-pangenome/docs/DUAL_GRAPH.md](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/docs/DUAL_GRAPH.md); starter: [vitis-pangenome/pipeline/12_minigraph_cactus.sh](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/12_minigraph_cactus.sh); plot template: [paper-viz/figures/genome/pangenome-bubbles](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/pangenome-bubbles).
+
+**Target journals for the updated plan:** Genome Biology; New Phytologist; Horticulture Research (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

@@ -36,3 +36,7 @@ Held-out performance tables; per-variant predicted effects
 
 - [11. Sequence-to-expression models and plant foundation models evaluated on grape](../../projects/11-sequence-to-function-models/)
 - [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)
+
+## 2026-12-28 update
+
+Check training-set overlap with grapevine before scoring. PlantCAD2-Large needs roughly 15–51 GB of GPU memory.

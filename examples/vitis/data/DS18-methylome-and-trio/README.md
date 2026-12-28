@@ -40,4 +40,8 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 ## Used by projects
 
 - [16. Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](../../projects/16-graph-sv-load/)
-- [19. Public RNA-seq on PN_T2T: expression atlas, eQTL/sQTL and allele-specific expression](../../projects/19-public-rnaseq-on-t2t/)
+- [19. Cross-species allele-specific expression and cis/trans regulatory divergence](../../projects/19-public-rnaseq-on-t2t/)
+
+## 2026-12-28 update
+
+Additional bisulfite data for project 36: [PRJNA1244791](https://www.ebi.ac.uk/ena/browser/view/PRJNA1244791), [PRJNA1174706](https://www.ebi.ac.uk/ena/browser/view/PRJNA1174706), [PRJNA1178252](https://www.ebi.ac.uk/ena/browser/view/PRJNA1178252), [PRJNA316109](https://www.ebi.ac.uk/ena/browser/view/PRJNA316109), [PRJNA322330](https://www.ebi.ac.uk/ena/browser/view/PRJNA322330).

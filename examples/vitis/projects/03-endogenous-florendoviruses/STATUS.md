@@ -61,3 +61,21 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 3 (variation and mobile elements). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 locus-level florendovirus study in grapevine was found. Related work in other plants: Vicient 2026 (Front Plant Sci, [doi:10.3389/fpls.2026.1886618](https://doi.org/10.3389/fpls.2026.1886618)) (15 Prunus species), Vassilieff 2026 (PLoS Pathog, [doi:10.1371/journal.ppat.1014340](https://doi.org/10.1371/journal.ppat.1014340)) and Zitouna 2026 (Front Plant Sci, [doi:10.3389/fpls.2026.1702837](https://doi.org/10.3389/fpls.2026.1702837)).
+
+**Updated plan:** Upgrade to locus-level birth, death and silencing of endogenous caulimovirid elements. Number each insertion site by synteny on the [project 28](../28-hq-genome-inclusion-panels/README.md) panels, test whether sharing departs from the species tree, then examine methylation and small RNA at the sites ([PRJNA1244791](https://www.ebi.ac.uk/ena/browser/view/PRJNA1244791), [PRJNA256276](https://www.ebi.ac.uk/ena/browser/view/PRJNA256276)).
+
+**Required changes and references:**
+
+- Test departures from the species tree against a coalescent ILS null model or a four-taxon test.
+- Call a true absence only when syntenic anchors on both sides are present; otherwise record NA.
+- Reference: [TE-Lib/docs/types/pararetrovirus_florendovirus.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/docs/types/pararetrovirus_florendovirus.md), [TE-Lib/book/chapters/05-host-silencing-and-epigenetics.md](https://github.com/Xuzhen-Li/TE-Lib/blob/main/book/chapters/05-host-silencing-and-epigenetics.md); plot templates: [paper-viz/figures/phylogeny/tree-heatmap](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/phylogeny/tree-heatmap), [paper-viz/figures/genome/pav-heatmap](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/pav-heatmap).
+
+**Target journals for the updated plan:** Genome Biology; New Phytologist; Mobile DNA (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

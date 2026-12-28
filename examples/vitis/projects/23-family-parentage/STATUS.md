@@ -83,3 +83,19 @@ The private panel from the earlier design is not listed here.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 1 (data and resources). Proposed on 2026-11-21: keep, right after project 08, with which it shares the de-duplicated sample pool and SNP set. Correction, 2026-12-15: the README exists. There is still no F/N/E score; whether to add one is [to confirm]. Read it together with [METHOD_LINES.md](../../METHOD_LINES.md). This is a proposal, not a decision: nothing in RANKING.md changes and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 systematic parentage check of public grapevine whole-genome records was found. Background is the Pinot Noir pedigree in Xiao 2025 (Nat Commun, [doi:10.1038/s41467-025-56817-7](https://doi.org/10.1038/s41467-025-56817-7)).
+
+**Updated plan:** Run with [project 08](../08-harmonised-sample-panel/README.md) and [project 24](../24-recombination-maps/README.md) as one pedigree–recombination package. Verified families supply the pedigree recombination map used to cross-validate LD maps in [project 24](../24-recombination-maps/README.md) and [project 35](../35-vitis-gene-conversion/README.md).
+
+**Required changes and references:**
+
+- Use the three population panels from [project 08](../08-harmonised-sample-panel/README.md): `panel_dedup_clone` (KING kinship < 0.354), `panel_unrelated_2nd` (KING kinship < 0.0884, the primary panel for SFS, selection and recombination work) and `panel_single_callset` (variants re-called from raw reads with one pipeline). Never merge the pre-called [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) set (filtered at MAF >= 0.05; 429 of its 547 accessions reuse Dong 2023 reads) with re-called WGS for SFS, rare-variant, load, STR or CNV analyses.
+- Record first-degree relatives (KING kinship 0.177–0.354) rather than discarding them as duplicates; they are the pedigree input.
+- Notes: [vitis-popgen/docs/ideas/02_ibd_cohort.md](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/docs/ideas/02_ibd_cohort.md); plot template: [paper-viz/figures/network/network](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/network/network).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

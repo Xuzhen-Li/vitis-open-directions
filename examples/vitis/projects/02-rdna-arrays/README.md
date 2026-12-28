@@ -11,6 +11,22 @@
 
 Rank 2 of 22 (score F 3 + N 2 + E 3 = 8; see docs/RANKING.md) · Tier: Quick (E = 3, effort range ending at 6 weeks or less) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No 2025–2026 genome-scale study of grapevine 45S or 5S rDNA arrays was found.
+
+**Updated plan:** The earlier block was missing paired long reads. [PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789) (72 PacBio samples) and [PRJNA1219332](https://www.ebi.ac.uk/ena/browser/view/PRJNA1219332) (26 PacBio samples) now cover that gap. Follow the rDNA unit reconstruction of Vitales 2026 (Plant J, [doi:10.1111/tpj.71174](https://doi.org/10.1111/tpj.71174)), with [TideCluster](https://github.com/kavonrtep/TideCluster) (Novák 2026 (bioRxiv, [doi:10.64898/2026.11.06.764801](https://doi.org/10.64898/2026.11.06.764801))) and [ModDotPlot](https://github.com/marbl/ModDotPlot). Narrow the question to whether clonal propagation slows concerted evolution of rDNA, and fold it into the repeat-DNA study with [project 18](../18-vitis-muscadinia-centromeres/README.md) and [project 01](../01-telomere-and-interstitial-telomeric-repeats/README.md).
+
+**Required changes and references:**
+
+- Handle rDNA satellites separately in any HMM-Flagger mask so that real arrays are not labelled collapsed.
+- Normalise array copy estimates by coverage and platform.
+- Background: [genomics-theory-book/theories/concerted-evolution](https://github.com/Xuzhen-Li/genomics-theory-book/tree/main/theories/concerted-evolution); plot template: [paper-viz/figures/genome/genome-dotplot](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/genome-dotplot).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

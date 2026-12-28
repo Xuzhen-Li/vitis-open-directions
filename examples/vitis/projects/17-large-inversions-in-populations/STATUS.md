@@ -81,3 +81,22 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 3 (variation and mobile elements). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** The preprint of Wang 2026 (Nat Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)) counts SVs including inversions with SyRI across 24 Vitis species; Khan 2026 (Sci Data, [doi:10.1038/s41597-026-06910-3](https://doi.org/10.1038/s41597-026-06910-3)) reports Mb-scale inversions in Cabernet Sauvignon; the title of [PRJNA1524368](https://www.ebi.ac.uk/ena/browser/view/PRJNA1524368) concerns a 2.29 Mb inversion supergene.
+
+**Updated plan:** Shift from an inversion catalogue to population frequency, age and maintenance. Graph-based inversion detection follows Romain 2026 (NAR Genom Bioinform, [doi:10.1093/nargab/lqag125](https://doi.org/10.1093/nargab/lqag125)); recombination suppression is tested with long haplotype blocks on the ARG from [project 10](../10-arg-domestication-timing/README.md) (Ignatieva 2025 (MBE, [doi:10.1093/molbev/msaf190](https://doi.org/10.1093/molbev/msaf190))).
+
+**Required changes and references:**
+
+- Use the three population panels from [project 08](../08-harmonised-sample-panel/README.md): `panel_dedup_clone` (KING kinship < 0.354), `panel_unrelated_2nd` (KING kinship < 0.0884, the primary panel for SFS, selection and recombination work) and `panel_single_callset` (variants re-called from raw reads with one pipeline). Never merge the pre-called [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) set (filtered at MAF >= 0.05; 429 of its 547 accessions reuse Dong 2023 reads) with re-called WGS for SFS, rare-variant, load, STR or CNV analyses.
+- Each inversion counts as one independent locus and is compared with matched non-inverted regions on the same chromosome arm with the same background recombination rate.
+- ARG-derived suppression candidates need long-read breakpoint validation.
+- Starter: [vitis-pangenome/pipeline/10_syri_pan_sv_merge.py](https://github.com/Xuzhen-Li/vitis-pangenome/blob/main/pipeline/10_syri_pan_sv_merge.py); [vitis-popgen/scripts/07_diversity_windows.py](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/scripts/07_diversity_windows.py) is a toy script. Plot templates: [paper-viz/figures/genome/ld-triangle](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/ld-triangle), [paper-viz/figures/genome/genome-dotplot](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/genome/genome-dotplot).
+
+**Target journals for the updated plan:** Molecular Biology and Evolution; Genome Biology; New Phytologist (confirm the current ranking before submission).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

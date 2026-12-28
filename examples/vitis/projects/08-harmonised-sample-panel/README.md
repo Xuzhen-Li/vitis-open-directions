@@ -4,6 +4,26 @@
 
 Rank 8 of 22 (score F 3 + N 2 + E 2 = 7; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `OPEN`
+
+**Overlap (2025–2026):** No cross-project identity table for public grapevine resequencing was found. New input: 547 accessions from de Miguel 2026 (Data Brief, [doi:10.1016/j.dib.2026.113429](https://doi.org/10.1016/j.dib.2026.113429)) ([PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002), [PRJEB123033](https://www.ebi.ac.uk/ena/browser/view/PRJEB123033)).
+
+**Updated plan:** Remains the population base for every project. Add alignment-free k-mer identity checks with [KCFtools](https://github.com/sivasubramanics/kcftools) (Selvanayagam 2025 (bioRxiv, [doi:10.1101/2025.11.01.685998](https://doi.org/10.1101/2025.11.01.685998)); see also Backhaus 2026 (Nat Genet, [doi:10.1038/s41588-026-02568-0](https://doi.org/10.1038/s41588-026-02568-0))).
+
+**Required changes and references:**
+
+- Use the three population panels from [project 08](../08-harmonised-sample-panel/README.md): `panel_dedup_clone` (KING kinship < 0.354), `panel_unrelated_2nd` (KING kinship < 0.0884, the primary panel for SFS, selection and recombination work) and `panel_single_callset` (variants re-called from raw reads with one pipeline). Never merge the pre-called [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) set (filtered at MAF >= 0.05; 429 of its 547 accessions reuse Dong 2023 reads) with re-called WGS for SFS, rare-variant, load, STR or CNV analyses.
+- `panel_dedup_clone`: merge runs per BioSample first ([PRJEB95058](https://www.ebi.ac.uk/ena/browser/view/PRJEB95058) has 205 samples in 206 runs), then keep one sample per clone group by highest mean depth and then lowest missingness.
+- `panel_unrelated_2nd`: greedy maximum independent set removing all pairs with KING kinship >= 0.0884.
+- `panel_single_callset`: one joint call from raw FASTQ/BAM, with an all-sites VCF and a callable-site mask. [PRJEB123002](https://www.ebi.ac.uk/ena/browser/view/PRJEB123002) may serve only as a separate external replication cohort for common variants, and only after the maintainer decides whether the DS11 block covers its 429 reused Dong 2023 accessions [to confirm].
+- Remove cross-project duplicates before combining cohorts; do not add accession sample counts together.
+- Between-population comparisons use hypergeometric projection or equal-size, equal-coverage sampling, with 1–5 Mb block jackknife confidence intervals. Individual-level models include a GRM or at least 10 genetic PCs plus `study_id`, `mean_depth` and `missing_rate`.
+- Use real KING for production. [vitis-popgen/scripts/01b_clone_dedup.py](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/scripts/01b_clone_dedup.py) is a toy script and [vitis-popgen/scripts/01c_run_king.sh](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/scripts/01c_run_king.sh) is a documentation script; follow the decisions in [vitis-popgen/docs/WORKFLOW.md](https://github.com/Xuzhen-Li/vitis-popgen/blob/main/docs/WORKFLOW.md). Plot template: [paper-viz/figures/population-genetics/roh-ibd](https://github.com/Xuzhen-Li/paper-viz/tree/main/figures/population-genetics/roh-ibd).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.
+
 ## Figures
 
 Illustrations from published open-access papers and public photograph collections, shown here for background. They are not results of this project. Sources and licences are given under each figure; all figures are also listed on the [figure gallery](../../../../figures/verified_20261224/README.md).

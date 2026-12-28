@@ -87,3 +87,13 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 2 (genome structure and organelles). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Petersen 2026 (bioRxiv, [doi:10.64898/2026.08.03.742548](https://doi.org/10.64898/2026.08.03.742548)) finds that TPS expression rather than copy number explains aroma differences; Lin 2026 (J Exp Bot, [doi:10.1093/jxb/erag448](https://doi.org/10.1093/jxb/erag448)) resolves haplotype-specific TPS expression in Riesling.
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. STS and TPS arrays serve as example loci in [project 34](../34-vitis-paralog-resolved-cnv/README.md) and [project 35](../35-vitis-gene-conversion/README.md).
+
+The older plan below is kept as a record.

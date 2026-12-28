@@ -54,3 +54,7 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 - [17. Large inversions: discovery in assemblies, population genotyping and suppressed recombination](../../projects/17-large-inversions-in-populations/)
 - [18. Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](../../projects/18-vitis-muscadinia-centromeres/)
 - [27. Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](../../projects/27-model-based-te-and-tandem-repeats/)
+
+## 2026-12-28 update
+
+[PRJNA1021789](https://www.ebi.ac.uk/ena/browser/view/PRJNA1021789) has 117 samples, 72 of which have both PacBio and Illumina WGS. Projects 31 and 34 use these pairs for calibration.

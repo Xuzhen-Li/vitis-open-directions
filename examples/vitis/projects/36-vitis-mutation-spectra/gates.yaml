@@ -1,0 +1,41 @@
+# Go/No-Go gates for 36-vitis-mutation-spectra
+# Thresholds marked proposed_default_lock_before_run are starting values.
+# Confirm or change them before any pilot result is seen, then set lock_status to locked.
+project_id: "36-vitis-mutation-spectra"
+schema_version: "2.0"
+lock_status: "draft"
+random_seed: 20261228
+pilot_chromosome: "chr19"
+primary_fdr_q: 0.05
+fdr_method: "Benjamini-Hochberg"
+preflight:
+  require_reference_sha256: true
+  require_exact_chromosome_names: true
+  require_locked_preregistration: true
+  max_sample_drop_rate: 0.15
+gates:
+  - id: "G1"
+    metric: "dac1_vs_dac23_cosine_similarity"
+    operator: ">="
+    threshold: 0.98
+    basis: "proposed_default_lock_before_run"
+    on_fail: "SWITCH_TO_DAC_2_5"
+  - id: "G2"
+    metric: "fraction_5mer_contexts_expected_ge_5"
+    operator: ">="
+    threshold: 0.95
+    basis: "review_specified"
+    on_fail: "FALLBACK_3MER"
+  - id: "G3"
+    metric: "wgbs_conversion_rate"
+    operator: ">="
+    threshold: 0.99
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DROP_SAMPLE"
+  - id: "G4"
+    metric: "neutral_de_novo_calibration_mutations"
+    operator: ">="
+    threshold: 500
+    basis: "proposed_default_lock_before_run"
+    on_fail: "DROP_GENIC_CLAIM"
+pass_token: "results/00_preflight/GATE_PASSED.json"

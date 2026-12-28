@@ -63,3 +63,13 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 6 (phenotype, function and cross-species comparison). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `PARTIAL_OVERLAP_REFRAME`
+
+**Overlap (2025–2026):** Wang 2026 (PNAS, [doi:10.1073/pnas.2607754123](https://doi.org/10.1073/pnas.2607754123)) analysed parallel adaptation across 48 Vitis species; Zhang 2026 (Research Square, [doi:10.21203/rs.3.rs-9253804/v1](https://doi.org/10.21203/rs.3.rs-9253804/v1)) studied de novo domestication of V. amurensis; Song 2026 (Research Square, [doi:10.21203/rs.3.rs-10505264/v1](https://doi.org/10.21203/rs.3.rs-10505264/v1)) compared selection trajectories across continents and reports selection concentrated in upstream regulatory networks of the North American lineage.
+
+**Updated plan:** Leave archived. The paleopolyploid-gene part of the cross-crop comparison is taken up by [project 38](../38-vitaceae-paleologs/README.md).
+
+Before running, lock quantitative gates with the [cursor-project-kit](../../../../templates/cursor-project-kit/README.md). Where the older text below conflicts with this section, this section applies.

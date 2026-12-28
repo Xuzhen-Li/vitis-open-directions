@@ -63,3 +63,13 @@ Added as appended lines; the text above is unchanged.
 ## Note, 2026-11-21 (UTC+8): place in the six-dimension map
 
 Dimension 6 (phenotype, function and cross-species comparison). Proposed on 2026-11-21: keep. This is a proposal, not a decision: the score in RANKING.md is unchanged and the folder stays as it is. The full direction map is in [examples/vitis/README.md](../../README.md).
+
+## 2026-12-28 Overhaul & Overlap Audit
+
+**Audit class:** `SCOOPED_OR_CROWDED` · **Crowded / Pivot recommended**
+
+**Overlap (2025–2026):** Grapevine virome mining is crowded. Daghino 2026 (Virus research, [doi:10.1016/j.virusres.2026.199780](https://doi.org/10.1016/j.virusres.2026.199780)) reanalysed downy-mildew lesion metatranscriptomes and found new viruses; Debat 2025 (Virology, [doi:10.1016/j.virol.2025.110604](https://doi.org/10.1016/j.virol.2025.110604)) studied the xylem fungal virome.
+
+**Updated plan:** Crowded / Pivot recommended. Leave archived. No new run is planned.
+
+The older plan below is kept as a record.

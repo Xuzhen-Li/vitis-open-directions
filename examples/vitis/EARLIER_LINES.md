@@ -12,7 +12,7 @@ Several projects here continue earlier attempts that ran with other data or tool
 | Clone and relatedness table for an assembly panel; population structure side line | [project 08](projects/08-harmonised-sample-panel/STATUS.md) | Formal run did not finish |
 | ARG-based dating of domestication alleles | [project 10](projects/10-arg-domestication-timing/STATUS.md) | Calibration did not support direct dating |
 | Chromosome 2 copy-neutral LOH idea in one clone | [project 13](projects/13-somatic-mutation-spectra-across-cultivars/STATUS.md) | Plan only; read availability [to confirm] |
-| TE insertion polymorphism audit | [project 14](projects/14-te-insertion-polymorphisms-cultivated/STATUS.md) | No main-set output; overlaps the vitis-te catalogue [to confirm split] |
+| TE insertion polymorphism audit | [project 14](projects/14-te-insertion-polymorphisms-cultivated/STATUS.md) | No main-set output; overlaps the TE-Lib catalogue [to confirm split] |
 | Runs of homozygosity and deleterious load on a local panel | [AM12](analyses/AM12-roh-and-load/) and [project 16](projects/16-graph-sv-load/STATUS.md) | Not kept as a project: load on linear references is published (see [NOT_KEPT](NOT_KEPT.md)); the method stays in AM12 |
 | Large inversion on chromosome 11: spanning reads and population genotyping | [project 17](projects/17-large-inversions-in-populations/STATUS.md) | Test code did not pass its check |
 | Centromere satellite turnover across Vitaceae | [project 18](projects/18-vitis-muscadinia-centromeres/STATUS.md) | Paused on tool installation and ChIP download |

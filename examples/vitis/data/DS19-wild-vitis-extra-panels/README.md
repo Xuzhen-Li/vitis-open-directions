@@ -40,3 +40,7 @@ Shared conventions (layout, manifests, naming, coordinates) are in [`docs/DATA_P
 ## Used by projects
 
 - [15. Introgression on a graph pangenome: wild-to-cultivated and hybrid cultivars](../../projects/15-graph-introgression/)
+
+## 2026-12-28 update
+
+Wild outcrossing samples are the primary input for LD recombination maps (project 24) and gBGC (project 35).
