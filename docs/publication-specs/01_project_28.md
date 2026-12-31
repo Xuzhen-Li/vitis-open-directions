@@ -19,7 +19,7 @@ A rule-based inclusion audit paired with diploid-aware read-backed error masking
 - **若成立（Positive outcome）**：
   1. 在 2026-12 规则 D（290 份）基础上纳入 2026 年 4–11 月 ENA 实测可下载新增组装后，形成约 305–315 份公开核基因组总表，自动剔除细菌污染记录（如 `PRJEB88780` 中的 `GCA_965260645`）与异常冗余记录，并量化次级单倍型残留率（`HapSolo2` 风格筛查）。
   2. 在纯种 T1 主组装中，`compleasm` (`embryophyta_odb10`) 单拷贝完整度分布清晰区分 T1/T2/T3 档位（目标 T1 中位数 ≥ 97%、≥ 95% 的 T1 达到 ≥ 95% 完整度，参照植物 T2T 组装通用基准）。
-  3. 在**有公开配对长读长的核心子集**（`read-masked tier`）上，对分相双单倍型组装采用 `hap1+hap2` 联合比对跑 `HMM-Flagger`，避免高杂合葡萄（1%–2% 杂合度）单参考比对导致的假性覆盖度腰斩；在旧版参考（12X.v0 阳性对照）上的塌缩占比显著高于 T2T 组装（`PN40024.v5`、`CHT2T_AGIS1`），且该掩膜能显著降低下游 `05+29` 与 `17` 的假阳性。
+  3. 在**有公开配对长读长的核心子集**（`read-masked tier`）上，对分相双单倍型组装采用 `hap1+hap2` 联合比对并**按测序平台（HiFi vs ONT）分别调用对应的 `HMM-Flagger` 参数模型**（避免平台覆盖度波动混用导致 ONT 假报 `erroneous`），避免高杂合葡萄（1%–2% 杂合度）单参考比对导致的假性覆盖度腰斩；同时以**1,000 次等面积随机区间掩膜置换**验证真实掩膜清除假阳性的富集倍数显著高于随机掩膜（排除「掩膜越宽删得越多」的循环偏倚）；在旧版参考（12X.v0 阳性对照）上的塌缩占比显著高于 T2T 组装（`PN40024.v5`、`CHT2T_AGIS1`），且该掩膜能显著降低下游 `05+29` 与 `17` 的假阳性。
   4. 冻结四档带 `SHA256SUMS` 的版本化面板（`P1_t2t_core`、`P2_pilot_12`、`P3_vitis_pure`、`P4_vitaceae_all`），并在每档显式标注 `read_masked=TRUE/FALSE`。
 - **若否定（Negative / fallback outcome）**：
   1. 若部分 contig 级外类群组装（如 5 份 *Tetrastigma* `PRJNA1255605`）`compleasm` < 80% 或重复度 > 15%，不强行纳入共线性面板，直接归入 T3 仅作基因组大小与远缘外类群对照。
@@ -38,7 +38,7 @@ A rule-based inclusion audit paired with diploid-aware read-backed error masking
   - **F1**：葡萄科 305+ 份公开组装全景与规则 D v2 纳入漏斗。面板：A) 纳入筛选漏斗（总检出→剔除污染/异常→T1/T2/T3）；B) 按属与核型（$2n=38$ / $2n=40$ / 杂交 / 多倍体）统计的组装增长；C) Contig N50 vs `compleasm` 单拷贝与重复完整度散点图。
   - **F2**：单倍型分相质量、次级单倍型残留与元数据/读长缺口。面板：A) 分相类型占比；B) `Merqury` QV 与次级单倍型重复率分布；C) FASTA × 公开 GFF × 公开可下载长读长的三维覆盖缺口矩阵。
   - **F3**：双单倍型感知的读长错误掩膜图谱（`HMM-Flagger` + `PG-SCUnK`）。面板：A) 单参考比对 vs `hap1+hap2` 联合比对在高杂合品种上的假错误率对比（方法学关键对照）；B) `PN40024.v5`、`CHT2T_AGIS1` 与 12X.v0 的四类状态占比；C) 染色体尺度错误热图及着丝粒/rDNA/NLR 阵列富集倍数。
-  - **F4**：四档版本化面板架构与下游纠偏效果。面板：A) `P1–P4` 包含关系、`read_masked` 覆盖度与下游课题路由；B) 在 `P2_pilot_12` 上叠加错误掩膜前后，假性基因缺失与假性倒位断点下降幅度（附 95% bootstrap 置信区间）。
+  - **F4**：四档版本化面板架构与下游纠偏效果。面板：A) `P1–P4` 包含关系、`read_masked` 覆盖度与下游课题路由；B) 在 `P2_pilot_12` 上叠加真实错误掩膜 vs 1,000 次等面积随机掩膜的假性 PAV/倒位清除富集倍数与阳性真变异保留率（附 95% bootstrap 置信区间）。
 - **Supplementary figures / tables**:
   - **Table S1**：`assemblies_v2_manifest.tsv`（全部组装的 GCA、BioProject、物种、核型、倍性、分相类型、实测可下载长读长 run 数、GFF 来源、sha256）。
   - **Table S2**：剔除、降档与零读长占位 BioProject 清单（含 `GCA_965260645` 污染记录及 `PRJNA1286075`/`PRJNA1453060` 零公开读长记录）。
@@ -63,7 +63,7 @@ A rule-based inclusion audit paired with diploid-aware read-backed error masking
 |---|---|---|---|---|---|
 | `P28-T1` | 规则 D 基线 290 份 + ENA `tax_tree(3602)` 2026 实测增量（`PRJNA1274132/1274134`, `PRJNA1274135/1274137`, `PRJEB102557`, `PRJNA784320`, `PRJEB114684/114685`, `PRJNA1272278-1272285`, `PRJNA1255605`, `PRJNA1063483/1063484/1063510/1063511`, `PRJNA1139400`） | `curl` (ENA Portal API) + `datasets` (NCBI) + Python 元数据脚本 | `assemblies_v2_manifest.tsv` | 零重复 GCA；剔除 `GCA_965260645`；每行实测记录可下载长读长 run 数（而非仅凭论文声称） | 接口限流用指数退避；核型缺失标 `[待确认]` 归 T3；零读长项目标 `read_masked=FALSE` |
 | `P28-T2` | `assemblies_v2_manifest.tsv` 中 T1/T2 组装 FASTA | `seqkit stats`, `compleasm`, `busco` (`embryophyta_odb10`) | `qc_metrics_v2.tsv` | ≥ 95% 纯种 T1 组装 `compleasm` ≥ 95%；重复率与 N50 全表无 NaN | 单份组装 `compleasm` < 80% 自动降入 T3，不中断批处理 |
-| `P28-T3` | `read_masked=TRUE` 的 `P1_t2t_core` 与 `P2_pilot_12` 配对 HiFi/ONT 原始读长 + `PN40024.v5` (`GCF_030704535.1`) + 12X.v0 对照 | `meryl`, `merqury.sh`, `minimap2 -x map-hifi`（分相组装联合比对 `hap1+hap2`）, `samtools`, `hmm_flagger`, `PG-SCUnK` | `masks/*.error_mask.bed`, `mask_coverage_summary.tsv`, `diploid_vs_haploid_flagger_ctrl.tsv` | 联合比对在杂合品种上显著压低假性单倍体错误；12X.v0 塌缩占比显著高于 `PN40024.v5` | 无公开长读长组装不强行外推掩膜；内存超限按染色体切分；未分相 primary 组装改以 `Merqury` k-mer 谱辅助标注 |
+| `P28-T3` | `read_masked=TRUE` 的 `P1_t2t_core` 与 `P2_pilot_12` 配对 HiFi/ONT 原始读长 + `PN40024.v5` (`GCF_030704535.1`) + 12X.v0 对照 | `meryl`, `merqury.sh`, `minimap2`（HiFi 用 `-x map-hifi`、ONT 用 `-x map-ont`，分相组装联合比对 `hap1+hap2`）, `samtools`, `hmm_flagger`（按平台参数）, `PG-SCUnK`, Python 等面积随机掩膜置换脚本 | `masks/*.error_mask.bed`, `mask_coverage_summary.tsv`, `diploid_vs_haploid_flagger_ctrl.tsv`, `random_mask_enrichment.tsv` | 联合比对压低假性单倍体错误；真实掩膜清除假阳性的富集倍数显著高于等面积随机掩膜（$p < 0.01$）且不误删阳性真变异 | 无公开长读长组装不外推掩膜；内存超限按染色体切分；未分相 primary 组装以 `Merqury` k-mer 谱辅助标注 |
 | `P28-T4` | `assemblies_v2_manifest.tsv` + `qc_metrics_v2.tsv` + `mask_coverage_summary.tsv` | Python 冻结脚本 + `sha256sum` | `panels_v2/P1_t2t_core.list`, `P2_pilot_12.list`, `P3_vitis_pure.list`, `P4_vitaceae_all.list`, `SHA256SUMS` | 四档面板包含关系与 `read_masked` 标志校验通过，全部文件有 sha256 | 校验冲突立即停发，回溯 `P28-T1` 元数据 |
 
 ## 6. Data & methods already locked

@@ -63,7 +63,7 @@ Using a CDS-decontaminated, cross-tool-curated Vitaceae TE library (`Vitaceae_TE
 | Task ID | 输入路径 / 登录号 | 命令级工具 | 产出文件名 | 成功判据 | 失败则停 / 换路 |
 |---|---|---|---|---|---|
 | `P25-T1` | 规则 D 已有 18 份 T1 TE 注释 + 205 份配对 GFF CDS | `bedtools intersect`, Python 审计脚本（参考 `qa08_te_overlap.py` 逻辑） | `existing_18_te_audit.tsv` | 量化每份现有注释的 CDS 重叠率与单拷贝 BUSCO 误标率 | 若配对 GFF 坐标失配，按 FASTA md5 校验跳过失配对 |
-| `P25-T2` | `28` 冻结的 `P2_pilot_12.list` 组装 FASTA | `EDTA.pl`, `panHiTE`, `earlGrey`, `TEsorter`, `RepeatClassifier`, `cd-hit-est` (80-80-80) | `p2_benchmark_report.md`, `Vitaceae_TElib_v1.fa`, `SHA256SUMS` | BUSCO 单拷贝 CDS 重叠 = 0%，总 CDS 假阳性 < 1%，经典元件召回 ≥ 90% | 若 `Unknown` > 15%，先冻结已分类子集交付，未知类单列附录；外类群补跑 1 轮 `panHiTE` 标 `clade=outgroup_specific` |
+| `P25-T2` | `28` 冻结的 `P2_pilot_12.list`（强制覆盖欧亚栽培、东亚野生、北美野生、*Muscadinia*、*Nekemias* 五大分支） | `EDTA.pl`, `panHiTE`, `earlGrey`, `TEsorter`, `RepeatClassifier`, `cd-hit-est` (80-80-80), 残余未掩膜区 `LTR_retriever` 漏检审计 | `p2_benchmark_report.md`, `Vitaceae_TElib_v1.fa`, `clade_ascertainment_audit.tsv`, `SHA256SUMS` | BUSCO 单拷贝 CDS 重叠 = 0%，总 CDS 假阳性 < 1%，经典元件召回 ≥ 90%，各主要分支残余完整 LTR 漏检率 < 2% | 若某分支漏检率 ≥ 2%，补跑该分支增量 `panHiTE` 并标 `clade` 来源；`Unknown` > 15% 则未知类单列附录 |
 | `P27-T1` | `28` 冻结的 `P3_vitis_pure` + `P4_vitaceae_all`（含 `PRJNA1139400`, `PRJNA1274135`, `PRJNA784320`, `PRJNA1255605`）+ `Vitaceae_TElib_v1.fa` | `RepeatMasker -lib`, `OrthoFinder`, `iqtree2`, `vcftools`/`pixy` ($\pi_S$), `GenomeScope2`（仅纯种校验） | `vitaceae_species_tree.nwk`, `ne_proxies_pure_only.tsv`, `rm_out/*.out.gz` | 全量 T1/T2 组装注释完成；物种树核心分支支持率 ≥ 95%；杂交种明确剔除出 $N_e$ 建模表 | 若具备有效 $\pi_S$ 的纯种 < 12 个，降低 $N_e$ 主张权重，聚焦爆发 vs 清除方差拆解 |
 | `P27-T2` | `rm_out/*.out.gz` + 完整 LTR 序列 + `29` 同基因型对 | Python（参考 `01_ltr_insertion_age.py` 逻辑）+ `mafft` + R `phylolm`/`caper`（年龄分层 $\lambda$ + PGLS） | `ltr_age_and_removal_rate.tsv`, `pgls_model_results.tsv` | 同基因型对技术方差量化完成；年龄分层衰减率 $\lambda$ 收敛；PGLS 残差诊断与留一属交叉验证通过 | 若加 N50 与 `HMM-Flagger` 协变量后生物学效应归零，停止演化叙事，切换技术警示稿 |
 
@@ -81,5 +81,5 @@ Using a CDS-decontaminated, cross-tool-curated Vitaceae TE library (`Vitaceae_TE
 ## 8. Known risks and open objections
 
 - **葡萄属频繁种间渗入（~14%）对物种树与 $N_e$ 估计的潜在干扰**：即使剔除明确 F1 杂交种，历史渗入仍可能轻微抬高部分野生种的 $\pi_S$；因此 PGLS 必须用物种树主干拓扑与基因树一致性做敏感性检验。
-- **LTR 插入年龄定年的突变率不确定性**：葡萄科跨属世代时间（木本藤本）差异大，绝对百万年定年误差大；因此全文主建模全部采用**无量纲分化度 $K$** 而不是硬算绝对百万年。
+- **LTR 插入年龄定年的突变率不确定性与基因转换年轻化伪影**：葡萄科跨属世代时间差异大，因此主建模全部采用**无量纲分化度 $K$** 而非绝对百万年；同时 5'-3' LTR 间异位基因转换会把古老插入重新同质化为 $K \approx 0$，因此在 `P27-T2` 中对多物种共线性共享却 $K < 0.005$ 的 LTR 位点单列标注并剔除出近期爆发计数。
 - **远缘外类群（*Tetrastigma*）为 contig 级组装**：碎片化组装天然截断长完整 LTR，可能导致完整 LTR 低估；因此 5 份 *Tetrastigma* 仅用于基因组大小对照与敏感性分析，不参与主清除率回归。

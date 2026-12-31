@@ -61,7 +61,7 @@ Uniform read-level joint calling and ancestry-stratified kinship deduplication a
 | Task ID | 输入路径 / 登录号 | 命令级工具 | 产出文件名 | 成功判据 | 失败则停 / 换路 |
 |---|---|---|---|---|---|
 | `P08-T1` | 实测可下载队列：`PRJNA393611` (476), `PRJNA994294` (324), `PRJEB95058` (205), `PRJNA1244791` (57, trio), `PRJNA1224223` (47)；排除 `PRJEB123002` 与零读长 `PRJNA1557274` | `curl` (ENA filereport API) + Python 清洗脚本 | `wgs_runinfo_raw.tsv`, `wgs_runinfo_qc_candidates.tsv` | 拉齐 ≥ 1,000 份实测可下载 Illumina WGS，去重 SRR/ERR，标清预估深度 | 若 `PRJNA1224223` 预估深度 < 5× 或非 WGS，移出主队列 |
-| `P08-T2` | `wgs_runinfo_qc_candidates.tsv` + `PN40024.v5` (`GCF_030704535.1`) | `fastp`, `bwa-mem2 mem`, `samtools sort/markdup`, `mosdepth`, `GATK HaplotypeCaller` (GVCF) | `cram/*.cram`, `gvcf/*.g.vcf.gz`, `mapping_qc.tsv` | 先跑 chr18 试点通过；主队列平均覆盖度 ≥ 8× 且比对率 ≥ 85%；仅留 CRAM+gVCF 控制存储在 1–3 TB | 比对率 < 70% 或污染异常直接标记剔除；存储预警则按批次流式处理 |
+| `P08-T2` | `wgs_runinfo_qc_candidates.tsv` + `PN40024.v5` (`GCF_030704535.1`) | `fastp`, `bwa-mem2 mem`, `samtools sort/markdup`, `mosdepth`, `GATK HaplotypeCaller` / `DeepVariant` (GVCF) + 按 5 Mb 窗口并行 `GLnexus` 联合分型 + Python 等位深度比（allelic balance）多倍体筛查 | `cram/*.cram`, `gvcf/*.g.vcf.gz`, `mapping_qc.tsv`, `polyploid_excluded.tsv` | chr18 试点通过；主队列深度 ≥ 8× 且比对率 ≥ 85%；疑似三/四倍体（1:2/1:3 峰）单列 `polyploid_excluded.tsv` 不误标为污染；存储控在 1–3 TB | 比对率 < 70% 或污染异常剔除；若 `GLnexus` 内存吃紧缩小窗口至 2 Mb |
 | `P08-T3` | 联合分型双等位中性 SNP VCF（LD 剪枝后） | `plink2 --indep-pairwise`, `plink2 --pca`, R `GENESIS` (`pcair` + `pcrelate`), 分亚群 `king -b --related --degree 3`, R `vegan::adonis2` (PERMANOVA) | `pcrelate_kinship.tsv`, `king_within_clade.kin0`, `clone_clusters.tsv`, `batch_permanova.tsv` | `PRJNA1244791` PO kinship ≈ 0.25、IBS0 ≈ 0；跨项目已知克隆召回 ≥ 98%；主面板 BioProject PERMANOVA $R^2 < 5\%$ | 若某新批次 PERMANOVA $R^2 > 15\%$，将该 BioProject 隔离为独立验证队列 |
 | `P08-T4` | `clone_clusters.tsv` + `pcrelate_kinship.tsv` + `mapping_qc.tsv` | Python 最大独立集脚本（优先留深度最高、污染最低，同步产出 `>=15x` 高深度子集标志）+ `sha256sum` | `panel_dedup_clone.tsv`, `panel_unrelated_2nd.tsv`, `panel_single_callset.tsv`, `SHA256SUMS` | `panel_unrelated_2nd` 两两 `PC-Relate` kinship 严格 < 0.0884；三表无交叉 ID 冲突 | 若无亲缘子集样本数 < 200，输出 1st vs 2nd degree 敏感性表供复核 |
 
@@ -82,4 +82,5 @@ Uniform read-level joint calling and ancestry-stratified kinship deduplication a
 
 - **跨项目真实测序深度不均（8×–30×）**：即使统一比对和联合分型，低深度样本（8×–12×）在高杂合葡萄上仍存在轻微杂合等位丢失（allelic dropout）。因此所有面板必须附带 `depth_ge15x` 标志，供对基因型精度敏感的课题（`31`, `34`）直接切高深度子集。
 - **公共元数据与 `VIVC` 命名脱节**：部分 SRA 样本仅标品种俗名或编号，无 `VIVC` ID；只能靠基因型聚类与已知参照株反推，无法核实的部分保留为 `unmatched_accession` 而不强行贴标。
-- **约 10^4 CPU-h 联合分型算力需求**：需在 `wuzh-hpc` 按染色体分块并行并严格执行 chr18 单染色体试点通过后再全量展开。
+- **约 10^4 CPU-h 联合分型算力与内存瓶颈**：千人级单窗口 `GATK GenomicsDBImport` 易内存溢出，已改为按 5 Mb 窗口并行 `GLnexus`（或分块联合分型）并强制 chr18 试点先行。
+- **少数栽培无核/巨峰系多倍体品种**：通过杂合等位深度比（0.33/0.67 或 0.25/0.75 峰）提前检出并单列 `polyploid_excluded.tsv`，防止破坏二倍体 `PC-Relate`/`KING` 假设。
