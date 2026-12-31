@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/15-graph-introgression/README.md) · Hybrid-rootstock part moved to / 杂交砧木部分移至: [handbook 30](30_rootstock_resistance_haplotypes.md)
 
-**Status / 状态.** The project page marks this project `SCOOPED_OR_CROWDED`. Wang 2026 estimates that about 14% of the genome on average comes from introgression across 639 accessions of 48 *Vitis* species, and Guo 2025 already did a haplotype-aware hybridisation history. The updated plan says: leave archived. The hybrid-rootstock haplotype part moves to project 30.
-课题页把本课题标为 `SCOOPED_OR_CROWDED`。Wang 2026 估计，在 48 个 *Vitis* 物种的 639 份材料中，平均约 14% 的基因组来自渗入；Guo 2025 已经做了单倍型分辨的杂交历史。更新后的计划写明保持归档。杂交砧木单倍型部分移到课题 30。
+**Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED`. Wang 2026 estimates that about 14% of the genome on average comes from introgression across 639 accessions of 48 *Vitis* species, and Guo 2025 already did a haplotype-aware hybridisation history. The updated plan says: leave archived. The hybrid-rootstock haplotype part moves to project 30.
+课题页上的审查分类是 `SCOOPED_OR_CROWDED`。Wang 2026 估计，在 48 个 *Vitis* 物种的 639 份材料中，平均约 14% 的基因组来自渗入；Guo 2025 已经做了单倍型分辨的杂交历史。更新后的计划写明保持归档。杂交砧木单倍型部分移到课题 30。
 
 ## 1. Question in one sentence / 一句话科学问题
 

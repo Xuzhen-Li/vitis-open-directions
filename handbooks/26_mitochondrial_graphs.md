@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/26-mitochondrial-genomes/README.md)
 
-**Status / 状态.** The project page marks this project `PARTIAL_OVERLAP_REFRAME`. Hou 2025 built pan-mitogenomes and pan-plastomes for 33 accessions and identified NUMTs and NUPTs. If restarted, the updated plan studies only mitochondrial assembly-graph complexity and recombination potential, assembling with Oatk on PRJNA1021789 and PRJNA1219332. The maternal phylogeny option is dropped.
-课题页把本课题标为 `PARTIAL_OVERLAP_REFRAME`。Hou 2025 为 33 份材料构建了泛线粒体基因组和泛质体基因组，并鉴定了 NUMT 和 NUPT。如果重新启动，更新后的计划只研究线粒体组装图的复杂性和重组潜力，用 Oatk 在 PRJNA1021789 和 PRJNA1219332 上组装。母系系统发育这一选项已去掉。
+**Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. Hou 2025 built pan-mitogenomes and pan-plastomes for 33 accessions and identified NUMTs and NUPTs. If restarted, the updated plan studies only mitochondrial assembly-graph complexity and recombination potential, assembling with Oatk on PRJNA1021789 and PRJNA1219332. The maternal phylogeny option is dropped.
+课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。Hou 2025 为 33 份材料构建了泛线粒体基因组和泛质体基因组，并鉴定了 NUMT 和 NUPT。如果重新启动，更新后的计划只研究线粒体组装图的复杂性和重组潜力，用 Oatk 在 PRJNA1021789 和 PRJNA1219332 上组装。母系系统发育这一选项已去掉。
 
 ## 1. Question in one sentence / 一句话科学问题
 
@@ -40,7 +40,8 @@ mkdir -p ~/vod_work/p26 && cd ~/vod_work/p26
 ### Day 2 · Positive control / 第 2 天：阳性对照
 
 ```bash
-oatk -k 1001 -c 100 -t 16 -o pn_oatk pn40024_hifi.fq.gz
+# -m is the mitochondrial profile from OatkDB; without it Oatk does not parse the mitochondrion
+oatk -k 1001 -c 100 -t 16 -m embryophyta_mito.fam -o pn_oatk pn40024_hifi.fq.gz
 ```
 
 - Follow the Oatk documentation for the installed version. Assemble PN40024 and compare with NC_012119.1.

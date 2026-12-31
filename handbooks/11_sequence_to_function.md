@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/11-sequence-to-function-models/README.md) · Expression input / 表达输入: [handbook 19](19_cross_species_ase.md)
 
-**Status / 状态.** The project page marks this project `PARTIAL_OVERLAP_REFRAME`. An IVES poster (2026-06-22) retrained DeepCRE on 163 public grapevine RNA-seq samples. The updated plan drops the standalone transfer benchmark and uses plant DNA foundation models only as a shared scoring module.
-课题页把本课题标为 `PARTIAL_OVERLAP_REFRAME`。一份 IVES 海报（2026-06-22）在 163 个公开葡萄 RNA-seq 样本上重新训练了 DeepCRE。更新后的计划不再做独立的迁移基准，只把植物 DNA 基础模型作为共用打分模块。
+**Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. An IVES poster (2026-06-22) retrained DeepCRE on 163 public grapevine RNA-seq samples. The updated plan drops the standalone transfer benchmark and uses plant DNA foundation models only as a shared scoring module.
+课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。一份 IVES 海报（2026-06-22）在 163 个公开葡萄 RNA-seq 样本上重新训练了 DeepCRE。更新后的计划不再做独立的迁移基准，只把植物 DNA 基础模型作为共用打分模块。
 
 ## 1. Question in one sentence / 一句话科学问题
 
@@ -38,12 +38,18 @@ mkdir -p ~/vod_work/p11 && cd ~/vod_work/p11
 
 ### Day 3 · Baselines / 第 3 天：基线
 
+Inputs: promoter FASTA per gene, the expression table from project 19, and the split file.
+Outputs: `baseline_scores.tsv` with one held-out score per test gene.
+
 ```bash
-# k-mer counts of promoter sequence, then ridge regression
-python3 - <<'PY'
-print("fit k-mer ridge on the training split only; score the held-out split once")
-PY
+# 1. Count k-mers (k = 4 to 6, locked before scoring) in each promoter.
+# 2. Fit ridge regression on the training split only.
+# 3. Predict the held-out split once and write baseline_scores.tsv.
+# The script itself is written for the run; this handbook does not ship one.
 ```
+
+- Record promoter length, k, and the ridge penalty in the preregistration.
+- 记录启动子长度、k 和岭回归惩罚，写入预注册。
 
 - Baselines: k-mer ridge regression and a grape-only CNN. Fit on the training split only.
 - 基线：k-mer 岭回归和只在葡萄上训练的 CNN。只在训练划分上拟合。

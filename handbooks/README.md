@@ -4,7 +4,7 @@ English | 中文见下
 
 Each handbook turns one project page into steps a person can start in the first week. The project pages stay the source for scope, gates and status; the handbooks add commands, inputs, outputs, deliverables and failure criteria. No handbook contains results.
 
-All 38 projects have a handbook. The six handbooks added in the second batch are also listed on [CONTINUED.md](CONTINUED.md).
+All 38 projects have a handbook. Contradictions left for review are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). The six handbooks added in the second batch are also listed on [CONTINUED.md](CONTINUED.md).
 
 Every handbook has the same six parts:
 
@@ -75,7 +75,7 @@ Projects 01–38 all have handbooks.
 
 每份手册把一个课题页写成第一周就能开工的步骤。课题范围、门槛和状态仍以课题页为准；手册补充命令、输入、输出、交付物和失败判据。手册不含任何结果。
 
-38 个课题都有手册。第二批加入的六份手册也列在 [CONTINUED.md](CONTINUED.md)。
+38 个课题都有手册。留给复核的矛盾列在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)。第二批加入的六份手册也列在 [CONTINUED.md](CONTINUED.md)。
 
 每份手册都有相同的六个部分：
 

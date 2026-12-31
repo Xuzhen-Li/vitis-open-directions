@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/09-berry-colour-locus-graph/README.md)
 
-**Status / 状态.** The project page marks this project `SCOOPED_OR_CROWDED` and says: leave archived and keep as a teaching example for graph genotyping. The colour locus is well studied, most recently Reynard 2025.
-课题页把本课题标为 `SCOOPED_OR_CROWDED`，并写明：保持归档，作为图分型的教学示例。颜色位点已被充分研究，最近的是 Reynard 2025。
+**Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived and keep as a teaching example for graph genotyping. The colour locus is well studied, most recently Reynard 2025.
+课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明：保持归档，作为图分型的教学示例。颜色位点已被充分研究，最近的是 Reynard 2025。
 
 ## 1. Question in one sentence / 一句话科学问题
 
@@ -57,7 +57,9 @@ pggb -i locus_haplotypes.fa -o pggb_colour -t 16 -n <number_of_haplotypes>
 ### Day 4 · Accuracy on assemblies / 第 4 天：在有组装的样本上测准确度
 
 ```bash
-vg giraffe -Z colour.giraffe.gbz -d colour.dist -m colour.min -f reads_1.fq.gz -f reads_2.fq.gz -o BAM > mapped.bam
+# Giraffe writes GAM by default. Build the indexes first (vg autoindex or vg minimizer + distance index).
+vg giraffe -Z colour.giraffe.gbz -d colour.dist -m colour.min -f reads_1.fq.gz -f reads_2.fq.gz > mapped.gam
+vg pack -x colour.giraffe.gbz -g mapped.gam -o mapped.pack
 vg call colour.giraffe.gbz -k mapped.pack > colour_calls.vcf
 ```
 

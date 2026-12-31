@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/04-virus-discovery-in-public-data/README.md)
 
-**Status / 状态.** The project page marks this project `SCOOPED_OR_CROWDED` and says: leave archived; no new run is planned. This handbook keeps the week-1 steps so the archived plan can be checked or reused, and it does not restart the project.
-课题页把本课题标为 `SCOOPED_OR_CROWDED`，并写明：保持归档，不计划新的运行。本手册保留第一周步骤，便于核对或复用归档计划，并不重新启动该课题。
+**Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived; no new run is planned. This handbook keeps the week-1 steps so the archived plan can be checked or reused, and it does not restart the project.
+课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明：保持归档，不计划新的运行。本手册保留第一周步骤，便于核对或复用归档计划，并不重新启动该课题。
 
 ## 1. Question in one sentence / 一句话科学问题
 

@@ -11,10 +11,10 @@ Project page / 课题页: [README.md](../examples/vitis/projects/16-graph-sv-loa
 
 ## 2. Why it can be done now / 为什么现在能做
 
-- **EN.** The project page marks this project `PARTIAL_OVERLAP_REFRAME`. Related studies compare hemizygous genes across reproduction modes and report structural variants among clones, but the updated plan asks for inherited and clonally acquired SVs to be separated on the same haplotype.
+- **EN.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. Related studies compare hemizygous genes across reproduction modes and report structural variants among clones, but the updated plan asks for inherited and clonally acquired SVs to be separated on the same haplotype.
 - **EN.** The separation is calibrated on the trio in [PRJNA1244791](https://www.ebi.ac.uk/ena/browser/view/PRJNA1244791) and genotyped with both Varigraph and PanGenie. Clone panels are in DS13. Whether public long-read data from clones are sufficient for the clone-specific class is [待确认].
 - **EN.** The updated plan also extends to phase-resolved sheltered load: test repulsion versus coupling phase of deleterious variants on long-read phased haplotypes.
-- **中文。** 课题页把本课题标为 `PARTIAL_OVERLAP_REFRAME`。相关研究比较了不同繁殖方式下的半合子基因，并报告了克隆之间的结构变异，但更新后的计划要求在同一单倍型上区分遗传的和克隆中获得的 SV。
+- **中文。** 课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。相关研究比较了不同繁殖方式下的半合子基因，并报告了克隆之间的结构变异，但更新后的计划要求在同一单倍型上区分遗传的和克隆中获得的 SV。
 - **中文。** 这一区分用 PRJNA1244791 的三元组校准，并用 Varigraph 和 PanGenie 两种方法分型。克隆面板在 DS13。公开的克隆长读长数据是否足以支持克隆特异类别，为 [待确认]。
 - **中文。** 更新后的计划还扩展到相位分辨的庇护负荷：在长读长定相的单倍型上，检验有害变异处于相斥还是相引相位。
 

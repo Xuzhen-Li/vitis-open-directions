@@ -11,10 +11,10 @@ Project page / 课题页: [README.md](../examples/vitis/projects/23-family-paren
 
 ## 2. Why it can be done now / 为什么现在能做
 
-- **EN.** The project page marks this project `OPEN`. No 2025–2026 systematic parentage check of public grapevine whole-genome records was found.
+- **EN.** Audit class on the project page: `OPEN`. No 2025–2026 systematic parentage check of public grapevine whole-genome records was found.
 - **EN.** The updated plan runs this project with projects 08 and 24 as one pedigree–recombination package. Verified families supply the pedigree recombination map used to cross-validate LD maps in projects 24 and 35.
 - **EN.** The DS18 trio is the calibration control.
-- **中文。** 课题页把本课题标为 `OPEN`。没有发现 2025–2026 年对公开葡萄全基因组记录的系统亲本核查。
+- **中文。** 课题页上的审查分类是 `OPEN`。没有发现 2025–2026 年对公开葡萄全基因组记录的系统亲本核查。
 - **中文。** 更新后的计划把本课题与课题 08 和 24 作为一套谱系-重组工作来做。核实过的家系提供谱系重组图谱，用于交叉验证课题 24 和 35 的 LD 图谱。
 - **中文。** DS18 三元组是校准对照。
 

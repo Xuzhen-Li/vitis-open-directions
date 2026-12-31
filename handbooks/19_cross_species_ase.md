@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/19-public-rnaseq-on-t2t/README.md)
 
-**Status / 状态.** The project page marks this project `PARTIAL_OVERLAP_REFRAME`. The updated plan reframes it as cross-species allele-specific expression and cis/trans regulatory divergence, using interspecific hybrids in [PRJNA565689](https://www.ebi.ac.uk/ena/browser/view/PRJNA565689). The earlier eQTL/sQTL plan is retired.
-课题页把本课题标为 `PARTIAL_OVERLAP_REFRAME`。更新后的计划把它改写为跨物种等位基因特异表达和顺式/反式调控分化，使用 PRJNA565689 中的种间杂种。先前的 eQTL/sQTL 计划已停用。
+**Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. The updated plan reframes it as cross-species allele-specific expression and cis/trans regulatory divergence, using interspecific hybrids in [PRJNA565689](https://www.ebi.ac.uk/ena/browser/view/PRJNA565689). The earlier eQTL/sQTL plan is retired.
+课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。更新后的计划把它改写为跨物种等位基因特异表达和顺式/反式调控分化，使用 PRJNA565689 中的种间杂种。先前的 eQTL/sQTL 计划已停用。
 
 ## 1. Question in one sentence / 一句话科学问题
 

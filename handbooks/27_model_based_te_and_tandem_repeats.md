@@ -22,7 +22,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/27-model-based-
 
 ```bash
 mkdir -p ~/vod_work/p27 && cd ~/vod_work/p27
-C=path/to/repo/examples/vitis/projects/27-model-based-te-and-tandem-repeats/data/genomes/genome_set_ok_compact.tsv
+# set REPO to the local clone of this repository
+: "${REPO:?set REPO to the local clone}"
+C="$REPO/examples/vitis/projects/27-model-based-te-and-tandem-repeats/data/genomes/genome_set_ok_compact.tsv"
 head -1 "$C"
 awk -F'\t' 'NR>1{print $3}' "$C" | sort | uniq -c
 awk -F'\t' 'NR>1{print $5}' "$C" | sort | uniq -c

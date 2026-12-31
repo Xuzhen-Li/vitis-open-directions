@@ -3,6 +3,9 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/02-rdna-arrays/README.md) · Shared with / 共用: [handbook 01](01_telomeres_and_its.md), [handbook 28](28_hq_genome_inclusion_panels.md)
 
+**Status / 状态.** The project page carries an **Archived / Closed (2026-12-16)** banner: the standalone rDNA paper is paused and closed, and the page names no successor. The later audit on the same page is `OPEN` and says paired long reads now cover the earlier gap. This handbook gives the week-1 steps for that later plan. It does not treat the closed banner as lifted.
+课题页顶部有 **Archived / Closed (2026-12-16)** 标记：独立的 rDNA 论文已暂停并关闭，该页没有写后续课题。同一页后面的审查标为 `OPEN`，并说配对长读长补上了之前的缺口。本手册给出这一后续计划的第一周步骤，不把关闭标记当作已经解除。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Where are the 45S and 5S rDNA arrays in grape haplotypes, how often are they fully assembled, and are their positions conserved across Vitaceae?
@@ -43,7 +46,8 @@ grep -c '>' rrna.fa
 blastn -query seeds_45S.fa -subject pn_t2t.fasta -outfmt '6 qseqid sseqid pident length sstart send sstrand' -evalue 1e-20 > pn_45S.blast
 blastn -query seeds_5S.fa  -subject pn_t2t.fasta -outfmt '6 qseqid sseqid pident length sstart send sstrand' -evalue 1e-10 > pn_5S.blast
 # merge neighbouring hits into arrays
-sort -k2,2 -k4,4n pn_45S.blast | bedtools merge -d 5000 -i - > pn_45S.arrays.bed
+# BLAST columns: subject, subject start, subject end. Put start < end for minus-strand hits.
+awk 'BEGIN{OFS="\t"} {s=$5; e=$6; if (s>e) {t=s; s=e; e=t} print $2, s, e}' pn_45S.blast | sort -k1,1 -k2,2n | bedtools merge -d 5000 -i - > pn_45S.arrays.bed
 ```
 
 - Record start, end, unit count and orientation of each array.
