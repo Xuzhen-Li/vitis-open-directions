@@ -10,9 +10,9 @@
 
 Using republished genome assemblies of the same grapevine cultivars as a near-zero biological truth floor, cross-pipeline re-annotation (`TOGA2`, `GeneCAD`, and `Liftoff`/`miniprot`) paired with `HMM-Flagger` masking decomposes reported pangenome gene presence-absence variation into assembly collapse, annotation-pipeline divergence, TE misannotation, and true biological gene loss.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Plant genomics / Bioinformatics methods & pangenome benchmarks**（泛基因组方法与基准类 Q1，不点名具体期刊）。
+- Methods and resource paper, plant pangenomics: bioinformatics methods and pangenome benchmarks（方法与资源论文，植物泛基因组学：生物信息方法与泛基因组基准）。
 
 ## 3. Expected results
 
