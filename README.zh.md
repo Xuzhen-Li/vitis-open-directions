@@ -2,6 +2,8 @@
 
 [English](README.md) | 中文
 
+
+每个课题第一周就能上手的步骤见[操作手册](handbooks/README.md)。
 本仓库收录了 38 个仅使用公开数据的葡萄（*Vitis*）基因组学研究项目。每个项目页面都给出了研究问题、经核验编号的公开数据集、分析步骤、计划图表以及停止规则。同样的方法也可迁移到其他物种，具体步骤见 [framework/SPECIES_TRANSFER_GUIDE.zh.md](framework/SPECIES_TRANSFER_GUIDE.zh.md)。
 
 本仓库存放的是研究计划，不是分析结果，也不附带分析脚本或 Snakemake/Nextflow 流程。[cursor-project-kit](templates/cursor-project-kit/README.md) 只负责检查项目是否已锁定并通过预检门槛。
