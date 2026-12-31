@@ -13,9 +13,9 @@
 
 Adapting pangenome allele-specific copy-number genotyping (`ctyper`) to 72 long-read grapevine assemblies resolves sequence-distinct paralog haplotypes within tandem NLR, STS, TPS, and MYB arrays, revealing population differentiation and expression divergence among cultivars carrying identical total copy numbers.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Plant genomics / Bioinformatics methods & evolutionary genomics**（方法迁移与演化基因组学 Q1，不点名具体期刊）。
+- Original research article, plant comparative genomics and bioinformatics methods（原创研究论文，植物比较基因组学与生物信息方法）。
 
 ## 3. Expected results
 

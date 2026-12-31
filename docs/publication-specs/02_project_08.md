@@ -10,9 +10,9 @@
 
 Joint calling and kinship-based deduplication across ~1,000–1,200 public grapevine whole-genome resequencing runs resolve pervasive cross-study clonal synonyms, cryptic second-degree pedigree networks, and BioProject batch artifacts into three versioned sample panels (`panel_dedup_clone`, `panel_unrelated_2nd`, and `panel_single_callset`).
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Plant genomics / Population genetics data resources**（植物群体遗传数据资源与基准类 Q1，不点名具体期刊）。
+- Data resource and benchmark paper, plant population genetics: population genetics data resources（数据资源与基准论文，植物群体遗传学：群体遗传数据资源）。
 
 ## 3. Expected results
 

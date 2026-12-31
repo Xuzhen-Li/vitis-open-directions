@@ -10,9 +10,9 @@
 
 A rule-based inclusion audit paired with read-backed error masking (`HMM-Flagger` and `PG-SCUnK`) turns 300+ heterogeneous public Vitaceae genome assemblies into four versioned, contamination-free, karyotype-stratified reference panels whose error masks directly separate assembly collapse from biological structural variation.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Plant genomics / Genome resources & bioinformatics data benchmarks**（植物基因组资源与数据标准类 Q1，不点名具体期刊）。
+- Resource and methods benchmark paper, plant genomics: genome resources and bioinformatics data benchmarks（资源与方法基准论文，植物基因组学：基因组资源与生物信息数据基准）。
 
 ## 3. Expected results
 

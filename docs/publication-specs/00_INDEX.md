@@ -2,7 +2,7 @@
 
 - **生成日期**：2026-12-31（UTC+8，Asia/Shanghai）
 - **数据基线**：`Xuzhen-Li/vitis-open-directions`（只读未改仓）+ `/workspace/vod-update-20261231/`（2026-12-31 撞车复查）+ `/workspace/vod-overhaul-20261228/`（2026-12-28 蓝图与 289 条核验台账）
-- **验收定位**：每份优先课题均按**最终文章投稿**组织——写清英文核心主张、Q1 领域类型（不列具体期刊名、不谈共同一作）、成立与否定预期、完整文章骨架（标题/摘要节拍/F1–F4 主图与面板/补充图表/结果大纲/讨论与局限）、可直接派给 AI 执行的命令级任务清单、已锁定数据与 `[待确认]` 项，以及与 Jason 现有仓库的真实接口。
+- **验收定位**：每份优先课题均按**最终文章投稿**组织——写清英文核心主张、文章类型与领域（不谈共同一作）、成立与否定预期、完整文章骨架（标题/摘要节拍/F1–F4 主图与面板/补充图表/结果大纲/讨论与局限）、可直接派给 AI 执行的命令级任务清单、已锁定数据与 `[待确认]` 项，以及与 Jason 现有仓库的真实接口。
 
 ---
 
@@ -46,20 +46,20 @@
 
 ## 三、其余 12 个 OPEN / NEW 课题简版投稿骨架
 
-| 课题 | 状态 | 核心主张（一句话） | 领域层级 | 关键前置与启动时机 |
+| 课题 | 状态 | 核心主张（一句话） | 文章类型与领域 | 关键前置与启动时机 |
 |---|---|---|---|---|
-| **01** 端粒与间质端粒重复 | OPEN | 借助新增 Chardonnay / *V. piasezkii* T2T 组装，在葡萄科中系统区分真实端粒、间质端粒重复（ITS）与组装拼接伪影。 | Q1 — Plant genomics（建议并入 `18`） | 先跑 `Topsicle` + 诱饵基序阴性对照试点通过后再立项 |
-| **02** 45S/5S rDNA 阵列 | OPEN | 检验长期无性克隆繁殖是否减缓栽培葡萄相比野生有性种的 45S/5S rDNA 协同演化速率。 | Q1 — Evolutionary genomics（可并入 `18` 或独立） | 依赖 `28` P1 T2T 组装与配对长读长 |
-| **03** 内源 florendovirus 插入 | OPEN | 解析葡萄属内源 florendovirus 位点级插入—清除动力学与宿主表观沉默约束。 | Q1 — Plant comparative genomics | 依赖 `28` 规则 D v2 组装面板，可独立中等体量推进 |
-| **10** ARG 驯化定年 | OPEN | 放弃因克隆世代失真的绝对分子钟定年（呼应 Ramos-Madrigal 2026 `doi:10.1016/j.cub.2026.09.054`），改用 `SINGER` 构建葡萄 ARG 相对拓扑以估算大倒位与渗入块的相对年龄。 | Q1 — Population & evolutionary genomics | 依赖 `08` `panel_unrelated_2nd` 与 `24` 重组图谱 |
-| **23** 公开亲本关系核验 | OPEN | 系统审计公开葡萄 WGS 中的亲子与全同胞系谱关系，纠偏 VIVC 历史系谱缺口并输出高置信家系集。 | Q1 — Plant genetics / resources（可与 `24` 合并） | 依赖 `08` `KING` 亲缘矩阵 |
-| **24** 系谱与 LD 重组图谱 | OPEN | 联合 `pyrho` LD 重组率与高置信家系交换事件构建 `PN40024.v5` 高分辨率葡萄重组图谱。 | Q1 — Evolutionary & population genomics | 依赖 `08` `panel_unrelated_2nd` 与 `23`；为 `17`、`31`、`35` 核心支撑 |
-| **32** 葡萄属从头起源基因 | NEW · OPEN | 在统一洁净注释（`05`）和组装错误掩膜（`28`）下，跨 ~15 种 *Vitis* 鉴定过滤 14% 种间渗入后的高置信 *de novo transcribed ORFs* 并检验年龄层 $\Sigma\pi_N/\Sigma\pi_S$ 梯度。 | Q1 — Evolutionary genomics | 强依赖 `05+29` 产出 `clean_pangenome_annotation_v1.gff3`，排在 `05+29` 后启动 |
-| **33** 细胞类型分辨演化约束 | NEW · OPEN | 整合 Pixie 多器官图谱（Bonarota 2026）与赤霞珠浆果单核去卷积（Hu 2026, `doi:10.64898/2026.06.05.730035`），在扣除 65% 器官主效应后检验细胞类型特异表达基因的纯化选择梯度。 | Q1 — Plant evolutionary genomics | 排序居 `31`/`34` 之后；需严格控制器官方差混杂 |
-| **35** 等位与异位基因转换（gBGC） | NEW · OPEN | 以 *Muscadinia* + *Nekemias* 双外类群做概率祖先极化，用四类突变联合极大似然法分离葡萄野生异交群体的 gBGC 强度 $B$ 与 CpG 甲基化效应，并在 T2T 串联阵列检出异位转换。 | Q1 — Evolutionary genomics | 依赖 `24` 重组图谱与 `08` 野生异交面板，可复用 `34` 阵列库 |
-| **36** 背景依赖突变谱与甲基化相关突变 | NEW · OPEN | 整合 Cochetel 2025、Kong 2025 (`GSE279794`) 与马瑟兰 `PRJNA1332388` 甲基化组，量化葡萄体细胞 vs 生殖系三碱基突变谱与 CpG/CHG 甲基化致突变富集。 | Q1 — Evolutionary & epigenomics | 依赖 `08` 克隆簇与野生面板 |
-| **37** 蛋白质结构感知的编码变异约束 | NEW · OPEN | 结合 AlphaFold 结构表面/核心与活性口袋映射，评估葡萄驯化与野生群体有害编码负荷的结构约束。 | Q1 — Plant evolutionary genomics | 需绑定具体适应性/驯化表型或功能结构域检验，避免纯相关性描述 |
-| **38** 葡萄科古三倍化（γ）基因保留与驯化 | NEW · OPEN (1 项待核) | 纳入 5 种 *Tetrastigma*（Burger 2026）与 *Nekemias*（Han 2025），检验葡萄科古三倍化来源 paleolog 的跨属保留偏倚与驯化选择富集。 | Q1 — Plant comparative genomics | **开工硬门控**：必须先人工核对 Wang 2026 (`doi:10.1038/s41477-026-02442-1`) 正式版补充材料是否新增 paleolog 分析 `[待确认]` |
+| **01** 端粒与间质端粒重复 | OPEN | 借助新增 Chardonnay / *V. piasezkii* T2T 组装，在葡萄科中系统区分真实端粒、间质端粒重复（ITS）与组装拼接伪影。 | Plant genomics（建议并入 `18`） | 先跑 `Topsicle` + 诱饵基序阴性对照试点通过后再立项 |
+| **02** 45S/5S rDNA 阵列 | OPEN | 检验长期无性克隆繁殖是否减缓栽培葡萄相比野生有性种的 45S/5S rDNA 协同演化速率。 | Evolutionary genomics（可并入 `18` 或独立） | 依赖 `28` P1 T2T 组装与配对长读长 |
+| **03** 内源 florendovirus 插入 | OPEN | 解析葡萄属内源 florendovirus 位点级插入—清除动力学与宿主表观沉默约束。 | Plant comparative genomics | 依赖 `28` 规则 D v2 组装面板，可独立中等体量推进 |
+| **10** ARG 驯化定年 | OPEN | 放弃因克隆世代失真的绝对分子钟定年（呼应 Ramos-Madrigal 2026 `doi:10.1016/j.cub.2026.09.054`），改用 `SINGER` 构建葡萄 ARG 相对拓扑以估算大倒位与渗入块的相对年龄。 | Population & evolutionary genomics | 依赖 `08` `panel_unrelated_2nd` 与 `24` 重组图谱 |
+| **23** 公开亲本关系核验 | OPEN | 系统审计公开葡萄 WGS 中的亲子与全同胞系谱关系，纠偏 VIVC 历史系谱缺口并输出高置信家系集。 | Plant genetics / resources（可与 `24` 合并） | 依赖 `08` `KING` 亲缘矩阵 |
+| **24** 系谱与 LD 重组图谱 | OPEN | 联合 `pyrho` LD 重组率与高置信家系交换事件构建 `PN40024.v5` 高分辨率葡萄重组图谱。 | Evolutionary & population genomics | 依赖 `08` `panel_unrelated_2nd` 与 `23`；为 `17`、`31`、`35` 核心支撑 |
+| **32** 葡萄属从头起源基因 | NEW · OPEN | 在统一洁净注释（`05`）和组装错误掩膜（`28`）下，跨 ~15 种 *Vitis* 鉴定过滤 14% 种间渗入后的高置信 *de novo transcribed ORFs* 并检验年龄层 $\Sigma\pi_N/\Sigma\pi_S$ 梯度。 | Evolutionary genomics | 强依赖 `05+29` 产出 `clean_pangenome_annotation_v1.gff3`，排在 `05+29` 后启动 |
+| **33** 细胞类型分辨演化约束 | NEW · OPEN | 整合 Pixie 多器官图谱（Bonarota 2026）与赤霞珠浆果单核去卷积（Hu 2026, `doi:10.64898/2026.06.05.730035`），在扣除 65% 器官主效应后检验细胞类型特异表达基因的纯化选择梯度。 | Plant evolutionary genomics | 排序居 `31`/`34` 之后；需严格控制器官方差混杂 |
+| **35** 等位与异位基因转换（gBGC） | NEW · OPEN | 以 *Muscadinia* + *Nekemias* 双外类群做概率祖先极化，用四类突变联合极大似然法分离葡萄野生异交群体的 gBGC 强度 $B$ 与 CpG 甲基化效应，并在 T2T 串联阵列检出异位转换。 | Evolutionary genomics | 依赖 `24` 重组图谱与 `08` 野生异交面板，可复用 `34` 阵列库 |
+| **36** 背景依赖突变谱与甲基化相关突变 | NEW · OPEN | 整合 Cochetel 2025、Kong 2025 (`GSE279794`) 与马瑟兰 `PRJNA1332388` 甲基化组，量化葡萄体细胞 vs 生殖系三碱基突变谱与 CpG/CHG 甲基化致突变富集。 | Evolutionary & epigenomics | 依赖 `08` 克隆簇与野生面板 |
+| **37** 蛋白质结构感知的编码变异约束 | NEW · OPEN | 结合 AlphaFold 结构表面/核心与活性口袋映射，评估葡萄驯化与野生群体有害编码负荷的结构约束。 | Plant evolutionary genomics | 需绑定具体适应性/驯化表型或功能结构域检验，避免纯相关性描述 |
+| **38** 葡萄科古三倍化（γ）基因保留与驯化 | NEW · OPEN (1 项待核) | 纳入 5 种 *Tetrastigma*（Burger 2026）与 *Nekemias*（Han 2025），检验葡萄科古三倍化来源 paleolog 的跨属保留偏倚与驯化选择富集。 | Plant comparative genomics | **开工硬门控**：必须先人工核对 Wang 2026 (`doi:10.1038/s41477-026-02442-1`) 正式版补充材料是否新增 paleolog 分析 `[待确认]` |
 
 ---
 

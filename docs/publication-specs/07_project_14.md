@@ -10,9 +10,9 @@
 
 Graph-based TE genotyping (`GraffiTE v1.1`) validated against 72 paired long/short-read genomes and independent `VINE1`/`Gret1`/`Tvv1` amplicon datasets reveals how polymorphic TE insertions—resolved into intact LTRs versus solo-LTRs—drive allele-specific CHG/CHH methylation spreading and cis-regulatory expression shifts in heterozygous cultivated grapevines.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Plant genomics / Epigenomics & evolutionary genomics**（植物表观与群体基因组学 Q1，不点名具体期刊）。
+- Original research article, plant epigenomics and evolutionary genomics（原创研究论文，植物表观基因组学与演化基因组学）。
 
 ## 3. Expected results
 

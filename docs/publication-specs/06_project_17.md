@@ -10,9 +10,9 @@
 
 Filtering assembly-flip artifacts with read-backed error masks and same-genotype concordance, graph-based breakpoint genotyping across ~1,000 harmonised grapevine genomes identifies polymorphic megabase-scale inversions that suppress local recombination and show population differentiation across cultivated and wild lineages.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Evolutionary genomics / Plant population genomics**（演化与群体基因组学 Q1，不点名具体期刊）。
+- Original research article, evolutionary genomics and plant population genomics（原创研究论文，演化基因组学与植物群体基因组学）。
 
 ## 3. Expected results
 

@@ -13,9 +13,9 @@
 
 Calibrated against 72 paired long- and short-read grapevine genomes, a genome-wide short tandem repeat (STR) catalogue reveals distinct stepwise-mutation dynamics between clonal cultivars and sexual wild populations and identifies allele-specific expression STR (eSTR) loci in highly heterozygous grapevine tissues.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Plant genomics / Evolutionary & population genomics**（植物演化与群体基因组学 Q1，不点名具体期刊）。
+- Original research article, plant evolutionary and population genomics（原创研究论文，植物演化与群体基因组学）。
 
 ## 3. Expected results
 

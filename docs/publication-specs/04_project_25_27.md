@@ -12,9 +12,9 @@
 
 Using a CDS-decontaminated, cross-tool-curated Vitaceae TE library (`Vitaceae_TElib_v1`) across 250+ primary assemblies, phylogenetic generalised least squares modelling separates recent *Gypsy* burst dynamics from *Ne*-dependent solo-LTR removal as distinct drivers of genome size variation across *Vitis* and outgroup Vitaceae genera.
 
-## 2. Target venue tier
+## 2. Paper type
 
-- **Q1 — Evolutionary genomics / Plant comparative genomics**（演化与比较基因组学 Q1，不点名具体期刊）。
+- Original research article, evolutionary genomics and plant comparative genomics, with a versioned TE library released as an open resource（原创研究论文，演化基因组学与植物比较基因组学，附版本化 TE 文库作为开放资源）。
 
 ## 3. Expected results
 
