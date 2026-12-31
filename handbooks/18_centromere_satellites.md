@@ -50,7 +50,8 @@ mkdir -p ~/vod_work/p18 && cd ~/vod_work/p18
 ### Day 4 · Read-based abundance and CENH3 / 第 4 天：基于读长的丰度与 CENH3
 
 ```bash
-kmc -k21 -t8 -m16 @muscadinia_reads.lst muscadinia_k21 muscadinia_kmc_tmp
+# KMC takes one input file, then the output prefix, then a directory for temporary files
+kmc -k21 -t8 -m16 muscadinia_reads.fq.gz muscadinia_k21 muscadinia_kmc_tmp
 # map Chardonnay CENH3 ChIP-seq and input, then call enriched regions
 ```
 

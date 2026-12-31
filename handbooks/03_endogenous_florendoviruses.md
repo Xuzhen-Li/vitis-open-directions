@@ -44,7 +44,11 @@ diamond blastx -d caulimovirid_seeds.dmnd -q pn_t2t_chunks.fa -o pn_hits.tsv --e
 ### Day 3–4 · Merge hits into insertions and define loci / 第 3–4 天：把命中合并为插入并定义位点
 
 ```bash
-sort -k1,1 -k4,4n pn_hits.bed | bedtools merge -d 8000 -c 4 -o distinct -i - > pn_insertions.bed
+# pn_hits.tsv is DIAMOND blastx tabular output (default outfmt 6):
+# qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore
+# Here the query is a genome chunk, so columns 7 and 8 are coordinates on that chunk.
+# If the query was split into chunks, add each chunk's offset before merging. Start < end.
+awk 'BEGIN{OFS="\t"} {s=$7; e=$8; if (s>e) {t=s; s=e; e=t} print $1, s, e, $2}' pn_hits.tsv | sort -k1,1 -k2,2n | bedtools merge -d 8000 -c 4 -o distinct -i - > pn_insertions.bed
 bedtools slop -b 20000 -i pn_insertions.bed -g pn_t2t.chrom.sizes > pn_insertions_flanks.bed
 ```
 

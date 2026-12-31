@@ -11,7 +11,7 @@ Project page / 课题页: [README.md](../examples/vitis/projects/24-recombinatio
 
 ## 2. Why it can be done now / 为什么现在能做
 
-- **EN.** The project page marks this project `OPEN` for a population LD map. No 2025–2026 population-level LD recombination map of grapevine was found. A limited search is not proof, so do not present the result as the first such map. An earlier 2019 study of recombination in an interspecific hybrid exists (Delame 2019; DOI not rechecked [to confirm]).
+- **EN.** Audit class on the project page: `OPEN` for a population LD map. No 2025–2026 population-level LD recombination map of grapevine was found. A limited search is not proof, so do not present the result as the first such map. An earlier 2019 study of recombination in an interspecific hybrid exists (Delame 2019; DOI not rechecked [to confirm]).
 - **EN.** The updated plan estimates LD recombination with pyrho and pedigree recombination from families verified in project 23. The output feeds project 35.
 - **中文。** 课题页把本课题的群体 LD 图谱标为 `OPEN`。没有发现 2025–2026 年葡萄群体水平的 LD 重组图谱。有限的检索不能证明没有，因此不要把结果写成第一张这样的图谱。2019 年有一项种间杂种重组研究（Delame 2019；DOI 未再核对 [to confirm]）。
 - **中文。** 更新后的计划用 pyrho 估计 LD 重组，并用课题 23 核实的家系估计谱系重组。输出供给课题 35。
@@ -31,7 +31,7 @@ mkdir -p ~/vod_work/p24 && cd ~/vod_work/p24
 ### Day 2 · Phase and mask / 第 2 天：定相与掩膜
 
 ```bash
-SHAPEIT5_phase --input group.bcf --output group_phased.bcf --thread 16
+SHAPEIT5_phase_common --input group.bcf --output group_phased.bcf --thread 16
 ```
 
 - Phase on PN_T2T. Mask centromeres and low-mappability repeats (AM26).
@@ -55,7 +55,7 @@ SHAPEIT5_phase --input group.bcf --output group_phased.bcf --thread 16
 ### Day 5 · Maps and comparison / 第 5 天：图谱与比较
 
 ```bash
-pyrho optimize --vcfile group_phased.vcf --tablefile lookup_table.hdf5 --windowsize 50 --blockpenalty 50 --outfile group_rho.tsv
+pyrho optimize --vcffile group_phased.vcf --tablefile lookup_table.hdf5 --windowsize 50 --blockpenalty 50 --outfile group_rho.tsv
 ```
 
 - Estimate rho_LD per group and window. Follow the installed pyrho documentation for lookup tables.

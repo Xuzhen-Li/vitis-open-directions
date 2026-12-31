@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/10-arg-domestication-timing/README.md) · Support for / 支持: [handbook 17](17_large_inversions.md)
 
-**Status / 状态.** The project page marks this project `OPEN`. The earlier line was archived because its dating calibration failed. The updated plan says: do not restart direct dating. Ask about relative time and structure as support for project 17, using SINGER and POLEGON, and assess phasing error.
-课题页把本课题标为 `OPEN`。先前的路线因定年校准失败而归档。更新后的计划写明：不要重新开始直接定年。改为询问相对时间和结构，作为课题 17 的支持，使用 SINGER 和 POLEGON，并评估定相误差。
+**Status / 状态.** Audit class on the project page: `OPEN`. The earlier line was archived because its dating calibration failed. The updated plan says: do not restart direct dating. Ask about relative time and structure as support for project 17, using SINGER and POLEGON, and assess phasing error.
+课题页上的审查分类是 `OPEN`。先前的路线因定年校准失败而归档。更新后的计划写明：不要重新开始直接定年。改为询问相对时间和结构，作为课题 17 的支持，使用 SINGER 和 POLEGON，并评估定相误差。
 
 ## 1. Question in one sentence / 一句话科学问题
 
@@ -43,7 +43,7 @@ mkdir -p ~/vod_work/p10 && cd ~/vod_work/p10
 ### Day 3 · Phase and polarise / 第 3 天：定相与极化
 
 ```bash
-SHAPEIT5_phase --input unphased.bcf --output phased.bcf --thread 16
+SHAPEIT5_phase_common --input unphased.bcf --output phased.bcf --thread 16
 ```
 
 - Polarise with two or more outgroups (est-sfs, AM26). A single *Muscadinia* outgroup is deeply diverged and is never used alone.

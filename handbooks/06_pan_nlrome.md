@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/06-vitis-pan-nlrome/README.md) · Remainder moved to / 剩余部分移至: [handbook 34](34_vitis_paralog_resolved_cnv.md)
 
-**Status / 状态.** The project page marks this project `SCOOPED_OR_CROWDED`. Guo 2025 already built an NLR repertoire across 72 accessions, and Wang 2026 has a dedicated pan-NLRome section. The updated plan is to archive it or keep it only as a methods validation set. The usable remainder, the ratio of DNA copies to intact coding copies in NLR neighbourhoods, moves to project 34.
-课题页把本课题标为 `SCOOPED_OR_CROWDED`。Guo 2025 已在 72 份材料中建立 NLR 组成，Wang 2026 有专门的泛 NLR 组部分。更新后的计划是归档，或只保留为方法验证集。仍可用的部分，即 NLR 邻近区域中 DNA 拷贝与完整编码拷贝的比例，移到课题 34。
+**Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED`. Guo 2025 already built an NLR repertoire across 72 accessions, and Wang 2026 has a dedicated pan-NLRome section. The updated plan is to archive it or keep it only as a methods validation set. The usable remainder, the ratio of DNA copies to intact coding copies in NLR neighbourhoods, moves to project 34.
+课题页上的审查分类是 `SCOOPED_OR_CROWDED`。Guo 2025 已在 72 份材料中建立 NLR 组成，Wang 2026 有专门的泛 NLR 组部分。更新后的计划是归档，或只保留为方法验证集。仍可用的部分，即 NLR 邻近区域中 DNA 拷贝与完整编码拷贝的比例，移到课题 34。
 
 ## 1. Question in one sentence / 一句话科学问题
 
@@ -36,7 +36,8 @@ mkdir -p ~/vod_work/p06 && cd ~/vod_work/p06
 ### Day 2 · Annotate NLR loci / 第 2 天：注释 NLR 位点
 
 ```bash
-NLR-Annotator -i pn_t2t.fasta -o pn_nlr.txt -g pn_nlr.gff -x pn_nlr.xml
+# -x and -y are the motif and store files shipped with NLR-Annotator, not outputs
+java -jar NLR-Annotator-v2.0.jar -i pn_t2t.fasta -x mot.txt -y store.txt -o pn_nlr.txt -g pn_nlr.gff
 miniprot -t 16 --gff pn_t2t.fasta nlr_proteins.fa > pn_miniprot.gff
 ```
 
@@ -46,7 +47,7 @@ miniprot -t 16 --gff pn_t2t.fasta nlr_proteins.fa > pn_miniprot.gff
 ### Day 3 · Benchmark on cloned loci / 第 3 天：用已克隆位点做基准
 
 ```bash
-blastp -query cloned_nlr.fa -db haplotype_proteins.dmnd -outfmt 6 -evalue 1e-20 > cloned_recall.tsv
+diamond blastp -d haplotype_proteins.dmnd -q cloned_nlr.fa -o cloned_recall.tsv --outfmt 6 --evalue 1e-20
 ```
 
 - Measure recall on cloned grape loci (Run1, Rpv1, Run1.2, Run2.2, Rpv2) and RefPlantNLR.

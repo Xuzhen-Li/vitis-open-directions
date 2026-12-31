@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/12-convergent-domestication-cross-crop/README.md) · Paleopolyploid part moved to / 古多倍化基因部分移至: [handbook 38](38_vitaceae_paleologs.md)
 
-**Status / 状态.** The project page marks this project `PARTIAL_OVERLAP_REFRAME`. The updated plan says: leave archived. The paleopolyploid-gene part of the cross-crop comparison is taken up by project 38.
-课题页把本课题标为 `PARTIAL_OVERLAP_REFRAME`。更新后的计划写明保持归档。跨作物比较中的古多倍化基因部分由课题 38 承接。
+**Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. The updated plan says: leave archived. The paleopolyploid-gene part of the cross-crop comparison is taken up by project 38.
+课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。更新后的计划写明保持归档。跨作物比较中的古多倍化基因部分由课题 38 承接。
 
 ## 1. Question in one sentence / 一句话科学问题
 

@@ -1,7 +1,10 @@
 # Hands-on handbooks, continued · 上手操作手册（续）
 
-This page continues the [handbook index](README.md) with six more projects. The six parts of each handbook are the same as in the index.
-本页接续[手册索引](README.md)，再增加六个课题。每份手册的六个部分与索引中说明的相同。
+The full index is [handbooks/README.md](README.md). It lists all 38 projects, 01–38.
+完整索引是 [handbooks/README.md](README.md)，列出全部 38 个课题（01–38）。
+
+This page keeps the six handbooks that were added in the second batch, so older links to this page still work.
+本页保留第二批加入的六份手册，这样指向本页的旧链接仍然可用。
 
 | Handbook | Project page | Depends on |
 |---|---|---|
@@ -21,4 +24,5 @@ This page continues the [handbook index](README.md) with six more projects. The 
 | [25 · 在葡萄上比较 TE 注释方法](25_te_annotation_methods.md) | [25](../examples/vitis/projects/25-te-annotation-methods/README.md) | 28 |
 | [27 · 基于模型的 TE 与串联重复分析](27_model_based_te_and_tandem_repeats.md) | [27](../examples/vitis/projects/27-model-based-te-and-tandem-repeats/README.md) | 25, 28 |
 
-Not yet covered / 尚未覆盖: projects 01–04, 06, 07, 09–12, 15, 16, 18–24 and 26.
+Open questions between handbooks and project pages are listed in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+手册与课题页之间的待确认问题列在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)。

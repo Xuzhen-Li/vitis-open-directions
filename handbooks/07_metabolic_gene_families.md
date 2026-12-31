@@ -3,8 +3,8 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/07-metabolic-gene-families/README.md) · Example loci reused in / 作为示例位点用于: [handbook 34](34_vitis_paralog_resolved_cnv.md), [handbook 35](35_vitis_gene_conversion.md)
 
-**Status / 状态.** The project page marks this project `SCOOPED_OR_CROWDED` and says: leave archived. STS and TPS arrays serve as example loci in projects 34 and 35. Petersen 2026 finds that TPS expression rather than copy number explains aroma differences, and Lin 2026 resolves haplotype-specific TPS expression in Riesling.
-课题页把本课题标为 `SCOOPED_OR_CROWDED`，并写明保持归档。STS 和 TPS 阵列作为课题 34 和 35 的示例位点。Petersen 2026 发现解释香气差异的是 TPS 表达而不是拷贝数，Lin 2026 解析了雷司令中单倍型特异的 TPS 表达。
+**Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived. STS and TPS arrays serve as example loci in projects 34 and 35. Petersen 2026 finds that TPS expression rather than copy number explains aroma differences, and Lin 2026 resolves haplotype-specific TPS expression in Riesling.
+课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明保持归档。STS 和 TPS 阵列作为课题 34 和 35 的示例位点。Petersen 2026 发现解释香气差异的是 TPS 表达而不是拷贝数，Lin 2026 解析了雷司令中单倍型特异的 TPS 表达。
 
 ## 1. Question in one sentence / 一句话科学问题
 

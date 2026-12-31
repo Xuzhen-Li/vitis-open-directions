@@ -3,6 +3,9 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/01-telomere-and-interstitial-telomeric-repeats/README.md) · [STATUS.md](../examples/vitis/projects/01-telomere-and-interstitial-telomeric-repeats/STATUS.md) · Shared with / 共用: [handbook 28](28_hq_genome_inclusion_panels.md), project 18
 
+**Status / 状态.** The project page carries an **Archived / Closed (2026-12-16)** banner: the confirmatory telomere scan is closed because the decoy-motif control did not pass, and the folder is continued by project 18 only for an interstitial-telomere check after that project passes its gate. The later audit on the same page is `OPEN` and says to keep the scan closed until a new preregistered pilot passes. This handbook follows that pilot. It does not reopen the closed scan.
+课题页顶部有 **Archived / Closed (2026-12-16)** 标记：确证性端粒扫描已关闭，原因是诱饵基序对照没有通过；该文件夹只由课题 18 在其门槛通过后，用于间质端粒检查。同一页后面的审查标为 `OPEN`，并要求在新的预注册试点通过之前保持扫描关闭。本手册按该试点写，不重新打开已关闭的扫描。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** How much do telomere array lengths and the positions of interstitial telomeric sequences (ITS) vary among grape haplotypes, and are ITS clusters found where karyotype changes are known, such as the *Vitis* chr7 fusion point?
@@ -23,8 +26,11 @@ Project page / 课题页: [README.md](../examples/vitis/projects/01-telomere-and
 
 ```bash
 mkdir -p ~/vod_work/p01 && cd ~/vod_work/p01
+# set REPO to the local clone of this repository
+: "${REPO:?set REPO to the local clone}"
 # start from the project 28 primaries, or from the DS16 snapshot
-awk -F'\t' 'NR>1 && $3=="Chromosome"{print $1"\t"$4"\t"$2}' path/to/assemblies_vitaceae_ncbi_20261114.tsv > chr_level.tsv
+# snapshot in this repository; line 1 is a comment, line 2 is the header
+awk -F'\t' 'NR>2 && $3=="Chromosome"{print $1"\t"$4"\t"$2}' "$REPO/examples/vitis/data/assemblies_vitaceae_ncbi_20261114.tsv" > chr_level.tsv
 wc -l chr_level.tsv
 ```
 
