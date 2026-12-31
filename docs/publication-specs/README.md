@@ -1,0 +1,3 @@
+# Publication specs
+
+This folder holds publication specs for eight priority grapevine projects in this repository: 28, 08, 31, 25+27, 05+29, 17, 14 and 34. For each project, a spec sets out the expected results, an outline of the manuscript, the main figures and supplementary items, and the conclusions the results would support. It also lists the tasks needed to fill the remaining gaps, so the work can be run step by step and assembled into a manuscript, supplementary material, figures and conclusions. The specs are written in Chinese. Start with [00_INDEX.md](00_INDEX.md); the task list is [TASKS_FOR_AI.tsv](TASKS_FOR_AI.tsv), and identifier checks are in [VERIFICATION.md](VERIFICATION.md).
