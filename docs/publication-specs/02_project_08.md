@@ -1,80 +1,86 @@
 # 课题 08：公开重测序群体的统一样本身份表（可投稿规格）
 
 - **状态**：OPEN（Tier 0 底座，全部群体遗传与分型课题的硬前提）
-- **投稿定位**：数据资源与群体清洗基准论文（亦可作为大型群体研究的核心资源底座先行发布）
-- **跨物种参照**：Urrestarazu et al. 2016 (*BMC Plant Biology*, `doi:10.1186/s12870-016-0818-0`, 欧洲苹果种质库跨集合克隆与同物异名清洗)
+- **定位**：群体遗传数据资源与样本身份清洗基准论文
+- **跨物种参照**：Urrestarazu et al. 2016 (*BMC Plant Biology*, `doi:10.1186/s12870-016-0818-0`, 欧洲苹果种质库跨集合克隆与同物异名清洗)；葡萄种质元数据数字化对照 Vezzulli et al. 2026 (*Sci Data*, `doi:10.1038/s41597-026-08482-8`)
 
 ---
 
 ## 1. One-sentence claim
 
-Joint calling and kinship-based deduplication across ~1,000–1,200 public grapevine whole-genome resequencing runs resolve pervasive cross-study clonal synonyms, cryptic second-degree pedigree networks, and BioProject batch artifacts into three versioned sample panels (`panel_dedup_clone`, `panel_unrelated_2nd`, and `panel_single_callset`).
+Uniform read-level joint calling and ancestry-stratified kinship deduplication across ~1,000+ public grapevine whole-genome resequencing runs resolve cross-study clonal synonyms, cryptic second-degree pedigree networks, and BioProject batch artifacts into three versioned sample panels (`panel_dedup_clone`, `panel_unrelated_2nd`, and `panel_single_callset`).
 
-## 2. Paper type
+## 2. Scientific domain & positioning
 
-- Data resource and benchmark paper, plant population genetics: population genetics data resources（数据资源与基准论文，植物群体遗传学：群体遗传数据资源）。
+- **Plant genomics / Population genetics data resources & methodology**（群体数据资源与方法基准论文）。
 
 ## 3. Expected results
 
 - **若成立（Positive outcome）**：
-  1. 跨 DS10 (`PRJNA393611`)、DS12 (`PRJNA994294`)、DS02 (`PRJEB95058`) 等公开 WGS 队列统一比对 `PN40024.v5` (`GCF_030704535.1`) 并联合分型后，跨数据集已知同名克隆（如 Pinot Noir、Cabernet Sauvignon、Chardonnay）的 `KING` 克隆簇召回率 ≥ 98%，同时识别出未标注的同物异名（synonyms）与同名异物（homonyms）。
-  2. `panel_unrelated_2nd` 中任意两样本 `KING` kinship 严格 < 0.0884；在中性位点 PCA 中，前两个主成分由地理与驯化结构主导，BioProject 批次解释方差 < 5%。
-  3. 定量展示「把经 MAF 过滤的现成变异集 `PRJEB123002` 与自 call WGS 硬拼」对稀有等位频谱（SFS）、$F_{ST}$ 和 `ADMIXTURE` 造成的系统偏差，证明严禁混并的必要性。
+  1. 跨 DS10 (`PRJNA393611`, 实测 476 runs)、DS12 (`PRJNA994294`, 实测 324 runs)、DS02 (`PRJEB95058`, 实测 205 samples / 206 runs) 及增量 `PRJNA1224223` (实测 47 runs) 合计约 1,052 份公开 WGS 统一比对 `PN40024.v5` (`GCF_030704535.1`) 并联合分型，先按物种/大洲亚群分层（解决跨种混跑 `KING` 因群体结构导致 kinship 虚高的统计偏倚），再结合 `PC-Relate` 与 `KING` 完成克隆与亲缘识别；跨数据集已知同名克隆召回率 ≥ 98%（参照 Urrestarazu 2016 苹果跨库重复清洗精度）。
+  2. `panel_unrelated_2nd` 在各亚群内部及全样本 `PC-Relate` 校正后任意两样本 kinship 严格 < 0.0884（二级亲缘理论下界 $2^{-3.5}$）；中性位点 PCA 前两主成分由地理与驯化结构主导，BioProject 批次解释方差（PERMANOVA $R^2$）< 5%。
+  3. 定量展示把 MAF 预过滤现成变异集 `PRJEB123002` 与自 call WGS 硬拼对折叠频谱（folded SFS）、Tajima's D 与 $F_{ST}$ 造成的系统偏差，并说明为何严禁混并。
 - **若否定（Negative / fallback outcome）**：
-  1. 若 2026 年底新公开批次（如 `PRJNA1224223`、`PRJNA1557274`）因捕获或平台偏倚导致批次解释方差 > 15%，直接将其隔离为独立验证队列，不并入主面板。
-  2. 若受限队列 DS11（Dong 2023, 3,525 份）继续无法获取，完全不等待 DS11，先以约 1,000 份干净公开 WGS 冻结 v1 面板并投稿，未来解锁再发 v2。
+  1. 若 `PRJNA1224223` 等新批次因测序平台或文库构建导致 PERMANOVA 批次方差 > 15% 或映射率系统偏低，将其隔离为独立验证队列，不并入主面板。
+  2. 受限队列 DS11（Dong 2023, 3,525 份）与零公开读长占位号 `PRJNA1557274` 均不阻塞 v1；先以实测可下载的 ~1,005–1,052 份干净公开 WGS 冻结 v1。
 
 ## 4. Paper skeleton
 
-- **Working title**: A Harmonised Identity Table and Kinship-Filtered Sample Panels for Public Grapevine Whole-Genome Resequencing
+- **Working title**: A Harmonised Identity Table and Ancestry-Stratified Kinship Panels for Public Grapevine Whole-Genome Resequencing
 - **Abstract beats**:
-  - **Background**：过去十年积累了上千份公开葡萄重测序数据，涵盖栽培品种、欧洲与东亚/北美野生种及砧木，但分散在十余个 BioProject，命名混乱且存在大量营养繁殖克隆重复。
-  - **Gap**：不同研究各自使用不同参考基因组和过滤口径，缺少跨项目统一的克隆去重与亲缘网络表，且常把经 MAF 预过滤的现成 VCF 与原始 WGS 混用，扭曲频谱与选择信号。
-  - **Method**：将公开原始 WGS 统一比对至 `PN40024.v5` 并做单一口径联合分型，结合 `KING` 亲缘矩阵、`VIVC` 系谱核对与批次方差分解，冻结三套版本化面板。
-  - **Main results**：(1) 识别并归并跨项目克隆簇与错标样本，为每簇选出高深度低污染代表株；(2) 构建严格去除二级亲缘（`KING < 0.0884`）的无亲缘子集，消除 PCA 与选择扫描中的家系伪峰；(3) 定量证明混并 `PRJEB123002` 与自 call WGS 会严重扭曲 SFS 与 Tajima's D。
-  - **Significance**：为 STR、大倒位、TE 多态、重组图谱与古 DNA 现代参考面板提供干净、可复现的样本身份底座。
+  - **Background**：公开库已积累逾千份葡萄全基因组重测序数据，横跨栽培品种、欧洲与东亚/北美野生种及砧木，但分散在多个 BioProject，命名混乱且营养繁殖克隆重复严重。
+  - **Gap**：现有研究各自使用不同参考基因组和过滤口径，既缺乏跨项目克隆去重与亲缘清洗表，也常忽视跨种结构对 `KING` 亲缘估计的膨胀，或把 MAF 预过滤的 `PRJEB123002` 与原始 WGS 混拼。
+  - **Method**：统一从原始 FASTQ/CRAM 比对至 `PN40024.v5` 并单一口径联合分型，采用「先亚群分层 + `PC-Relate` / `KING` 双核验」构建亲缘网，对接 `VIVC` 与 Vezzulli 2026 种质元数据核对同物异名，冻结三套版本化面板。
+  - **Main results**：(1) 在 1,000+ 份实测可下载 WGS 中识别跨项目克隆簇、同物异名与错标样本，为每簇选出高深度低污染代表株；(2) 展示全局未校正 `KING` 在跨种葡萄样本上的 kinship 虚高，并给出经 `PC-Relate` 校正的严格无二级亲缘面板；(3) 定量证明混并 `PRJEB123002` 与自 call WGS 会严重扭曲 SFS 与 Tajima's D。
+  - **Significance**：为下游 STR、大倒位、TE 多态、重组图谱与古 DNA 现代参考提供干净、可复现的样本底座。
 - **Main figures (F1–F4)**:
-  - **F1**：公开葡萄重测序数据全景与测序质量审计。面板：A) 各 BioProject 样本量、深度、比对率与污染率分布；B) 地理来源与分类群覆盖图；C) 跨项目同名异物与同物异名检出统计。
-  - **F2**：全样本 `KING` 亲缘网络与克隆去重结构。面板：A) Kinship vs IBS0 散点图（标注 `PRJNA1244791` 三口之家阳性对照）；B) 核心栽培品种亲缘网络与最大克隆簇；C) 跨数据集已知克隆召回率验证。
-  - **F3**：批次效应审计与「混并预过滤 VCF」陷阱量化。面板：A) 清洗前 vs 清洗后中性位点 PCA（按 BioProject 着色，批次方差 < 5%）；B) 合并 `PRJEB123002` 与自 call WGS 导致的 SFS 与 Tajima's D 偏移对照；C) 去克隆与去二级亲缘前后全基因组选择扫描假阳性峰对比。
-  - **F4**：三套版本化面板规格与下游课题路由图。面板：A) `panel_dedup_clone`、`panel_unrelated_2nd`、`panel_single_callset` 样本量与分类群构成；B) 下游 7 个课题（`14, 17, 23, 24, 31, 34, 35`）面板调用决策树。
+  - **F1**：1,000+ 份公开葡萄 WGS 质量与元数据审计。面板：A) 各 BioProject 实测样本量、测序深度、比对率与污染率分布；B) 地理来源与分类群覆盖；C) 对照 `VIVC` 与 Vezzulli 2026 检出的同物异名与同名异物统计。
+  - **F2**：亚群分层 + `PC-Relate`/`KING` 亲缘网络与克隆去重。面板：A) 未校正全局 `KING` vs `PC-Relate` 校正后的 Kinship–IBS0 对比（标注 `PRJNA1244791` 三口之家阳性对照及跨种虚高纠偏）；B) 核心栽培品种亲缘网络与最大克隆簇；C) 跨数据集已知克隆召回率验证。
+  - **F3**：批次效应审计与混并 `PRJEB123002` 陷阱量化。面板：A) 清洗前后中性位点 PCA（按 BioProject 着色，附 PERMANOVA $R^2$）；B) 混并 `PRJEB123002` 与自 call WGS 的 SFS 和 Tajima's D 偏移；C) 去克隆与去二级亲缘前后选择扫描假阳性峰对比。
+  - **F4**：三套版本化面板规格与下游课题路由。面板：A) 三套面板样本量、深度分布与分类群构成；B) 下游 7 个课题（`14, 17, 23, 24, 31, 34, 35`）面板调用与最低深度决策树。
 - **Supplementary figures / tables**:
-  - **Table S1**：全量公开 WGS runinfo、测序深度、比对率、倍性/污染异常与质控通过标志。
-  - **Table S2**：克隆簇归并表（每簇成员、跨项目同物异名、`VIVC` 编号对照、选定代表株）。
+  - **Table S1**：全量实测 WGS runinfo、深度、比对率、倍性/污染异常与质控标志。
+  - **Table S2**：克隆簇归并表（成员、跨项目同物异名、`VIVC` 编号对照、选定代表株）。
   - **Table S3**：疑似错标/同名异物样本警示清单。
   - **Table S4**：三套冻结面板文件清单与 `SHA256SUMS`。
-  - **Figure S1**：按测序深度分层的杂合度与缺失率敏感性曲线。
-  - **Figure S2**：北美野生 vs 欧洲栽培阴性对照对的 `KING` 分布（零假阳性合并验证）。
+  - **Figure S1**：按测序深度分层的杂合度、缺失率与单倍型基因型质量敏感性曲线。
+  - **Figure S2**：北美野生 vs 欧洲栽培阴性对照对的 `PC-Relate` 与 `KING` 分布对比。
 - **Results section outline**:
-  1. *Uniform read-level processing and sample QC across public BioProjects*：原始公开数据里有多少低深度、高污染或元数据缺失样本？
-  2. *Clonal redundancy, synonyms, and homonyms across collections*：不同项目之间重复测了多少同一品种？哪些样本贴错了标签？
-  3. *Pedigree structure and batch-effect control*：二级亲缘网和 BioProject 批次如何影响 PCA 与选择扫描？混用 `PRJEB123002` 的具体代价是什么？
-  4. *Three versioned panels ready for downstream analyses*：三套冻结面板的组成、校验和与使用边界是什么？
+  1. *Uniform read-level processing and sample QC across 1,000+ public WGS runs*：实测可下载的公开队列里有多少低深度、高污染或元数据缺失样本？
+  2. *Clonal redundancy, synonyms, and homonyms across collections*：不同项目重复测了多少同一品种？哪些样本贴错标签？
+  3. *Ancestry-stratified kinship estimation and batch-effect control*：跨种混跑 `KING` 会造成多少假亲缘？`PC-Relate` 与去批次后如何纠偏？混用 `PRJEB123002` 的代价是什么？
+  4. *Three versioned panels and depth-tiered subsets for downstream studies*：三套冻结面板的组成、校验和与使用边界是什么？
 - **Discussion points**:
-  1. 营养繁殖作物的群体遗传学必须先做克隆与二级亲缘清洗，否则有效样本量被严重高估。
-  2. 为什么「只下 VCF 拼接」在葡萄中行不通，必须坚持单一口径从 FASTQ/CRAM 起跑。
-  3. 公共库样本元数据（尤其 `VIVC` 编号与地理坐标）的系统性缺口及核对协议。
-  4. 局限：受限队列 DS11 未纳入 v1；部分东亚与中亚野生样本深度 < 10×，下游课题须按需再设深度门槛。
+  1. 营养繁殖作物的群体遗传学必须先做克隆与二级亲缘清洗，否则有效样本量与选择信号都会失真。
+  2. 跨亚种/跨种混合队列中必须使用结构稳健的 `PC-Relate` 或亚群内 `KING`，不能盲用全局 `KING`。
+  3. 为什么「只下 VCF 拼接」在葡萄中不可行，必须坚持单一口径从原始读长起跑。
+  4. 局限：受限队列 DS11 与零公开读长占位号 `PRJNA1557274` 暂未纳入 v1；部分野生样本深度 < 10×，下游课题须按需截取 ≥ 15× 子集。
 
 ## 5. AI-executable task list
 
 | Task ID | 输入路径 / 登录号 | 命令级工具 | 产出文件名 | 成功判据 | 失败则停 / 换路 |
 |---|---|---|---|---|---|
-| `P08-T1` | `PRJNA393611` (DS10), `PRJNA994294` (DS12), `PRJEB95058` (DS02), `PRJNA1244791` (trio), 增量 `PRJNA1224223` & `PRJNA1557274` `[待确认]` | `curl` (ENA filereport API) + Python 清洗脚本 | `wgs_runinfo_raw.tsv`, `wgs_runinfo_qc_candidates.tsv` | 所有 BioProject runinfo 拉取完整，去重 SRR/ERR，标清平台与预估深度 | 若 `PRJNA1224223`/`1557274` 深度 < 5× 或非 WGS，自动移出主队列 |
-| `P08-T2` | `wgs_runinfo_qc_candidates.tsv` + `PN40024.v5` (`GCF_030704535.1`) | `fastp`, `bwa-mem2 mem`, `samtools sort/markdup`, `mosdepth`, `GATK HaplotypeCaller` (GVCF) | `cram/*.cram`, `gvcf/*.g.vcf.gz`, `mapping_qc.tsv` | 先跑 chr18 试点通过；主队列覆盖度 ≥ 8× 且比对率 ≥ 85%；仅留 CRAM+gVCF 控制存储在 1–3 TB | 比对率 < 70% 或污染异常直接标记剔除；存储预警则按批次流式处理 |
-| `P08-T3` | 联合分型双等位中性 SNP VCF（LD 剪枝后） | `plink2 --indep-pairwise`, `king -b --related --degree 3`, `plink2 --pca` | `king_kinship.kin0`, `clone_clusters.tsv`, `batch_pca_variance.tsv` | `PRJNA1244791` PO kinship ≈ 0.25、IBS0 ≈ 0；已知克隆召回 ≥ 98%；北美 vs 欧洲阴性对照零误合并 | 若某新批次在 PCA 前 2 主成分方差 > 15%，将该 BioProject 隔离为独立验证队列 |
-| `P08-T4` | `clone_clusters.tsv` + `king_kinship.kin0` + `mapping_qc.tsv` | Python 最大独立集脚本（优先留深度最高、污染最低）+ `sha256sum` | `panel_dedup_clone.tsv`, `panel_unrelated_2nd.tsv`, `panel_single_callset.tsv`, `SHA256SUMS` | `panel_unrelated_2nd` 两两 kinship 严格 < 0.0884；三表无交叉 ID 冲突 | 若无亲缘子集样本数 < 200，输出 1st vs 2nd degree 敏感性表供复核 |
+| `P08-T1` | 实测可下载队列：`PRJNA393611` (476), `PRJNA994294` (324), `PRJEB95058` (205), `PRJNA1244791` (57, trio), `PRJNA1224223` (47)；排除 `PRJEB123002` 与零读长 `PRJNA1557274` | `curl` (ENA filereport API) + Python 清洗脚本 | `wgs_runinfo_raw.tsv`, `wgs_runinfo_qc_candidates.tsv` | 拉齐 ≥ 1,000 份实测可下载 Illumina WGS，去重 SRR/ERR，标清预估深度 | 若 `PRJNA1224223` 预估深度 < 5× 或非 WGS，移出主队列 |
+| `P08-T2` | `wgs_runinfo_qc_candidates.tsv` + `PN40024.v5` (`GCF_030704535.1`) | `fastp`, `bwa-mem2 mem`, `samtools sort/markdup`, `mosdepth`, `GATK HaplotypeCaller` / `DeepVariant` (GVCF) + 按 5 Mb 窗口并行 `GLnexus` 联合分型 + Python 等位深度比多倍体筛查 | `cram/*.cram`, `gvcf/*.g.vcf.gz`, `mapping_qc.tsv`, `polyploid_excluded.tsv` | chr18 试点通过；深度 ≥ 8×；**按分类群分层比对率门槛**（*V. vinifera* ≥ 85%，北美/东亚野生 *Vitis* ≥ 75%，*Muscadinia* 单独标注不按 *Euvitis* 误删）；疑似多倍体单列 `polyploid_excluded.tsv` | 远低于同分类群下限或污染异常剔除；`GLnexus` 内存吃紧缩小窗口至 2 Mb |
+| `P08-T3` | 联合分型双等位中性 SNP VCF（LD 剪枝后） | `plink2 --indep-pairwise`, `plink2 --pca`, R `GENESIS` (`pcair` + `pcrelate`), 分亚群 `king -b --related --degree 3`, R `vegan::adonis2` (PERMANOVA) | `pcrelate_kinship.tsv`, `king_within_clade.kin0`, `clone_clusters.tsv`, `batch_permanova.tsv` | `PRJNA1244791` PO kinship ≈ 0.25、IBS0 ≈ 0；跨项目已知克隆召回 ≥ 98%；主面板 BioProject PERMANOVA $R^2 < 5\%$ | 若某新批次 PERMANOVA $R^2 > 15\%$，将该 BioProject 隔离为独立验证队列 |
+| `P08-T4` | `clone_clusters.tsv` + `pcrelate_kinship.tsv` + `mapping_qc.tsv` | Python 最大独立集脚本（优先留深度最高、污染最低，同步产出 `>=15x` 高深度子集标志）+ `sha256sum` | `panel_dedup_clone.tsv`, `panel_unrelated_2nd.tsv`, `panel_single_callset.tsv`, `SHA256SUMS` | `panel_unrelated_2nd` 两两 `PC-Relate` kinship 严格 < 0.0884；三表无交叉 ID 冲突 | 若无亲缘子集样本数 < 200，输出 1st vs 2nd degree 敏感性表供复核 |
 
 ## 6. Data & methods already locked
 
-- **核心公共 WGS**：`PRJNA393611` (DS10, 472 份)、`PRJNA994294` (DS12)、`PRJEB95058` (DS02)、`PRJNA1244791` (三口之家阳性对照)。
-- **明确禁混并数据集**：`PRJEB123002` / `PRJEB123033`（已 MAF 过滤，严禁与自 call WGS 合并用于 SFS/中性检验，仅作批次陷阱对比）。
-- **2026 增量待核验 WGS**：`PRJNA1224223`（47 runs, 2026-12-07）与 `PRJNA1557274`（中亚 WGS, 2026-11-17），品种清单与深度 `[待确认]`。
-- **外部系谱与文献**：`VIVC` (`https://www.vivc.de/`, HTTP 200 已核)；de Miguel et al. 2026 (`doi:10.64898/2026.07.31.742002`)；Urrestarazu et al. 2016 (`doi:10.1186/s12870-016-0818-0`)。
+- **实测可下载核心 WGS（2026-12-31 ENA Portal API 实核）**：`PRJNA393611` (476 runs/samples)、`PRJNA994294` (324 runs/samples)、`PRJEB95058` (206 runs / 205 samples)、`PRJNA1244791` (182 runs / 57 samples，含三口之家 WGS+WGBS+RNA-seq)、`PRJNA1224223` (47 runs/samples，具体品种清单待 `P08-T1` 展开 `[待确认]`)。
+- **禁混并集与零数据占位号**：`PRJEB123002` / `PRJEB123033`（已 MAF 过滤，严禁并入主 callset，仅作批次陷阱实验）；`PRJNA1557274`（2026-12-31 实测 ENA 与 NCBI 均为 0 runs `[待确认]`，已移出主队列）。
+- **外部系谱与文献**：`VIVC` (`https://www.vivc.de/`, HTTP 200)；Vezzulli et al. 2026 (*Sci Data*, `doi:10.1038/s41597-026-08482-8`)；de Miguel et al. 2026 (`doi:10.64898/2026.07.31.742002`)；Urrestarazu et al. 2016 (`doi:10.1186/s12870-016-0818-0`)。
 
 ## 7. Handoff to existing Jason repos
 
-- **`vitis-popgen`**：三套冻结面板直接作为上游样本元数据表。**注意**（按 `CROSS_REPO_INTEGRATION.md`）：`vitis-popgen` 中的 `01b_clone_dedup.py` 是教学 toy script（并非 `KING`），生产步骤必须直接调用上游 `KING` 与 `PLINK2`。
-- **`qbar`**：用 `panel_unrelated_2nd` 跑 `ADMIXTURE` 并用 `qbar` 绘制群体结构条图。
-- **`grapevine-adna`**：直接复用 `panel_dedup_clone` 作为现代葡萄参考面板。
-- **`grapevine-chip`**：仅统计目标芯片位点与本面板的重叠度作参考，不作全基因组过滤条件。
+- **`vitis-popgen`**：三套冻结面板直接作为上游样本元数据表。**生产边界**（按 `CROSS_REPO_INTEGRATION.md`）：`01b_clone_dedup.py` 是教学 toy script，生产步骤直接调用上游 `GENESIS` (`PC-Relate`)、`KING` 与 `PLINK2`。
+- **`qbar`**：用 `panel_unrelated_2nd` 跑 `ADMIXTURE` 并用 `qbar` 出群体结构条图。
+- **`grapevine-adna`**：复用 `panel_dedup_clone` 作为现代参考面板。
+- **`grapevine-chip`**：仅统计目标位点重叠度作参考，不作全基因组过滤。
+
+## 8. Known risks and open objections
+
+- **跨项目真实测序深度不均（8×–30×）**：即使统一比对和联合分型，低深度样本（8×–12×）在高杂合葡萄上仍存在轻微杂合等位丢失（allelic dropout）。因此所有面板必须附带 `depth_ge15x` 标志，供对基因型精度敏感的课题（`31`, `34`）直接切高深度子集。
+- **公共元数据与 `VIVC` 命名脱节**：部分 SRA 样本仅标品种俗名或编号，无 `VIVC` ID；只能靠基因型聚类与已知参照株反推，无法核实的部分保留为 `unmatched_accession` 而不强行贴标。
+- **约 10^4 CPU-h 联合分型算力与内存瓶颈**：千人级单窗口 `GATK GenomicsDBImport` 易内存溢出，已改为按 5 Mb 窗口并行 `GLnexus`（或分块联合分型）并强制 chr18 试点先行。
+- **少数栽培无核/巨峰系多倍体品种**：通过杂合等位深度比（0.33/0.67 或 0.25/0.75 峰）提前检出并单列 `polyploid_excluded.tsv`，防止破坏二倍体 `PC-Relate`/`KING` 假设。
