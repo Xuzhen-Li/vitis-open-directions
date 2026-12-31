@@ -18,7 +18,14 @@ Project page / 课题页: [README.md](../examples/vitis/projects/38-vitaceae-pal
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Create `~/vod_work/p38` first. Day-1 output: `published_check.md` recording what Wang 2026 already reports about γ retention, and the chosen chromosome-level assemblies. Do not start the analysis before `published_fulltext_checked == 1`.
+- **开始第一天之前。** 先建立 `~/vod_work/p38`。第一天的输出：`published_check.md`，记录 Wang 2026 已经报告的 γ 保留情况，以及选定的染色体级组装。在 `published_fulltext_checked == 1` 之前不要开始分析。
+
 ### Day 1 · Read the published source and choose assemblies / 第 1 天：阅读已发表来源并选择组装
+
+```bash
+mkdir -p ~/vod_work/p38 && cd ~/vod_work/p38
+```
 
 - **Gate G1:** read the published Wang 2026 Nature Plants full text and supplement named on the project page, and record what it already reports about γ retention. `published_fulltext_checked == 1` before analysis.
 - Choose chromosome-level assemblies from rule D (project 28); exclude unphased polyploid Vitaceae assemblies.

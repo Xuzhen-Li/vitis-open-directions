@@ -24,6 +24,9 @@ The older question on the page asks whether *Vitis* and *Muscadinia* use differe
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** The project stays paused. Day-1 output: `n_gate.tsv`, the N-base count in the candidate centromere interval. The count does not need TRASH. This handbook does not decide to resume the project.
+- **开始第一天之前。** 课题保持暂停。第一天的输出：`n_gate.tsv`，即候选着丝粒区间内的 N 碱基计数。这个计数不需要 TRASH。本手册不决定恢复该课题。
+
 ### Day 1 · Pause gate / 第 1 天：暂停门槛
 
 ```bash

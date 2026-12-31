@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/27-model-based-
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Set `REPO`. In the catalogue, column 3 is genus and column 5 is level. Day-1 output: the printed counts, then a reconciliation table against the 249 primaries of handbook 28.
+- **开始第一天之前。** 设置 `REPO`。目录中第 3 列是属，第 5 列是等级。第一天的输出：打印出的计数，然后是与手册 28 的 249 个主版本对照的表。
+
 ### Day 1 · Read the catalogue / 第 1 天：阅读目录
 
 ```bash

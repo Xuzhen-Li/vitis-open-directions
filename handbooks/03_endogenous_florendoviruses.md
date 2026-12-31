@@ -19,6 +19,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/03-endogenous-f
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Needs NCBI `datasets`. Day-1 output: `pn_t2t/` and a recorded seed-protein list. The exact seed set stays [待确认]; record every accession and do not invent the set. Later deliverables: seed list, insertion table per haplotype, locus table, presence/absence matrix.
+- **开始第一天之前。** 需要 NCBI `datasets`。第一天的输出：`pn_t2t/`，以及记录下来的种子蛋白列表。确切的种子集仍为 [待确认]；记录每一个登录号，不要自行编造。之后的交付物：种子清单、各单倍型插入表、位点表、有/无矩阵。
+
 ### Day 1 · Haplotypes and seed proteins / 第 1 天：单倍型和种子蛋白
 
 ```bash

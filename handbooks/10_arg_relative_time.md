@@ -24,10 +24,17 @@ The older question on the page asks what ARGs say about domestication timing and
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Input: the project 08 panels. Day-1 output: `sample_list.tsv`, one sample per clone group, using the preregistered selection. μ and g stay [待确认].
+- **开始第一天之前。** 输入是课题 08 的面板。第一天的输出：`sample_list.tsv`，按预注册的选择，每个克隆组一个样本。μ 和 g 仍为 [待确认]。
+
 ### Day 1 · Sample selection / 第 1 天：样本选择
 
 ```bash
 mkdir -p ~/vod_work/p10 && cd ~/vod_work/p10
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'sample\tclone_group\tpanel\n' > sample_list.tsv
+set +C
 # one sample per clone group, from the project 08 panels
 ```
 

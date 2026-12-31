@@ -19,6 +19,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/33-vitis-cellty
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: the control-sample lines, then `gai_della_targets.tsv`. A matched control title with `base_count` 0 is not a usable control. On 2027-01-01, SRR34726563 was such a control run.
+- **开始第一天之前。** 第一天的输出：对照样本行，然后是 `gai_della_targets.tsv`。标题匹配对照但 `base_count` 为 0 的 run 不能算可用对照。2027-01-01 时，SRR34726563 就是这样一条对照 run。
+
 ### Day 1 · Lock the GA/DELLA gene set and find control samples / 第 1 天：锁定 GA/DELLA 基因集并找出对照样本
 
 Pixie is a dwarf line derived from Pinot Meunier with the dominant gibberellin-insensitive VvGAI1 (DELLA) mutation, so cell-type gene sets are defined in that genotype.

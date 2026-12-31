@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/12-convergent-d
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Start from [DS21](../examples/vitis/data/DS21-other-crop-population-genomes/README.md). Day-1 output: `crop_table.tsv` with crop, panel, reference and domestication label. Accessions that are not fixed stay [待确认].
+- **开始第一天之前。** 从 [DS21](../examples/vitis/data/DS21-other-crop-population-genomes/README.md) 开始。第一天的输出：`crop_table.tsv`，包含作物、群体、参考基因组和驯化标签。尚未固定的登录号保持 [待确认]。
+
 Do not start a new cross-crop scan. If the archived plan is checked, use these steps only to see what project 38 still needs.
 不要启动新的跨作物扫描。如果核对归档计划，只用这些步骤看课题 38 还需要什么。
 
@@ -28,6 +31,10 @@ Do not start a new cross-crop scan. If the archived plan is checked, use these s
 
 ```bash
 mkdir -p ~/vod_work/p12 && cd ~/vod_work/p12
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'crop\tpanel\treference\tdomestication_label\taccession_status\n' > crop_table.tsv
+set +C
 ```
 
 - Confirm crops, panels, references and domestication labels from DS21. Record [待确认] where the accession is not fixed.

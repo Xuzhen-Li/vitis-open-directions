@@ -4,6 +4,8 @@ English | 中文见下
 
 Each handbook turns one project page into steps a person can start in the first week. The project pages stay the source for scope, gates and status; the handbooks add commands, inputs, outputs, deliverables and failure criteria. No handbook contains results.
 
+Before the first handbook, read [GETTING_STARTED.md](GETTING_STARTED.md) for the environment and for choosing a project. Day-1 inputs, outputs and stuck points are also collected in [FIRST_DAY_COMPANION.md](FIRST_DAY_COMPANION.md). Which day-1 checks were run, and which were only compared with documentation, is recorded in [DAY1_VERIFICATION_20270101.md](DAY1_VERIFICATION_20270101.md).
+
 All 38 projects have a handbook. Contradictions left for review are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). The six handbooks added in the second batch are also listed on [CONTINUED.md](CONTINUED.md).
 
 Every handbook has the same six parts:
@@ -74,6 +76,8 @@ Projects 01–38 all have handbooks.
 # 上手操作手册
 
 每份手册把一个课题页写成第一周就能开工的步骤。课题范围、门槛和状态仍以课题页为准；手册补充命令、输入、输出、交付物和失败判据。手册不含任何结果。
+
+读第一份手册之前，先看 [GETTING_STARTED.md](GETTING_STARTED.md)，了解环境和如何选择课题。第一天的输入、输出和容易卡住的地方也汇总在 [FIRST_DAY_COMPANION.md](FIRST_DAY_COMPANION.md)。哪些第一天检查实际运行过、哪些只与文档核对过，记录在 [DAY1_VERIFICATION_20270101.md](DAY1_VERIFICATION_20270101.md)。
 
 38 个课题都有手册。留给复核的矛盾列在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)。第二批加入的六份手册也列在 [CONTINUED.md](CONTINUED.md)。
 

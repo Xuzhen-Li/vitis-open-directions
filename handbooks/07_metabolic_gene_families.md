@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/07-metabolic-ge
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Inputs: haplotypes with QC (AM01, AM05), and reference proteins or family HMMs for STS, TPS, CCD and LOX. Day-1 output: `haplotype_qc.tsv` and `gene_name_map.tsv`. Keep the name map, because studies do not use the same gene names.
+- **开始第一天之前。** 输入：经过质控的单倍型（AM01、AM05），以及 STS、TPS、CCD、LOX 的参考蛋白或家族 HMM。第一天的输出：`haplotype_qc.tsv` 和 `gene_name_map.tsv`。保留名称对照，因为不同研究的基因名并不相同。
+
 Run only if the archived plan is reused as an example for projects 34 or 35.
 只有把归档计划作为课题 34 或 35 的示例复用时才运行。
 
@@ -28,6 +31,10 @@ Run only if the archived plan is reused as an example for projects 34 or 35.
 
 ```bash
 mkdir -p ~/vod_work/p07 && cd ~/vod_work/p07
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'haplotype\taccession\tqc\n' > haplotype_qc.tsv
+set +C
 ```
 
 - Collect haplotypes and QC them (AM01, AM05).

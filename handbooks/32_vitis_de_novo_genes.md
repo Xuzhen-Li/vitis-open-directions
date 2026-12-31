@@ -19,6 +19,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/32-vitis-de-nov
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** With the field list below, column 3 is `scientific_name` and column 6 is `base_count`. Day-1 output: the species summary, then `species_candidates.tsv`.
+- **开始第一天之前。** 使用下面的字段列表时，第 3 列是 `scientific_name`，第 6 列是 `base_count`。第一天的输出：物种汇总，然后是 `species_candidates.tsv`。
+
 ### Day 1 · Choose species and check RNA-seq coverage / 第 1 天：选物种并检查 RNA-seq 覆盖
 
 ```bash

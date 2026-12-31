@@ -3,7 +3,7 @@
 English | [中文](README.zh.md)
 
 
-Hands-on, week-1 steps for each project are in the [handbooks](handbooks/README.md).
+Hands-on, week-1 steps for each project are in the [handbooks](handbooks/README.md). Start with [getting started](handbooks/GETTING_STARTED.md) for the environment and for choosing a project. Day-1 inputs and stuck points are also collected in the [first-day companion](handbooks/FIRST_DAY_COMPANION.md).
 This repository lists 38 grapevine (*Vitis*) genomics research projects that use public data only. Each project page gives the question, the public datasets with verified accessions, the analysis steps, the planned figures and the rules for stopping. The same method can be applied to other species; the steps are in [framework/SPECIES_TRANSFER_GUIDE.md](framework/SPECIES_TRANSFER_GUIDE.md).
 
 The repository holds plans, not results. It does not ship analysis scripts or a Snakemake/Nextflow pipeline. The [cursor-project-kit](templates/cursor-project-kit/README.md) only checks that a project is locked and passes its preflight gate.

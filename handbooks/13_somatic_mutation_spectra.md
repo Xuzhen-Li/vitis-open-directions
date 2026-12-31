@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/13-somatic-muta
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** With the field list below, column 3 is `sample_title` and column 4 is `library_strategy`. Day-1 output: the filereports, then `clone_table.tsv`. Hold PRJNA847341 until its data type is confirmed.
+- **开始第一天之前。** 使用下面的字段列表时，第 3 列是 `sample_title`，第 4 列是 `library_strategy`。第一天的输出：各 filereport，然后是 `clone_table.tsv`。PRJNA847341 在数据类型确认前暂缓使用。
+
 ### Day 1 · Clone table / 第 1 天：克隆表
 
 ```bash
@@ -82,6 +85,7 @@ bcftools view -T ^mask.bed cultivar.vcf.gz -Oz -o cultivar.masked.vcf.gz
 - Fig. 3: spectra by cultivar, clone-level model.
 - Fig. 4: upper bound on the somatic rate from documented clone dates.
 - Table 1: per-clone call sets, LOH table, masks, callable bp and depth thresholds.
+- Deliverables: clone table, masks, per-clone call sets, LOH table, callable-base table.
 - 交付物：克隆表、掩膜、每个克隆的分型集、LOH 表、可调用碱基数表。
 
 ## 6. Common pitfalls and failure criteria / 常见坑与失败判据

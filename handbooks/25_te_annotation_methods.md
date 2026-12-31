@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/25-te-annotatio
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Needs NCBI `datasets`. Day-1 output: `pn_t2t/`, the Zenodo file list, and one environment file of software versions. If the Zenodo API returns HTTP 403, open doi:10.5281/zenodo.7751391 in a browser and copy the file names.
+- **开始第一天之前。** 需要 NCBI `datasets`。第一天的输出：`pn_t2t/`、Zenodo 文件列表，以及记录软件版本的一个环境文件。如果 Zenodo API 返回 HTTP 403，在浏览器中打开 doi:10.5281/zenodo.7751391 并抄下文件名。
+
 ### Day 1 · Inputs and published annotation / 第 1 天：输入与已发表注释
 
 ```bash

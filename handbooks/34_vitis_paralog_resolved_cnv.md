@@ -19,6 +19,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/34-vitis-paralo
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: the cloned source trees. Install from source, as noted below. Day-1 does not yet write `target_arrays.bed`; that is a later deliverable.
+- **开始第一天之前。** 第一天的输出：克隆下来的源码。按下面的说明从源码安装。第一天还不写出 `target_arrays.bed`；那是之后的交付物。
+
 ### Day 1 · Install and check collapse / 第 1 天：安装并检查塌缩
 
 ```bash

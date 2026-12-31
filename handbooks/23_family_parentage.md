@@ -20,10 +20,17 @@ Project page / 课题页: [README.md](../examples/vitis/projects/23-family-paren
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Input: the clone-collapsed sample table and the biallelic SNP set from project 08. Day-1 output: working copies of those two inputs, named as new files.
+- **开始第一天之前。** 输入是课题 08 按克隆合并的样本表和双等位 SNP 集。第一天的输出：这两份输入的工作副本，写成新文件。
+
 ### Day 1 · Samples and SNPs / 第 1 天：样本和 SNP
 
 ```bash
 mkdir -p ~/vod_work/p23 && cd ~/vod_work/p23
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'input_file\tsource_project\tpresent\n' > parentage_inputs.tsv
+set +C
 ```
 
 - Take the clone-collapsed sample table and biallelic SNP set from project 08.

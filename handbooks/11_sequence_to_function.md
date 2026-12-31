@@ -21,10 +21,17 @@ Project page / 课题页: [README.md](../examples/vitis/projects/11-sequence-to-
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Input: gene-level expression from project 19, or a rebuild with salmon and tximport. Day-1 output: `target_table.tsv`. If project 19 has no expression table yet, record that and do not invent values.
+- **开始第一天之前。** 输入：课题 19 的基因水平表达，或用 salmon 和 tximport 重建。第一天的输出：`target_table.tsv`。如果课题 19 还没有表达表，记下这一点，不要编造数值。
+
 ### Day 1 · Targets / 第 1 天：目标值
 
 ```bash
 mkdir -p ~/vod_work/p11 && cd ~/vod_work/p11
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'gene\ttissue\texpression_source\n' > target_table.tsv
+set +C
 ```
 
 - Take gene-level expression from project 19, or rebuild it with salmon and tximport (AM15). Record tissue mix; tissue mixing adds noise.

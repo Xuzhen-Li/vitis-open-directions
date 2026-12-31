@@ -24,6 +24,9 @@ The older question asks whether graph mapping reduces reference bias for ancient
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Start from [DS14](../examples/vitis/data/DS14-ancient-grape-seeds/README.md). Day-1 output: `read_inventory.tsv` with run, depth, and whether raw reads are public. Mark [待确认] where the source page says so.
+- **开始第一天之前。** 从 [DS14](../examples/vitis/data/DS14-ancient-grape-seeds/README.md) 开始。第一天的输出：`read_inventory.tsv`，包含 run、深度，以及原始读长是否公开。来源页面写明未确认的地方标为 [待确认]。
+
 Do not restart unless the status changes. Week 1 is a feasibility check of public reads and depth.
 除非状态改变，否则不要重新启动。第一周是对公开读长和深度的可行性检查。
 
@@ -31,6 +34,10 @@ Do not restart unless the status changes. Week 1 is a feasibility check of publi
 
 ```bash
 mkdir -p ~/vod_work/p20 && cd ~/vod_work/p20
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'run\tdepth\traw_reads_public\tnote\n' > read_inventory.tsv
+set +C
 ```
 
 - List ancient seed runs, depth, and whether raw reads are public. Mark [待确认] where this is not confirmed.
