@@ -19,6 +19,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/31-vitis-str-va
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Print the header before using column numbers. With the field list below, column 4 is `library_strategy` and column 5 is `instrument_platform`. Day-1 output: the four filereports and the paired-sample count. The STR caller choice stays open in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+- **开始第一天之前。** 使用列号之前先打印表头。使用下面的字段列表时，第 4 列是 `library_strategy`，第 5 列是 `instrument_platform`。第一天的输出：四份 filereport 和配对样本计数。STR 分型工具的选择仍在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) 中未决。
+
 ### Day 1 · Confirm the paired calibration set / 第 1 天：确认配对校准集
 
 ```bash

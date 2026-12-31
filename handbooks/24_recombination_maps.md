@@ -18,10 +18,17 @@ Project page / 课题页: [README.md](../examples/vitis/projects/24-recombinatio
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Inputs: clone-free, unrelated sample sets from projects 08 and 23. Day-1 output: `group_lists.tsv`. Use `panel_unrelated_2nd` when unrelated samples are required. Relate versus SMC++, and the published maps, stay [待确认].
+- **开始第一天之前。** 输入是课题 08 和 23 中无克隆、无亲缘的样本集。第一天的输出：`group_lists.tsv`。需要无亲缘样本时使用 `panel_unrelated_2nd`。Relate 与 SMC++ 的选择，以及已发表图谱，仍为 [待确认]。
+
 ### Day 1 · Group lists / 第 1 天：群体清单
 
 ```bash
 mkdir -p ~/vod_work/p24 && cd ~/vod_work/p24
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'group\tsample\tpanel\n' > group_lists.tsv
+set +C
 ```
 
 - Take clone-free, unrelated sample sets per group from projects 08 and 23.

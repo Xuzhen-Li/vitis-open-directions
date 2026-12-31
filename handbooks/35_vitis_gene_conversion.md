@@ -19,7 +19,15 @@ Project page / 课题页: [README.md](../examples/vitis/projects/35-vitis-gene-c
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Create `~/vod_work/p35` first. Day-1 output: `input_check.tsv` recording whether the project 24 and 23 maps exist, the outgroup count (gate G1 >= 2) and the wild unrelated count in `panel_unrelated_2nd` (gate G2 >= 20). Polarisation can start even if the maps do not exist yet.
+- **开始第一天之前。** 先建立 `~/vod_work/p35`。第一天的输出：`input_check.tsv`，记录课题 24 和 23 的图谱是否存在、外类群数量（门槛 G1 >= 2），以及 `panel_unrelated_2nd` 中无亲缘野生样本数（门槛 G2 >= 20）。即使图谱还不存在，极化也可以先开始。
+
 ### Day 1 · Check inputs / 第 1 天：检查输入
+
+```bash
+mkdir -p ~/vod_work/p35 && cd ~/vod_work/p35
+# write input_check.tsv as a new file: maps_exist, outgroup_count, wild_unrelated_count
+```
 
 - Confirm whether the wild pyrho map and the pedigree map from projects 24 and 23 exist. If not, the recombination-trend test waits, but polarisation can start.
 - Confirm at least two outgroups are aligned to PN_T2T. **Gate G1:** outgroup count >= 2.

@@ -21,10 +21,17 @@ Project page / 课题页: [README.md](../examples/vitis/projects/22-sex-region-p
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** The project stays parked. Day-1 output: `sexed_wild_inventory.tsv` and the count of wild samples with recorded sex. Whether that count is large enough stays [待确认].
+- **开始第一天之前。** 课题继续暂停。第一天的输出：`sexed_wild_inventory.tsv`，以及有性别记录的野生样本数。这个数量是否足够，仍为 [待确认]。
+
 ### Day 1 · Sexed wild sample inventory / 第 1 天：带性别记录的野生样本清单
 
 ```bash
 mkdir -p ~/vod_work/p22 && cd ~/vod_work/p22
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'sample\tsex_recorded\tsource\n' > sexed_wild_inventory.tsv
+set +C
 ```
 
 - Count wild samples with recorded sex before any analysis.

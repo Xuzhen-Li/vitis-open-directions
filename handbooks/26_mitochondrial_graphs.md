@@ -24,6 +24,9 @@ The older page lists candidate questions, including a catalogue of complete mito
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Start from DS16 and AM01. Day-1 output: `organelle_inventory.tsv`. Which assembly tools install on the compute site stays [待确认].
+- **开始第一天之前。** 从 DS16 和 AM01 开始。第一天的输出：`organelle_inventory.tsv`。计算站点上能安装哪些组装工具，仍为 [待确认]。
+
 Do not restart unless the status changes. Week 1 checks whether Oatk runs and whether the positive control is recovered.
 除非状态改变，否则不要重新启动。第一周检查 Oatk 能否运行，以及能否恢复阳性对照。
 
@@ -31,6 +34,10 @@ Do not restart unless the status changes. Week 1 checks whether Oatk runs and wh
 
 ```bash
 mkdir -p ~/vod_work/p26 && cd ~/vod_work/p26
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'record\ttype\tlong_reads_public\tnote\n' > organelle_inventory.tsv
+set +C
 ```
 
 - Inventory public organelle records and long-read sets (DS16, AM01).

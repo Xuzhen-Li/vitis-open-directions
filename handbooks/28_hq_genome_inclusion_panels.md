@@ -21,6 +21,9 @@ This handbook turns the project page into steps a person can start in the first 
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: `vitaceae_20270101.tsv`. The Python block opens that file with mode `x`, so a second run stops if the file already exists; write a rerun to a new name. The inventory behind rule D is not stored in this repository, so days 1–2 rebuild it.
+- **开始第一天之前。** 第一天的输出：`vitaceae_20270101.tsv`。Python 代码块用模式 `x` 打开该文件，如果文件已存在，第二次运行会停止；重跑时写到新文件名。规则 D 所依据的清单没有存放在本仓库，所以第 1–2 天要重建它。
+
 Work in a new directory outside this repository, for example `~/vod_work/p28/`. Write every output as a new file.
 在本仓库之外新建工作目录，例如 `~/vod_work/p28/`。每个输出都写成新文件。
 

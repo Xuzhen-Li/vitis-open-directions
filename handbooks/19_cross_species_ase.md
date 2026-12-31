@@ -21,10 +21,17 @@ Project page / 课题页: [README.md](../examples/vitis/projects/19-public-rnase
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: `run_table.tsv` for PRJNA565689, with each run labelled hybrid or parent. A starting download is the handbook 32 query of the same study; then assign genotype from the sample titles. Do not assume the default annotation equals the Grapedia release.
+- **开始第一天之前。** 第一天的输出：PRJNA565689 的 `run_table.tsv`，每个 run 标为杂种或亲本。可以用手册 32 对同一研究的查询作为起始下载，再根据样本标题标注基因型。不要假定默认注释等于 Grapedia 版本。
+
 ### Day 1 · Run table / 第 1 天：运行表
 
 ```bash
 mkdir -p ~/vod_work/p19 && cd ~/vod_work/p19
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'run\tsample\tgenotype\ttissue\tstudy\n' > run_table.tsv
+set +C
 ```
 
 - Curate run metadata for PRJNA565689 and assign each run to a genotype: hybrid or parent. Study, tissue and genotype are often collinear in public data; record that.

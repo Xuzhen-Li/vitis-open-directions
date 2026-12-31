@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/15-graph-introg
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Input: project 08 identity groups. Day-1 output: `sample_sets.tsv` with recipient, donor and outgroup, one sample per identity group.
+- **开始第一天之前。** 输入是课题 08 的身份组。第一天的输出：`sample_sets.tsv`，包含受体、供体和外类群，每个身份组一个样本。
+
 Archived. Use these steps only if project 30 needs the older introgression checks.
 已归档。只有课题 30 需要旧的渗入检查时才使用这些步骤。
 
@@ -28,6 +31,10 @@ Archived. Use these steps only if project 30 needs the older introgression check
 
 ```bash
 mkdir -p ~/vod_work/p15 && cd ~/vod_work/p15
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'sample\trole\tidentity_group\n' > sample_sets.tsv
+set +C
 ```
 
 - Define recipients, donors and outgroup, one sample per identity group from project 08.

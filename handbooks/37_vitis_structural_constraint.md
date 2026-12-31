@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/37-vitis-struct
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: `UP001227230.tsv`, then `target_proteins.tsv`. The expected count of rows with an AlphaFold DB cross-reference is about 2,404.
+- **开始第一天之前。** 第一天的输出：`UP001227230.tsv`，然后是 `target_proteins.tsv`。带 AlphaFold DB 交叉引用的行数预期约为 2,404。
+
 ### Day 1 · Fix the target protein set / 第 1 天：确定目标蛋白集
 
 ```bash

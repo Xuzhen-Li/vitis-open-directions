@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/02-rdna-arrays/
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Handbook 01 day 1 writes `chr_level.tsv`, not `assembly_manifest.tsv`. If the manifest and the QC pass list do not exist yet, copy `chr_level.tsv` as a new file and record that the QC list is still missing. Day-1 output: the working copies of those lists. Later deliverables are the seed set, the array table with closed/open flags, the position matrix and the read-based copy-number table.
+- **开始第一天之前。** 手册 01 第一天写出的是 `chr_level.tsv`，不是 `assembly_manifest.tsv`。如果清单和质控通过清单还不存在，把 `chr_level.tsv` 复制为新文件，并记下质控清单仍然缺失。第一天的输出是这些清单的工作副本。之后的交付物是种子集、带闭合/开放标记的阵列表、位置矩阵和基于读长的拷贝数表。
+
 ### Day 1 · Reuse the project 01 manifest / 第 1 天：复用课题 01 的清单
 
 - Copy the assembly manifest and QC pass list from handbook 01 into the working directory as new files.
@@ -28,6 +31,16 @@ Project page / 课题页: [README.md](../examples/vitis/projects/02-rdna-arrays/
 
 ```bash
 mkdir -p ~/vod_work/p02 && cd ~/vod_work/p02
+# cp -n does not replace an existing file
+if [ -f ~/vod_work/p01/assembly_manifest.tsv ]; then
+  cp -n ~/vod_work/p01/assembly_manifest.tsv ./assembly_manifest.tsv
+elif [ -f ~/vod_work/p01/chr_level.tsv ]; then
+  cp -n ~/vod_work/p01/chr_level.tsv ./chr_level.tsv
+  echo "QC pass list is still missing; chr_level.tsv was copied instead"
+fi
+if [ -f ~/vod_work/p01/qc_pass.tsv ]; then
+  cp -n ~/vod_work/p01/qc_pass.tsv ./qc_pass.tsv
+fi
 ```
 
 ### Day 1–2 · Build seed units / 第 1–2 天：构建种子单元

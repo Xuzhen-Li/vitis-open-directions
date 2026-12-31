@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/09-berry-colour
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Needs PN_T2T and near-complete haplotype FASTA files, and `minimap2`. Day-1 output: one PAF per haplotype, then the locus FASTA set. On a later day, the PGGB line sets `-n` from the number of sequences in `locus_haplotypes.fa`.
+- **开始第一天之前。** 需要 PN_T2T、近完整单倍型 FASTA，以及 `minimap2`。第一天的输出：每个单倍型一份 PAF，然后是位点 FASTA 集。后面某一天，PGGB 行根据 `locus_haplotypes.fa` 中的序列数设置 `-n`。
+
 Teaching example only. Do not treat a pilot as a restart of the archived project.
 仅作教学示例。不要把试点当作重新启动已归档的课题。
 
@@ -48,7 +51,9 @@ blastn -query gret1.fa -subject locus_hap01.fa -outfmt 6 > locus_hap01.gret1.bla
 ### Day 3 · Build the locus graph / 第 3 天：构建位点图
 
 ```bash
-pggb -i locus_haplotypes.fa -o pggb_colour -t 16 -n <number_of_haplotypes>
+# replace N_HAPLOTYPES with the number of sequences in locus_haplotypes.fa
+N_HAPLOTYPES=$(grep -c "^>" locus_haplotypes.fa)
+pggb -i locus_haplotypes.fa -o pggb_colour -t 16 -n "$N_HAPLOTYPES"
 ```
 
 - Follow the PGGB documentation and AM07 for the parameter set; record the version.

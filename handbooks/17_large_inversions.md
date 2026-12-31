@@ -18,7 +18,15 @@ Project page / 课题页: [README.md](../examples/vitis/projects/17-large-invers
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** P4 is an output of handbook 28 and is not stored in this repository. If P4 does not exist, use the pilot of 5 haplotypes including PN_T2T. Day-1 output: `haplotype_list.tsv`.
+- **开始第一天之前。** P4 是手册 28 的产出，本仓库没有存放。如果还没有 P4，先用包括 PN_T2T 在内的 5 个单倍型做试点。第一天的输出：`haplotype_list.tsv`。
+
 ### Day 1 · Choose haplotypes / 第 1 天：选择单倍型
+
+```bash
+mkdir -p ~/vod_work/p17 && cd ~/vod_work/p17
+# write haplotype_list.tsv as a new file: accession, assembly_name, source panel
+```
 
 - Start from panel P4 (131 non-redundant chromosome-level assemblies inside rule D) or a smaller pilot of 5 haplotypes including PN_T2T.
 - Use one primary per same-slot set; version differences are measured by project 29.

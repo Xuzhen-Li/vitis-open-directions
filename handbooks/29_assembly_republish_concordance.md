@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/29-assembly-rep
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** `primaries_249.tsv` and `alternates_41.tsv` come from handbook 28. `slot_table.tsv` is built on day 1; it is not an input stored in this repository. Write it before the `awk` count. If it is missing, `awk` stops with cannot open.
+- **开始第一天之前。** `primaries_249.tsv` 和 `alternates_41.tsv` 来自手册 28。`slot_table.tsv` 在第一天建立，不是本仓库存放的输入。先写出它，再做 `awk` 计数。文件不存在时，`awk` 会报 cannot open 并停止。
+
 ### Day 1 · Build the slot table / 第 1 天：建立单倍型槽表
 
 Take `primaries_249.tsv` and `alternates_41.tsv` from handbook 28. If they do not exist yet, list the 26 materials from the project 28 page first.
@@ -28,6 +31,8 @@ mkdir -p ~/vod_work/p29 && cd ~/vod_work/p29
 # slot_table.tsv columns:
 # material  slot  primary  alternate  primary_has_gff  alternate_has_gff  eligibility
 # eligibility = both_sides | one_side | neither
+# write slot_table.tsv before this count; the columns are listed above
+test -f slot_table.tsv || echo "slot_table.tsv is not written yet"
 awk -F'\t' 'NR>1{print $7}' slot_table.tsv | sort | uniq -c
 ```
 

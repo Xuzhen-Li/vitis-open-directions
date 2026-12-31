@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/04-virus-discov
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** These steps are a record of the archived plan. Start the run sheet from [DS15](../examples/vitis/data/DS15-rnaseq-public-vitis/README.md). Day-1 output: `run_sheet.tsv` with run, library type, strategy, tissue, country, year and study. Mark missing metadata instead of guessing. The virus database release stays [待确认].
+- **开始第一天之前。** 这些步骤是归档计划的记录。运行清单从 [DS15](../examples/vitis/data/DS15-rnaseq-public-vitis/README.md) 开始。第一天的输出：`run_sheet.tsv`，包含 run、文库类型、测序策略、组织、国家、年份和研究。元数据缺失时做标记，不要猜测。病毒数据库版本仍为 [待确认]。
+
 These steps are a record of the archived plan. Run them only if the project is reopened.
 以下步骤是归档计划的记录。只有课题重新开放时才运行。
 
@@ -28,6 +31,10 @@ These steps are a record of the archived plan. Run them only if the project is r
 
 ```bash
 mkdir -p ~/vod_work/p04 && cd ~/vod_work/p04
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'run\tlibrary_type\tstrategy\ttissue\tcountry\tyear\tstudy\n' > run_sheet.tsv
+set +C
 # from DS15 metadata, keep: run, library type, strategy, tissue, country, year, study
 ```
 

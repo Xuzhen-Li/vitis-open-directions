@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/08-harmonised-s
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: one `*.filereport.tsv` per study, then one sample sheet per panel. Print the header before using column numbers. PRJEB95058 has 206 runs and 205 BioSamples; merge runs of the same BioSample before counting samples. PRJEB123002 has analysis VCF files and no read runs, so do not expect it in a `read_run` report.
+- **开始第一天之前。** 第一天的输出：每个研究一份 `*.filereport.tsv`，然后每个群体一张样本表。使用列号之前先打印表头。PRJEB95058 有 206 个 run、205 个 BioSample；计数样本之前先合并同一 BioSample 的 run。PRJEB123002 只有分析用的 VCF，没有读长 run，不要指望它出现在 `read_run` 报告里。
+
 ### Day 1 · One sample sheet per panel / 第 1 天：每个群体一张样本表
 
 ```bash

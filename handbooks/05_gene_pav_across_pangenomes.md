@@ -19,6 +19,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/05-gene-pav-acr
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Do handbook 28 first if `primaries_249.tsv` does not exist. Day-1 output: `zenodo_files.tsv`, then `manifest.tsv`. If the Zenodo API returns HTTP 403, open the DOI in a browser and copy the file names; a 403 from this network is not evidence that the record is gone.
+- **开始第一天之前。** 如果还没有 `primaries_249.tsv`，先做手册 28。第一天的输出：`zenodo_files.tsv`，然后是 `manifest.tsv`。如果 Zenodo API 返回 HTTP 403，在浏览器中打开 DOI 并抄下文件名；这个网络上的 403 不能说明记录已经不存在。
+
 ### Day 1 · Manifest of haplotypes and published tables / 第 1 天：单倍型与已发表表格的清单
 
 ```bash

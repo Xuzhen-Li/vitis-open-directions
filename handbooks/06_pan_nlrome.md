@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/06-vitis-pan-nl
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Input: the project 28 primaries. Those files are outputs of handbook 28 and are not stored in this repository. Day-1 output: `haplotype_manifest.tsv` with haplotype, accession and QC. If the primaries are not built yet, record that and do not invent the list.
+- **开始第一天之前。** 输入是课题 28 的主版本。这些文件是手册 28 的产出，本仓库没有存放。第一天的输出：`haplotype_manifest.tsv`，包含单倍型、登录号和质控。如果主版本还没有建立，记下这一点，不要编造清单。
+
 Use these steps only as a methods validation set. Do not start a new repertoire study.
 这些步骤只用作方法验证集。不要启动新的组成研究。
 
@@ -28,6 +31,10 @@ Use these steps only as a methods validation set. Do not start a new repertoire 
 
 ```bash
 mkdir -p ~/vod_work/p06 && cd ~/vod_work/p06
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'haplotype\taccession\tqc\n' > haplotype_manifest.tsv
+set +C
 ```
 
 - Collect haplotypes from the project 28 primaries and record QC.

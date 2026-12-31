@@ -22,6 +22,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/01-telomere-and
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Set `REPO` to the local clone. The day-1 command writes `chr_level.tsv` only (209 chromosome-level rows on the 2026-11-14 snapshot). `assembly_manifest.tsv` is filled afterwards, with the columns listed below. Technology, contig N50, gap count and sha256 are added after download; they are not in the snapshot.
+- **开始第一天之前。** 把 `REPO` 设为本地克隆。第一天的命令只写出 `chr_level.tsv`（2026-11-14 快照中有 209 行染色体级记录）。`assembly_manifest.tsv` 在之后填写，列名见下。测序技术、contig N50、缺口数和 sha256 在下载后补上，快照里没有这些列。
+
 ### Day 1 · Assembly manifest / 第 1 天：组装清单
 
 ```bash

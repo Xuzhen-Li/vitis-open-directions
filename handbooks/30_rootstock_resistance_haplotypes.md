@@ -18,11 +18,16 @@ Project page / 课题页: [README.md](../examples/vitis/projects/30-rootstock-re
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** `hybrid_73.tsv` is a day-1 deliverable, not a file stored in this repository. Build it from the rule D hybrid block of handbook 28: keep hybrids of tier T1 or T2. Then run the two checks below (expect 48 `yes`, and 16 combination names).
+- **开始第一天之前。** `hybrid_73.tsv` 是第一天的交付物，不是本仓库存放的文件。从手册 28 的规则 D 杂交区块建立它：保留等级为 T1 或 T2 的杂交组装。然后再做下面两项检查（预期 48 个 `yes`，以及 16 个组合名）。
+
 ### Day 1 · Lock the 73-assembly list / 第 1 天：锁定 73 个组装的清单
 
 ```bash
 mkdir -p ~/vod_work/p30 && cd ~/vod_work/p30
 # hybrid_73.tsv columns: accession, combination_name, tier, gene_annotation(yes/no), te_annotation(yes/no)
+# write hybrid_73.tsv from the rule D hybrid block before these checks
+test -f hybrid_73.tsv || echo "hybrid_73.tsv is not written yet"
 awk -F'\t' 'NR>1{print $4}' hybrid_73.tsv | sort | uniq -c     # expect 48 yes
 awk -F'\t' 'NR>1{print $2}' hybrid_73.tsv | sort -u | wc -l    # expect 16 combination names
 ```

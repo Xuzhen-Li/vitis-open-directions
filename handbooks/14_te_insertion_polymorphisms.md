@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/14-te-insertion
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Day-1 output: the Zenodo file list, then the collected inputs (PN_T2T, its TE annotation, the curated TE library, and 3–5 pilot haplotypes). If the Zenodo API returns HTTP 403, open doi:10.5281/zenodo.7751391 in a browser and copy the file names.
+- **开始第一天之前。** 第一天的输出：Zenodo 文件列表，然后是收集到的输入（PN_T2T、其 TE 注释、整理好的 TE 文库，以及 3–5 个试点单倍型）。如果 Zenodo API 返回 HTTP 403，在浏览器中打开 doi:10.5281/zenodo.7751391 并抄下文件名。
+
 ### Day 1 · Inputs / 第 1 天：输入
 
 ```bash

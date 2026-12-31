@@ -21,6 +21,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/21-gwas-meta-an
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Start from [DS22](../examples/vitis/data/DS22-phenotypes-and-gwas-summaries/README.md). Day-1 output: `gwas_inventory.tsv`. This is the stop-rule check, not a new analysis.
+- **开始第一天之前。** 从 [DS22](../examples/vitis/data/DS22-phenotypes-and-gwas-summaries/README.md) 开始。第一天的输出：`gwas_inventory.tsv`。这是停止规则检查，不是新的分析。
+
 Archived. The inventory below is the stop-rule check, not a new analysis.
 已归档。下面的清单是停止规则检查，不是新的分析。
 
@@ -28,6 +31,10 @@ Archived. The inventory below is the stop-rule check, not a new analysis.
 
 ```bash
 mkdir -p ~/vod_work/p21 && cd ~/vod_work/p21
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'study\ttrait\tn\tplatform\tsummary_statistics_public\turl\n' > gwas_inventory.tsv
+set +C
 ```
 
 - Inventory phenotypes and summary statistics in DS22.

@@ -20,10 +20,17 @@ Project page / 课题页: [README.md](../examples/vitis/projects/16-graph-sv-loa
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Input: project 08 identity groups and clone groups. Day-1 output: `group_lists.tsv`. Clone long reads stay [待确认].
+- **开始第一天之前。** 输入是课题 08 的身份组和克隆组。第一天的输出：`group_lists.tsv`。克隆长读长仍为 [待确认]。
+
 ### Day 1 · Groups / 第 1 天：分组
 
 ```bash
 mkdir -p ~/vod_work/p16 && cd ~/vod_work/p16
+# write the day-1 table as a new file; set -C refuses to replace an existing file
+set -C
+printf 'sample\tidentity_group\tclone_group\n' > group_lists.tsv
+set +C
 ```
 
 - Take identity groups and clone groups from project 08.

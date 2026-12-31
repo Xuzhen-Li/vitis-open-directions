@@ -18,6 +18,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/36-vitis-mutati
 
 ## 3. First week, step by step / 第一周逐步操作
 
+- **Before day 1 / 开始第一天之前.** Download PN_T2T first, as in handbook 28, so that `pn_t2t.fasta` exists. Needs GenMap. Day-1 output: `callable_by_context.tsv`. The context count is described in the comment; write the table with columns context and callable site count.
+- **开始第一天之前。** 先按手册 28 下载 PN_T2T，使 `pn_t2t.fasta` 存在。需要 GenMap。第一天的输出：`callable_by_context.tsv`。背景计数写在注释里；表格列名为背景和可调用位点数。
+
 ### Day 1 · Callable sites and mappability mask / 第 1 天：可调用位点和可比对性掩膜
 
 ```bash
