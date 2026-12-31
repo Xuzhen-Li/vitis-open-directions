@@ -1,66 +1,58 @@
-# 标识符核验台账与 [待确认] 清单（2026-12-31）
+# 标识符核验台账与 [待确认] 清单（2026-12-31 三轮审稿实测复核版）
 
-- **核验原则**：本目录所有 DOI、PMID、BioProject、GCA、GCF 与 GEO 登录号均严格继承自：
-  1. `/workspace/vod-overhaul-20261228/repo/vitis-open-directions/docs/SOURCES_CHECKED_20261228.tsv`（2026-12-28 经 Crossref / Europe PMC / ENA 核验基线，289 行）
-  2. `/workspace/vod-update-20261231/04_VERIFICATION.md`（2026-12-31 经 Europe PMC / Crossref / ENA Portal API / NCBI E-utilities 核验的 22+6 篇增量文献与全部新增登录号）
-- **本轮未新增任何未核验标识符**；所有尚未能自动确认具体明细的项目均显式标注 `[待确认]`。
+- **核验原则**：本目录所有 DOI、PMID、BioProject、GCA、GCF 与 GEO 登录号均经以下三级核验：
+  1. 2026-12-28 仓库基线 `docs/SOURCES_CHECKED_20261228.tsv`（289 行）
+  2. 2026-12-31 增量复查 `/workspace/vod-update-20261231/04_VERIFICATION.md`
+  3. **2026-12-31 审稿轮次实测抽查**：直接调用 ENA Portal API、NCBI E-utilities 与 Europe PMC REST API 核验了全部 18 个核心 BioProject、2 个 GEO 数据集的真实 run/sample/assembly 数，以及 2025–2026 撞车文献。
 
 ---
 
-## 一、优先课题规格中引用的核心已核验 DOI / PMID
+## 一、2026-12-31 审稿实测新增正式发表 DOI（3 条）
 
-| 引用 | DOI | PMID | 核验来源 | 关联优先课题 |
+| 引用 | 期刊 | 已核验 DOI | 核验接口 | 关联课题与作用 |
 |---|---|---|---|---|
-| Shi et al. 2023 (PN40024.v5 T2T) | `10.1093/hr/uhad061` | — | 2026-12-28 基线 | `28, 08, 29, 31, 17, 34` |
-| Rhie et al. 2020 (Merqury) | `10.1186/s13059-020-02134-9` | — | 2026-12-28 基线 | `28` |
-| Yin et al. 2026 (HapSolo2) | `10.64898/2026.10.02.756147` | — | 2026-12-31 Europe PMC Core | `28, 05+29` |
-| Urrestarazu et al. 2016 (Apple SSR dedup) | `10.1186/s12870-016-0818-0` | — | 2026-12-28 Crossref | `08` |
-| de Miguel et al. 2026 | `10.64898/2026.07.31.742002` | — | 2026-12-31 Europe PMC Lite | `08` |
-| Zhang et al. 2025 (Arabidopsis STRs) | `10.1186/s13059-025-03720-5` | — | 2026-12-28 基线 | `31` |
-| Xia et al. 2026 (Olive STRs) | `10.64898/2026.10.21.760403` | — | 2026-12-28 基线 | `31` |
-| Tan et al. 2025 (STR ref) | `10.1016/j.jgg.2025.03.005` | — | 2026-12-28 基线 | `31` |
-| VIVC SSR markers | `10.1186/1471-2229-8-127` | — | 2026-12-28 基线 | `31` |
-| Ou et al. 2019 (EDTA / rice TE lib) | `10.1186/s13059-019-1905-y` | — | 2026-12-28 Crossref | `25` |
-| Hu et al. 2025/2026 (panHiTE) | `10.1016/j.xplc.2025.101669`; `10.1186/s13100-026-00405-z` | — | 2026-12-28 基线 | `25` |
-| Ou et al. 2024 (Maize panEDTA) | `10.1101/gr.278131.123` | — | 2026-12-28 基线 | `27` |
-| Wang et al. 2026 (Vitaceae TE/SV) | `10.1038/s41477-026-02442-1` | — | 2026-12-28 基线 | `27, 17, 38` |
-| Burger et al. 2026 (5 *Tetrastigma*) | `10.64898/2026.12.09.772619` | — | 2026-12-31 Europe PMC Core | `28, 27, 38` |
-| Han et al. 2025 (*Nekemias* pangenome) | `10.1093/hr/uhaf307` | `41768899` | 2026-12-31 Europe PMC Core | `28, 27, 38` |
-| Yao et al. 2025 (*Ampelopsis/Nekemias*) | `10.3389/fpls.2025.1580779` | `40860744` | 2026-12-31 Europe PMC Core | `28, 27` |
-| Laker et al. 2026 ('Börner' phased) | `10.3389/fpls.2026.2009269` | `43247263` | 2026-12-31 Europe PMC Core | `28, 30` |
-| Khan et al. 2025 (CabSauv T2T) | `10.1101/2025.07.26.666927` | — | 2026-12-31 Europe PMC Core | `28, 05+29` |
-| Pierre et al. 2026 (12.6% PAV conflict) | `10.1093/g3journal/jkag168` | — | 2026-12-28 基线 | `05+29, 14` |
-| Hufford et al. 2021 (Maize NAM PAV) | `10.1126/science.abg5289` | — | 2026-12-28 Crossref | `05+29` |
-| Olson et al. 2026 (Gramene 2026) | `10.1093/nar/gkaf1260` | — | 2026-12-31 Europe PMC Lite | `05+29, 38` |
-| Todesco et al. 2020 (Sunflower inversions) | `10.1038/s41586-020-2467-6` | — | 2026-12-28 Crossref | `17` |
-| Peng et al. 2026 (Grape haplotype 3D) | `10.1002/advs.202521838` | `41984514` | 2026-12-31 Europe PMC Core | `17, 31` |
-| Summo et al. 2026 (SynFlow) | `10.1093/bioinformatics/btag567` | — | 2026-12-31 Europe PMC Lite | `17` |
-| Domínguez et al. 2020 (Tomato TIPs) | `10.1038/s41467-020-17874-2` | — | 2026-12-28 Crossref | `14` |
-| Cochetel et al. 2025 (Phased methylome) | `10.1186/s13059-025-03858-2` | `41250217` | 2026-12-31 Europe PMC Core | `14, 36` |
-| Kong et al. 2025 (Berry methylome) | `10.1093/hr/uhaf238` | `41362890` | 2026-12-31 Europe PMC Core | `14, 31, 36` |
-| Ma et al. 2025 (ctyper) | `10.1038/s41588-025-02346-4` | — | 2026-12-28 基线 | `34` |
-| Wei et al. 2025 (Wild tomato CNV) | `10.1093/molbev/msaf191` | — | 2026-12-28 基线 | `34` |
-| Xiong et al. 2026 (NLR DNA vs intact) | `10.64898/2026.09.10.750634` | — | 2026-12-28 基线 | `34` |
-| Lin et al. 2026 (Riesling TPS) | `10.64898/2026.04.26.720724` | — | 2026-12-31 Europe PMC Core | `34, 07` |
-| Ramos-Madrigal 2026 (Ancient Iberian grape) | `10.1016/j.cub.2026.09.054` | `42971158` | 2026-12-31 Europe PMC Core | `10` |
-| Hu et al. 2026 (CabSauv snRNA SEED) | `10.64898/2026.06.05.730035` | — | 2026-12-31 Europe PMC Core | `33` |
+| Callipo P et al. (2026) | *Genome Biol* | `10.1186/s13059-026-04184-x` | Europe PMC (2026-12-31) | `14, 31, 05+29, 36`（原 bioRxiv 预印本已正式发表；克隆体细胞变异与甲基化演化划界） |
+| Lin J et al. (2026) | *J Exp Bot* | `10.1093/jxb/erag448` | Europe PMC (2026-12-31) | `34, 07`（原 bioRxiv 预印本已正式发表；Riesling 单倍型特异 TPS 表达） |
+| Vezzulli S et al. (2026) | *Sci Data* | `10.1038/s41597-026-08482-8` | Europe PMC (2026-12-31) | `08, 23`（葡萄种质基因型/表型元数据数字化对照） |
 
 ---
 
-## 二、核心已核验公共数据登录号（BioProject / GCA / GCF / GEO）
+## 二、2026-12-31 ENA / NCBI 实测公共数据集样本量核查表（20 条）
 
-- **参考与长短读长真值**：`GCF_030704535.1` (`PN40024.v5`), `PRJNA1021789` (72 对配对长短读长), `PRJNA1244791` (三口之家)。
-- **公共 WGS 主队列**：`PRJNA393611` (DS10), `PRJNA994294` (DS12), `PRJEB95058` (DS02), `PRJNA388292`, `PRJNA1524368`, `PRJNA1219332`, `PRJEB100755`, `PRJEB106155`, `PRJNA1089859`, `PRJNA984685`；**禁混并预过滤集**：`PRJEB123002`, `PRJEB123033`。
-- **2026 新增核验组装**：`PRJNA1274132/1274134` (`GCA_062042557/062042554`), `PRJNA1274135/1274137` (`GCA_062042556/062042555`), `PRJEB102557` (`GCA_978850055/978846395`), `PRJNA784320` (`GCA_062034298`), `PRJEB114684/114685` (`GCA_984886605/984886625`), `PRJNA1272278-1272285` (`GCA_056748305-056748465`), `PRJNA1255605` (`GCA_056578945`, `GCA_056578965` 等), `PRJNA1063483/1063484/1063510/1063511` (`GCA_059995825`, `GCA_059453515`), `PRJNA1139400`, `PRJNA1453060/1453061`, `PRJNA1286075`；**异常剔除**：`GCA_965260645` (`PRJEB88780`)。
-- **TE 扩增子验证与表观/转录组**：`PRJDB18670`, `PRJDB18718`, `PRJDB18719`, `GSE279794`, `GSE279795`, `PRJNA1332388`, `PRJEB107006`。
+| 登录号 | ENA runs | ENA samples | ENA asm | NCBI 复核 | 平台 / 策略 | 审稿处置 |
+|---|---:|---:|---:|---|---|---|
+| `PRJNA1021789` | 945 | 117 | 0 | — | ILLUMINA, ONT, PACBIO; WGS+ChIP-Seq | **实测确认：精确 72 份配对长短读长 WGS** + 45 份短读长 WGS |
+| `PRJNA393611` | 476 | 476 | 0 | — | ILLUMINA; WGS | **已核实主力**（DS10） |
+| `PRJNA994294` | 324 | 324 | 0 | — | ILLUMINA; WGS | **已核实主力**（DS12） |
+| `PRJEB95058` | 206 | 205 | 0 | — | ILLUMINA; WGS | **已核实主力**（DS02） |
+| `PRJNA1244791` | 182 | 57 | 0 | — | ILLUMINA, PACBIO; WGS + Bisulfite-Seq + RNA-Seq | **已核实主力**（三口之家 WGS+表观+转录组闭环） |
+| `PRJDB18670` | 24 | 24 | 0 | — | ILLUMINA; AMPLICON | **已核实**（`VINE1` 湿实验验证集） |
+| `PRJDB18718` | 24 | 24 | 0 | — | ILLUMINA; AMPLICON | **已核实**（`Gret1` 湿实验验证集） |
+| `PRJDB18719` | 24 | 24 | 0 | — | ILLUMINA; AMPLICON | **已核实**（`Tvv1` 湿实验验证集） |
+| `PRJEB107006` | 72 | 72 | 0 | — | ILLUMINA; RNA-Seq | **已核实主力**（72 份转录组） |
+| `PRJNA1224223` | 47 | 47 | 0 | — | ILLUMINA; WGS | **已核实可下载**（品种与深度待 `P08-T1` 展开 `[待确认]`） |
+| `PRJEB102557` | 54 | 54 | 0 | — | DNBSEQ, PACBIO; WGS + ssRNA-seq | **已核实**（Chasselas 芽变双组装与原始读长） |
+| `PRJNA1274132` | 0 | 0 | 1 | — | assembly | **已核实组装可下**（Chardonnay T2T hap1） |
+| `PRJNA1274135` | 0 | 0 | 1 | — | assembly | **已核实组装可下**（*V. piasezkii* T2T hap1） |
+| `PRJNA1255605` | 0 | 0 | 5 | — | assembly | **已核实 5 份 *Tetrastigma* contig 级组装可下** |
+| `GSE279794` | — | — | — | NCBI GDS = 16 | WGBS (n=14) | **已核实可下载**（Kong 2025 浆果甲基化组） |
+| `GSE279795` | — | — | — | NCBI GDS = 13 | RNA-Seq (n=11) | **已核实可下载**（Kong 2025 浆果转录组） |
+| `PRJNA1332388` | **0** | **0** | **0** | `sra=0, asm=0` | 无公开数据 | **降级为 `[待确认]`，已移出课题 14/34 主力队列** |
+| `PRJNA1557274` | **0** | **0** | **0** | `sra=0, asm=0` | 无公开数据 | **降级为 `[待确认]`，已移出课题 08 主力队列** |
+| `PRJNA1286075` | **0** | **0** | **0** | `sra=0, asm=0` | 无公开数据 | **降级为 `[待确认]`，已移出课题 28/05+29 必选输入** |
+| `PRJNA1453060` | **0** | **0** | **0** | `sra=0, asm=0` | 无公开数据 | **降级为 `[待确认]`，已移出课题 28/05+29 必选输入** |
 
 ---
 
-## 三、[待确认] 清单
+## 三、沿用基线已核验核心 DOI（2026-12-28 / 2026-12-31 已核）
 
-1. **`PRJNA1224223`（47 runs）与 `PRJNA1557274`（中亚 WGS）**（影响 `08`）：ENA 尚未关联正式论文 DOI，具体品种清单与平均测序深度须在执行 `P08-T1` 拉取 runinfo 时逐行核实。
-2. **Ensembl Plants 与 Genesys 2026 年底具体版本号**（影响 `28`/`08`）：自动 HTTP HEAD 分别返回 `405` / `504`，下载前需人工或浏览器核对最新版本号。
-3. **Wang 2026 (*Nat Plants*, `doi:10.1038/s41477-026-02442-1`) 正式版全文与补充材料**（影响 `38`）：开工前须人工核验是否新增 paleolog 保留分析（预印本已确认不含）。
-4. **部分公开组装配对原始长读长可得性**（影响 `28` `P28-T3`）：在 `P28-T1` 拉齐 ENA 关联 SRA/ENA run 后方可确定精确的 `read-masked` 子集数量。
+- Shi 2023 (`10.1093/hr/uhad061`), Rhie 2020 (`10.1186/s13059-020-02134-9`), Yin 2026 (`10.64898/2026.10.02.756147`), Urrestarazu 2016 (`10.1186/s12870-016-0818-0`), de Miguel 2026 (`10.64898/2026.07.31.742002`), Zhang 2025 (`10.1186/s13059-025-03720-5`), Xia 2026 (`10.64898/2026.10.21.760403`), Tan 2025 (`10.1016/j.jgg.2025.03.005`), VIVC SSR (`10.1186/1471-2229-8-127`), Ou 2019 (`10.1186/s13059-019-1905-y`), Hu 2025/2026 (`10.1016/j.xplc.2025.101669`; `10.1186/s13100-026-00405-z`), Ou 2024 (`10.1101/gr.278131.123`), Wang 2026 (`10.1038/s41477-026-02442-1`), Burger 2026 (`10.64898/2026.12.09.772619`), Han 2025 (`10.1093/hr/uhaf307`, PMID `41768899`), Yao 2025 (`10.3389/fpls.2025.1580779`, PMID `40860744`), Laker 2026 (`10.3389/fpls.2026.2009269`, PMID `43247263`), Khan 2025 (`10.1101/2025.07.26.666927`), Pierre 2026 (`10.1093/g3journal/jkag168`), Hufford 2021 (`10.1126/science.abg5289`), Olson 2026 (`10.1093/nar/gkaf1260`), Todesco 2020 (`10.1038/s41586-020-2467-6`), Peng 2026 (`10.1002/advs.202521838`, PMID `41984514`), Summo 2026 (`10.1093/bioinformatics/btag567`), Domínguez 2020 (`10.1038/s41467-020-17874-2`), Cochetel 2025 (`10.1186/s13059-025-03858-2`, PMID `41250217`), Kong 2025 (`10.1093/hr/uhaf238`, PMID `41362890`), Ma 2025 (`10.1038/s41588-025-02346-4`), Wei 2025 (`10.1093/molbev/msaf191`), Xiong 2026 (`10.64898/2026.09.10.750634`), Ramos-Madrigal 2026 (`10.1016/j.cub.2026.09.054`, PMID `42971158`), Hu 2026 (`10.64898/2026.06.05.730035`)。
 
-> 本目录所有新建文件的完整 `sha256` 校验和见同目录下 `SHA256SUMS.txt`。
+---
+
+## 四、[待确认] 汇总
+
+1. `PRJNA1332388`、`PRJNA1557274`、`PRJNA1286075`、`PRJNA1453060/1453061`：2026-12-31 实测 ENA 与 NCBI 均为 0 runs / 0 assemblies，已全部移出必选主力队列。
+2. `PRJNA1224223`（47 runs 实测可下）：品种清单与测序深度待 `P08-T1` 逐行核实。
+3. Ensembl Plants 与 Genesys 2026 年底具体版本号：自动化 HEAD 返回 `405` / `504`，下载前人工核对。
+4. Wang 2026 (`doi:10.1038/s41477-026-02442-1`) 正式版补充材料是否新增 paleolog 分析（影响课题 `38` 开工门控）。
