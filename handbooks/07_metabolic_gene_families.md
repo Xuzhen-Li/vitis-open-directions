@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/07-metabolic-ge
 **Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived. STS and TPS arrays serve as example loci in projects 34 and 35. Petersen 2026 finds that TPS expression rather than copy number explains aroma differences, and Lin 2026 resolves haplotype-specific TPS expression in Riesling.
 课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明保持归档。STS 和 TPS 阵列作为课题 34 和 35 的示例位点。Petersen 2026 发现解释香气差异的是 TPS 表达而不是拷贝数，Lin 2026 解析了雷司令中单倍型特异的 TPS 表达。
 
+**Status decision (2027-01-02).** Closed. The project stays closed. The steps below are kept as a record.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭。下面的步骤作为记录保留。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** How variable are STS, TPS, CCD and LOX copy numbers among grape haplotypes, and do tandem families turn over faster than single-copy controls?

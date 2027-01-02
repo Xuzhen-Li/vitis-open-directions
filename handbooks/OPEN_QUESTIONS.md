@@ -3,6 +3,23 @@
 These are contradictions or unresolved choices noticed while checking the handbooks. Nothing here was changed on the project pages.
 以下是核对手册时看到的矛盾或尚未决定的选择。课题页没有改动。
 
+## Decisions on 2027-01-02 · 2027-01-02 的决定
+
+- Project 31: the short-read step compares HipSTR and ConSTRain on the paired samples and does not commit to one tool. ExpansionHunter, named in the publication spec, can be reported alongside.
+- Archived banners: 01, 02 and 10 are reopened, and their 2026-12-16 markers are kept as records. 04, 07, 09, 15, 21 and 22 stay closed, and 09 is kept as a teaching example. 11, 12, 20 and 26 stay closed and can restart only after they are reframed. 06 is closed as scooped.
+- Project 18: the pause still holds, because TRASH could not be installed.
+- The current status of all 38 projects is the last column of the catalogue in [README.md](../README.md). The novelty audit of 31–38 is in [NOVELTY_AUDIT_31_38_20270102.md](../examples/vitis/NOVELTY_AUDIT_31_38_20270102.md).
+- The [待确认] items below are still unverified and are not decided here.
+
+- 课题 31：短读长步骤在配对样本上比较 HipSTR 和 ConSTRain，不预先选定一个工具。发表规格中写到的 ExpansionHunter 可以一并报告。
+- 归档标记：01、02、10 重新开放，其 2026-12-16 标记作为记录保留。04、07、09、15、21、22 保持关闭，09 作为教学示例保留。11、12、20、26 保持关闭，只有在重新定位之后才能重新启动。06 因已被抢先而关闭。
+- 课题 18：暂停仍然有效，因为 TRASH 未能安装。
+- 38 个课题的当前状态见 [README.zh.md](../README.zh.md) 目录的最后一列。31–38 的新颖性审查见 [NOVELTY_AUDIT_31_38_20270102.md](../examples/vitis/NOVELTY_AUDIT_31_38_20270102.md)。
+- 下面的 [待确认] 事项仍未核实，此处不做决定。
+
+The sections below are the earlier open questions, kept as a record.
+以下各节是早先的待确认问题，作为记录保留。
+
 ## 31 · Short-read STR genotyper
 
 - Handbook [31](31_vitis_str_variation.md) and the [project page](../examples/vitis/projects/31-vitis-str-variation/README.md) use ConSTRain for short-read STR genotyping.

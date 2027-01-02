@@ -2,6 +2,9 @@
 
 中文：在全部公开葡萄测序数据中找病毒
 
+> **Status decision (2027-01-02).** Closed. The project stays closed.
+> **状态决定（2027-01-02）。** 已关闭。本课题保持关闭。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Virus discovery across the whole public grape RNA-seq corpus has left the main line. The 17,172 ENA RNA-seq runs named on the STATUS page are not downloaded for this project.

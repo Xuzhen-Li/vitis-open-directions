@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/10-arg-domestic
 **Status / 状态.** Audit class on the project page: `OPEN`. The earlier line was archived because its dating calibration failed. The updated plan says: do not restart direct dating. Ask about relative time and structure as support for project 17, using SINGER and POLEGON, and assess phasing error.
 课题页上的审查分类是 `OPEN`。先前的路线因定年校准失败而归档。更新后的计划写明：不要重新开始直接定年。改为询问相对时间和结构，作为课题 17 的支持，使用 SINGER 和 POLEGON，并评估定相误差。
 
+**Status decision (2027-01-02).** Reopened. The 2026-12-28 audit class is OPEN. The 2026-12-16 closed marker on the project page is kept as a record and no longer applies. Direct dating stays closed because its calibration failed; the reopened work asks about relative time and structure, as support for project 17.
+**状态决定（2027-01-02）。** 已重新开放。2026-12-28 审查分类为 OPEN。课题页上 2026-12-16 的关闭标记作为记录保留，不再适用。直接定年因校准失败仍保持关闭；重新开放的工作研究相对时间和结构，作为课题 17 的支持。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Without converting branch lengths into calendar years, what relative coalescence times and local tree structure do ancestral recombination graphs show between wild and cultivated grapes, and can that structure support the inversion analysis in project 17?

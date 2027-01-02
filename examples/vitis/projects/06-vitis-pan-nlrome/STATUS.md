@@ -1,5 +1,8 @@
 # Status: A genus-wide NLR catalogue with integrated domains and collapse checks
 
+> **Closed / scooped (2027-01-02).** A genus-wide NLR catalogue is already published: Guo 2025 (Nature Genetics, [doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7)) built an NLR repertoire across 72 accessions, and the preprint of Wang 2026 (bioRxiv, [doi:10.64898/2026.04.20.719760](https://doi.org/10.64898/2026.04.20.719760); published in Nature Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)) has a dedicated pan-NLRome section. The usable remainder, the ratio of DNA copies to intact coding copies in NLR neighbourhoods, moves to project 34.
+> **已关闭 / 已被抢先（2027-01-02）。** 葡萄属范围的 NLR 目录已经发表：Guo 2025（Nature Genetics，[doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7)）在 72 份材料中建立了 NLR 组成，Wang 2026 的预印本（bioRxiv，[doi:10.64898/2026.04.20.719760](https://doi.org/10.64898/2026.04.20.719760)；已发表于 Nature Plants，[doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)）有专门的泛 NLR 组部分。仍可用的部分，即 NLR 邻近区域中 DNA 拷贝与完整编码拷贝的比例，移到课题 34。
+
 > **Scope update (2026-12-16).** Section 2 of the same paper as project 05, on the same 49 assemblies. Technical replicates are the same-slot republications in project 29. North American wild coverage is descriptive. Not run under this scope. Full rules: [README.md](README.md).
 
 **Status: Plan fixed** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).

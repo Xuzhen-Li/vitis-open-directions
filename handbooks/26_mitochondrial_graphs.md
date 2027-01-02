@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/26-mitochondria
 **Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. Hou 2025 built pan-mitogenomes and pan-plastomes for 33 accessions and identified NUMTs and NUPTs. If restarted, the updated plan studies only mitochondrial assembly-graph complexity and recombination potential, assembling with Oatk on PRJNA1021789 and PRJNA1219332. The maternal phylogeny option is dropped.
 课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。Hou 2025 为 33 份材料构建了泛线粒体基因组和泛质体基因组，并鉴定了 NUMT 和 NUPT。如果重新启动，更新后的计划只研究线粒体组装图的复杂性和重组潜力，用 Oatk 在 PRJNA1021789 和 PRJNA1219332 上组装。母系系统发育这一选项已去掉。
 
+**Status decision (2027-01-02).** Closed. The project stays closed and can restart only after it is reframed.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭，只有在重新定位之后才能重新启动。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** If restarted, how complex are mitochondrial assembly graphs across public grape long reads, and what recombination potential do those graphs show?

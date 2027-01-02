@@ -1,5 +1,8 @@
 # Status: Population-level evolution of the sex-determining region (demoted)
 
+> **Status decision (2027-01-02).** Closed. The project stays closed.
+> **状态决定（2027-01-02）。** 已关闭。本课题保持关闭。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Closed. The cross-genus comparison is already published, and the remainder needs reliable sex records for wild plants, which this repository does not have. It is not reopened without a new public sex-record list.

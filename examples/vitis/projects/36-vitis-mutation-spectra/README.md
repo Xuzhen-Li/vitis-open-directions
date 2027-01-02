@@ -2,6 +2,9 @@
 
 中文：葡萄序列背景依赖的突变谱与甲基化相关突变
 
+> **Novelty audit (2027-01-02).** Open. Searches of grapevine with mutation spectrum, mutation rate, de novo mutation or mutagenesis from 2023 to 2027 returned grapevine clonal-diversity studies, not methylation-associated spectra. The cross-eukaryote study of methylation-associated mutagenesis (PNAS 2026, [10.1073/pnas.2516368123](https://doi.org/10.1073/pnas.2516368123)) covers 108 species; its abstract does not name grapevine, and the full text on PubMed Central contains no mention of Vitis or grape. Wang 2026 (bioRxiv, [10.64898/2026.11.23.768609](https://doi.org/10.64898/2026.11.23.768609)) modelled trinucleotide composition from mutation spectra in 25 plants, without a grapevine-specific methylation test in the abstract.
+> **新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年以葡萄加突变谱、突变率、新生突变或诱变检索，得到的是葡萄无性系多样性研究，不是甲基化相关突变谱。跨真核生物的甲基化相关突变研究（PNAS 2026，[10.1073/pnas.2516368123](https://doi.org/10.1073/pnas.2516368123)）覆盖 108 个物种；摘要没有提到葡萄，PubMed Central 上的全文也没有出现 Vitis 或 grape。Wang 2026（bioRxiv，[10.64898/2026.11.23.768609](https://doi.org/10.64898/2026.11.23.768609)）用 25 种植物的突变谱建模三核苷酸组成，摘要中没有针对葡萄的甲基化检验。
+
 以葡萄自身 WGBS 的局部 CG/CHG 甲基化预测基因组内突变率为主假设，按可调用位点数归一化，用 DAC=1 与 DAC=2–3 对照排除测序误差，并用中性体细胞或家系新发突变校准基因区突变偏好。
 
 Not scored · Layer: new Q1 direction (2026-12-28) · Origin: new · Status: plan, 2026-12-28 · Progress: [STATUS.md](STATUS.md)

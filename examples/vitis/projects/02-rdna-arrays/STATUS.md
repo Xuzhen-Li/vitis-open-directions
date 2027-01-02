@@ -1,6 +1,8 @@
 # Status: 45S and 5S rDNA arrays in near-complete grape assemblies
 
-> **Archived / Closed (2026-12-16)**
+> **Reopened (2027-01-02).** The 2026-12-28 audit class is OPEN, and paired long reads now cover the earlier gap. The 2026-12-16 closed marker below is kept as a record and no longer applies.
+> **已重新开放（2027-01-02）。** 2026-12-28 审查分类为 OPEN，配对长读长已补上之前的缺口。下面 2026-12-16 的关闭标记仅作为记录保留，不再适用。
+> Earlier marker, kept as a record / 早先的标记，作为记录保留: **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: The standalone rDNA paper is paused and closed. Matched long reads are missing for most assemblies, the pilot never ran, and FISH site-count controls cover too few species (see the STATUS page). The local directory `atlas_rdna` keeps that record as a lesson and is not a public result.
 > Continued by: No successor project.

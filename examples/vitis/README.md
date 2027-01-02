@@ -24,48 +24,50 @@ The catalogue now holds 38 public-data projects: the 30 existing projects, each 
 
 Population analyses use three panels: `panel_dedup_clone`, `panel_unrelated_2nd` (KING kinship < 0.0884) and `panel_single_callset`. The MAF-filtered PRJEB123002 call set is never merged with re-called WGS. Checked sources are in [SOURCES_CHECKED_20261228.tsv](../../docs/SOURCES_CHECKED_20261228.tsv), and companion repositories are described in [CROSS_REPO_INTEGRATION.md](../../docs/CROSS_REPO_INTEGRATION.md).
 
+**Status on 2027-01-02.** The last column gives the current status. Of the 38 projects, 26 are open, 11 are closed and 1 is paused. Open (26): 01, 02 and 10 are reopened, because the 2026-12-28 audit classed them OPEN; 31 is open but partly scooped; the others are open, and those classed PARTIAL_OVERLAP_REFRAME stay on their reframed plan. Closed (11): 04, 07, 09, 15, 21 and 22 stay closed, and 09 is kept as a teaching example; 06 is closed as scooped; 11, 12, 20 and 26 stay closed and can restart only after they are reframed. Paused (1): 18, because TRASH could not be installed. The novelty audit of projects 31–38 is in [examples/vitis/NOVELTY_AUDIT_31_38_20270102.md](NOVELTY_AUDIT_31_38_20270102.md). Earlier dated notes below are kept as records.
+
 ### Catalogue
 
-| # | Project | 2026-12-28 class |
-|---|---|---|
-| 01 | [Telomeres and interstitial telomeric repeats across near-complete grape haplotypes](projects/01-telomere-and-interstitial-telomeric-repeats/README.md) | OPEN |
-| 02 | [45S and 5S rDNA arrays in near-complete grape assemblies](projects/02-rdna-arrays/README.md) | OPEN |
-| 03 | [Endogenous florendovirus insertions across grape haplotypes](projects/03-endogenous-florendoviruses/README.md) | OPEN |
-| 04 | [Virus discovery across public grape RNA-seq and unmapped reads](projects/04-virus-discovery-in-public-data/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 05 | [Gene presence/absence across grape pangenomes under one pipeline](projects/05-gene-pav-across-pangenomes/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 06 | [A genus-wide NLR catalogue with integrated domains and collapse checks](projects/06-vitis-pan-nlrome/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 07 | [Copy number and birth–death of stilbene and aroma gene families (STS, TPS, CCD, LOX)](projects/07-metabolic-gene-families/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 08 | [A harmonised identity table for public grape resequencing panels](projects/08-harmonised-sample-panel/README.md) | OPEN |
-| 09 | [Graph genotyping of the berry colour locus](projects/09-berry-colour-locus-graph/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 10 | [Ancestral recombination graphs for hundreds of grape genomes and domestication timing](projects/10-arg-domestication-timing/README.md) | OPEN |
-| 11 | [Sequence-to-expression models and plant foundation models evaluated on grape](projects/11-sequence-to-function-models/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 12 | [Convergent domestication: grape compared with other crops in one pipeline](projects/12-convergent-domestication-cross-crop/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 13 | [Somatic mutation spectra across grape cultivars, with rates where clone dates are known](projects/13-somatic-mutation-spectra-across-cultivars/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 14 | [TE insertion polymorphisms in cultivated grape from graph genotyping](projects/14-te-insertion-polymorphisms-cultivated/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 15 | [Introgression on a graph pangenome: wild-to-cultivated and hybrid cultivars](projects/15-graph-introgression/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 16 | [Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](projects/16-graph-sv-load/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 17 | [Large inversions: discovery in assemblies, population genotyping and suppressed recombination](projects/17-large-inversions-in-populations/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 18 | [Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](projects/18-vitis-muscadinia-centromeres/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 19 | [Cross-species allele-specific expression and cis/trans regulatory divergence](projects/19-public-rnaseq-on-t2t/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 20 | [Archaeological grape seeds: graph mapping and low-coverage imputation](projects/20-ancient-seeds-on-graph/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 21 | [Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers](projects/21-gwas-meta-and-cross-ancestry-prediction/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 22 | [Population-level evolution of the sex-determining region (demoted)](projects/22-sex-region-population-level/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) |
-| 23 | [Family parentage and relationship QC on public grape records](projects/23-family-parentage/README.md) | OPEN |
-| 24 | [Pedigree and linkage-disequilibrium recombination maps in grape](projects/24-recombination-maps/README.md) | OPEN |
-| 25 | [Transposable-element annotation methods, library curation and automation](projects/25-te-annotation-methods/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 26 | [Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy](projects/26-mitochondrial-genomes/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](projects/27-model-based-te-and-tandem-repeats/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 28 | [Inclusion rules and versioned panels for public high-quality Vitaceae genomes](projects/28-hq-genome-inclusion-panels/README.md) | OPEN |
-| 29 | [Concordance of republished assemblies of the same grape genotype](projects/29-assembly-republish-concordance/README.md) | OPEN |
-| 30 | [Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks](projects/30-rootstock-resistance-haplotypes/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 31 | [Genome-wide short tandem repeat variation in grapevine: mutation spectra, population structure and allele-specific effects](projects/31-vitis-str-variation/README.md) | NEW |
-| 32 | [De novo gene birth and turnover across the genus Vitis](projects/32-vitis-de-novo-genes/README.md) | NEW |
-| 33 | [Cell-type-resolved evolutionary constraint in grapevine](projects/33-vitis-celltype-constraint/README.md) | NEW |
-| 34 | [Sequence-resolved copy-number haplotypes of duplicated grape genes](projects/34-vitis-paralog-resolved-cnv/README.md) | NEW |
-| 35 | [Allelic and ectopic gene conversion in grapevine genomes](projects/35-vitis-gene-conversion/README.md) | NEW |
-| 36 | [Context-dependent mutation spectra and methylation-associated mutagenesis in grapevine](projects/36-vitis-mutation-spectra/README.md) | NEW |
-| 37 | [Protein-structure-aware constraint on coding variation in grapevine](projects/37-vitis-structural-constraint/README.md) | NEW |
-| 38 | [Retention and domestication of ancient triplication-derived genes across Vitaceae](projects/38-vitaceae-paleologs/README.md) | NEW |
+| # | Project | 2026-12-28 class | Status on 2027-01-02 |
+|---|---|---|---|
+| 01 | [Telomeres and interstitial telomeric repeats across near-complete grape haplotypes](projects/01-telomere-and-interstitial-telomeric-repeats/README.md) | OPEN | Reopened |
+| 02 | [45S and 5S rDNA arrays in near-complete grape assemblies](projects/02-rdna-arrays/README.md) | OPEN | Reopened |
+| 03 | [Endogenous florendovirus insertions across grape haplotypes](projects/03-endogenous-florendoviruses/README.md) | OPEN | Open |
+| 04 | [Virus discovery across public grape RNA-seq and unmapped reads](projects/04-virus-discovery-in-public-data/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed |
+| 05 | [Gene presence/absence across grape pangenomes under one pipeline](projects/05-gene-pav-across-pangenomes/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 06 | [A genus-wide NLR catalogue with integrated domains and collapse checks](projects/06-vitis-pan-nlrome/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed / scooped |
+| 07 | [Copy number and birth–death of stilbene and aroma gene families (STS, TPS, CCD, LOX)](projects/07-metabolic-gene-families/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed |
+| 08 | [A harmonised identity table for public grape resequencing panels](projects/08-harmonised-sample-panel/README.md) | OPEN | Open |
+| 09 | [Graph genotyping of the berry colour locus](projects/09-berry-colour-locus-graph/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed; teaching example |
+| 10 | [Ancestral recombination graphs for hundreds of grape genomes and domestication timing](projects/10-arg-domestication-timing/README.md) | OPEN | Reopened |
+| 11 | [Sequence-to-expression models and plant foundation models evaluated on grape](projects/11-sequence-to-function-models/README.md) | PARTIAL_OVERLAP_REFRAME | Closed; restart only after reframing |
+| 12 | [Convergent domestication: grape compared with other crops in one pipeline](projects/12-convergent-domestication-cross-crop/README.md) | PARTIAL_OVERLAP_REFRAME | Closed; restart only after reframing |
+| 13 | [Somatic mutation spectra across grape cultivars, with rates where clone dates are known](projects/13-somatic-mutation-spectra-across-cultivars/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 14 | [TE insertion polymorphisms in cultivated grape from graph genotyping](projects/14-te-insertion-polymorphisms-cultivated/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 15 | [Introgression on a graph pangenome: wild-to-cultivated and hybrid cultivars](projects/15-graph-introgression/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed |
+| 16 | [Inherited and clonal structural variants on a graph: where hemizygous SVs sit and why](projects/16-graph-sv-load/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 17 | [Large inversions: discovery in assemblies, population genotyping and suppressed recombination](projects/17-large-inversions-in-populations/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 18 | [Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point](projects/18-vitis-muscadinia-centromeres/README.md) | PARTIAL_OVERLAP_REFRAME | Paused |
+| 19 | [Cross-species allele-specific expression and cis/trans regulatory divergence](projects/19-public-rnaseq-on-t2t/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 20 | [Archaeological grape seeds: graph mapping and low-coverage imputation](projects/20-ancient-seeds-on-graph/README.md) | PARTIAL_OVERLAP_REFRAME | Closed; restart only after reframing |
+| 21 | [Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers](projects/21-gwas-meta-and-cross-ancestry-prediction/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed |
+| 22 | [Population-level evolution of the sex-determining region (demoted)](projects/22-sex-region-population-level/README.md) | SCOOPED_OR_CROWDED (Crowded / Pivot recommended) | Closed |
+| 23 | [Family parentage and relationship QC on public grape records](projects/23-family-parentage/README.md) | OPEN | Open |
+| 24 | [Pedigree and linkage-disequilibrium recombination maps in grape](projects/24-recombination-maps/README.md) | OPEN | Open |
+| 25 | [Transposable-element annotation methods, library curation and automation](projects/25-te-annotation-methods/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 26 | [Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy](projects/26-mitochondrial-genomes/README.md) | PARTIAL_OVERLAP_REFRAME | Closed; restart only after reframing |
+| 27 | [Model-based analysis of transposable elements and tandem repeats across Vitaceae reference genomes](projects/27-model-based-te-and-tandem-repeats/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 28 | [Inclusion rules and versioned panels for public high-quality Vitaceae genomes](projects/28-hq-genome-inclusion-panels/README.md) | OPEN | Open |
+| 29 | [Concordance of republished assemblies of the same grape genotype](projects/29-assembly-republish-concordance/README.md) | OPEN | Open |
+| 30 | [Haplotype structure of known resistance loci in chromosome-level grape hybrid rootstocks](projects/30-rootstock-resistance-haplotypes/README.md) | PARTIAL_OVERLAP_REFRAME | Open; reframed |
+| 31 | [Genome-wide short tandem repeat variation in grapevine: mutation spectra, population structure and allele-specific effects](projects/31-vitis-str-variation/README.md) | NEW | Open; partly scooped |
+| 32 | [De novo gene birth and turnover across the genus Vitis](projects/32-vitis-de-novo-genes/README.md) | NEW | Open |
+| 33 | [Cell-type-resolved evolutionary constraint in grapevine](projects/33-vitis-celltype-constraint/README.md) | NEW | Open |
+| 34 | [Sequence-resolved copy-number haplotypes of duplicated grape genes](projects/34-vitis-paralog-resolved-cnv/README.md) | NEW | Open |
+| 35 | [Allelic and ectopic gene conversion in grapevine genomes](projects/35-vitis-gene-conversion/README.md) | NEW | Open |
+| 36 | [Context-dependent mutation spectra and methylation-associated mutagenesis in grapevine](projects/36-vitis-mutation-spectra/README.md) | NEW | Open |
+| 37 | [Protein-structure-aware constraint on coding variation in grapevine](projects/37-vitis-structural-constraint/README.md) | NEW | Open |
+| 38 | [Retention and domestication of ancient triplication-derived genes across Vitaceae](projects/38-vitaceae-paleologs/README.md) | NEW | Open |
 
 ## What is here
 

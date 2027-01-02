@@ -2,6 +2,9 @@
 
 中文：葡萄全基因组短串联重复变异：突变谱、群体结构与等位特异效应
 
+> **Novelty audit (2027-01-02).** Open; partly scooped. Xia 2026 (bioRxiv, [10.64898/2026.10.21.760403](https://doi.org/10.64898/2026.10.21.760403)) already built a genome-wide STR catalogue in a perennial fruit crop: 117,119 polymorphic STRs in 212 olive accessions, with STR-based population structure compared with SNP ancestry. Genome-wide STR maps also exist for Arabidopsis (Zhang 2025, Genome Biology, [10.1186/s13059-025-03720-5](https://doi.org/10.1186/s13059-025-03720-5)) and rice (Tan 2025, Journal of Genetics and Genomics, [10.1016/j.jgg.2025.03.005](https://doi.org/10.1016/j.jgg.2025.03.005)). Searches of 2023 to 2027 found grapevine SSR marker studies only, and no genome-wide grapevine STR length-variation study. The angle that still works is grapevine itself: the comparison of STR mutations that arise during clonal propagation with STR polymorphisms in sexual populations, and the calibration of short-read STR genotypes against paired long reads. The short-read step compares HipSTR and ConSTRain on the paired samples instead of committing to one tool.
+> **新颖性审查（2027-01-02）。** 开放；部分已被抢先。Xia 2026（bioRxiv，[10.64898/2026.10.21.760403](https://doi.org/10.64898/2026.10.21.760403)）已在多年生果树中建立全基因组 STR 目录：212 份橄榄材料中有 117,119 个多态 STR，并把基于 STR 的群体结构与 SNP 祖先成分作了比较。拟南芥（Zhang 2025，Genome Biology，[10.1186/s13059-025-03720-5](https://doi.org/10.1186/s13059-025-03720-5)）和水稻（Tan 2025，Journal of Genetics and Genomics，[10.1016/j.jgg.2025.03.005](https://doi.org/10.1016/j.jgg.2025.03.005)）也已有全基因组 STR 图谱。2023 年至 2027 年的检索只找到葡萄 SSR 标记研究，没有找到葡萄全基因组 STR 长度变异研究。仍可做的角度是葡萄本身：比较无性繁殖过程中产生的 STR 突变与有性群体中分离的 STR 多态，并用配对长读长校准短读长 STR 分型。短读长步骤在配对样本上比较 HipSTR 和 ConSTRain，而不预先选定一个工具。
+
 用长读长建立葡萄 STR 目录，在 72 对长短读长样本上按基序和长度分层校准短读长分型，比较克隆与有性繁殖下的 STR 突变谱特征，并在杂合个体内用 β-二项模型检验等位特异表达。
 
 Not scored · Layer: new Q1 direction (2026-12-28) · Origin: new · Status: plan, 2026-12-28 · Progress: [STATUS.md](STATUS.md)
@@ -63,6 +66,11 @@ Compare populations with hypergeometric projection or equal-size sampling and re
 | [TRTools](https://github.com/gymrek-lab/TRTools) | STR VCF handling. |
 | [Olive_STRs](https://github.com/acg-team/Olive_STRs) | Reference code for the olive study. |
 | [PlantCAD2](https://github.com/plantcad/plantcad) | Optional supplementary scoring only; GPU required and training-set leakage must be checked. |
+
+
+**Short-read caller decision (2027-01-02).** The short-read step compares HipSTR and ConSTRain on the 72 paired long-read and short-read samples, stratified by motif length and allele length, and does not commit to one tool. ExpansionHunter, named with HipSTR in [the publication spec](../../../../docs/publication-specs/03_project_31.md), can be reported alongside.
+
+**短读长分型工具决定（2027-01-02）。** 短读长步骤在 72 对配对的长读长和短读长样本上比较 HipSTR 和 ConSTRain，按基序长度和等位基因长度分层，不预先选定一个工具。[发表规格](../../../../docs/publication-specs/03_project_31.md)中与 HipSTR 一起写出的 ExpansionHunter 可以一并报告。
 
 ## Cross-repository links
 

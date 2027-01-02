@@ -3,6 +3,9 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/35-vitis-gene-conversion/README.md) · Depends on / 依赖: [handbook 08](08_harmonised_sample_panel.md), projects 23, 24, [handbook 28](28_hq_genome_inclusion_panels.md)
 
+**Novelty audit (2027-01-02).** Open. A search of grapevine or Vitaceae with gene conversion from 2023 to 2027 returned no grapevine gene-conversion study, and an abstract search for gene conversion in grapevine returned none. Plant precedents are in other groups: Jiang 2026 (Nature Communications, [10.1038/s41467-026-75279-z](https://doi.org/10.1038/s41467-026-75279-z)) reported GC-biased gene conversion in rice, and a Planta 2026 survey of 495 angiosperm genomes ([10.1007/s00425-026-05005-y](https://doi.org/10.1007/s00425-026-05005-y)) linked GC content to GC-biased gene conversion across families. Details: [novelty audit](../examples/vitis/NOVELTY_AUDIT_31_38_20270102.md).
+**新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年以葡萄或葡萄科加基因转换检索，没有找到葡萄基因转换研究；在摘要中检索葡萄与基因转换也没有结果。植物先例在其他类群：Jiang 2026（Nature Communications，[10.1038/s41467-026-75279-z](https://doi.org/10.1038/s41467-026-75279-z)）报告了水稻中的 GC 偏好基因转换，Planta 2026 对 495 个被子植物基因组的调查（[10.1007/s00425-026-05005-y](https://doi.org/10.1007/s00425-026-05005-y)）在科一级把 GC 含量与 GC 偏好基因转换联系起来。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Is GC-biased gene conversion detectable in wild outcrossing Vitis after jointly estimating ancestral-state mispolarisation, does it increase with recombination, and do tandem paralogue arrays show mosaic divergence from ectopic conversion?

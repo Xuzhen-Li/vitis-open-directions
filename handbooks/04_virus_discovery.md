@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/04-virus-discov
 **Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived; no new run is planned. This handbook keeps the week-1 steps so the archived plan can be checked or reused, and it does not restart the project.
 课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明：保持归档，不计划新的运行。本手册保留第一周步骤，便于核对或复用归档计划，并不重新启动该课题。
 
+**Status decision (2027-01-02).** Closed. The project stays closed. The steps below are kept as a record.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭。下面的步骤作为记录保留。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Which viruses are detectable in public grape sequencing data, and how much does detection depend on library preparation?

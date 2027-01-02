@@ -3,6 +3,9 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/32-vitis-de-novo-genes/README.md) · Depends on / 依赖: project 05, [handbook 28](28_hq_genome_inclusion_panels.md), [handbook 08](08_harmonised_sample_panel.md)
 
+**Novelty audit (2027-01-02).** Open. Searches of grapevine with de novo gene, orphan gene and taxonomically restricted gene from 2023 to 2027 returned no grapevine de novo gene study. The closest plant studies are in Brassicaceae: Owoyemi 2026 (bioRxiv, [10.64898/2026.10.13.758884](https://doi.org/10.64898/2026.10.13.758884)) traced de novo genes across 21 Brassicaceae genomes, and Patiou 2025 (bioRxiv, [10.1101/2025.09.04.674254](https://doi.org/10.1101/2025.09.04.674254)) studied translation of intergenic ORFs and de novo gene emergence in Arabidopsis. These are method precedents, not grapevine results. Details: [novelty audit](../examples/vitis/NOVELTY_AUDIT_31_38_20270102.md).
+**新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年以葡萄加 de novo gene、orphan gene、taxonomically restricted gene 检索，没有找到葡萄从头起源基因研究。最接近的植物研究在十字花科：Owoyemi 2026（bioRxiv，[10.64898/2026.10.13.758884](https://doi.org/10.64898/2026.10.13.758884)）在 21 个十字花科基因组中追踪从头起源基因，Patiou 2025（bioRxiv，[10.1101/2025.09.04.674254](https://doi.org/10.1101/2025.09.04.674254)）研究拟南芥基因间 ORF 的翻译和从头起源基因的出现。这些是方法先例，不是葡萄的结果。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** How often do transcribed de novo ORFs arise and disappear across Vitis species, and are high-confidence de novo ORFs under purifying selection, measured as class-aggregated ΣπN/ΣπS against matched neutral ORFs?

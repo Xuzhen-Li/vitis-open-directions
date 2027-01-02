@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/06-vitis-pan-nl
 **Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED`. Guo 2025 already built an NLR repertoire across 72 accessions, and Wang 2026 has a dedicated pan-NLRome section. The updated plan is to archive it or keep it only as a methods validation set. The usable remainder, the ratio of DNA copies to intact coding copies in NLR neighbourhoods, moves to project 34.
 课题页上的审查分类是 `SCOOPED_OR_CROWDED`。Guo 2025 已在 72 份材料中建立 NLR 组成，Wang 2026 有专门的泛 NLR 组部分。更新后的计划是归档，或只保留为方法验证集。仍可用的部分，即 NLR 邻近区域中 DNA 拷贝与完整编码拷贝的比例，移到课题 34。
 
+**Status decision (2027-01-02).** Closed / scooped. A genus-wide NLR catalogue is already published (Guo 2025, [doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7); Wang 2026 preprint, [doi:10.64898/2026.04.20.719760](https://doi.org/10.64898/2026.04.20.719760); Nature Plants, [doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)). The steps below are kept as a methods check. The usable remainder, the ratio of DNA copies to intact coding copies in NLR neighbourhoods, moves to project 34.
+**状态决定（2027-01-02）。** 已关闭 / 已被抢先。葡萄属范围的 NLR 目录已经发表（Guo 2025，[doi:10.1038/s41588-025-02111-7](https://doi.org/10.1038/s41588-025-02111-7)；Wang 2026 预印本，[doi:10.64898/2026.04.20.719760](https://doi.org/10.64898/2026.04.20.719760)；Nature Plants，[doi:10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)）。下面的步骤作为方法核查保留。仍可用的部分，即 NLR 邻近区域中 DNA 拷贝与完整编码拷贝的比例，移到课题 34。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** How large is the grape NLR repertoire across lineages, which integrated domains occur, and does the repertoire saturate? Under the updated plan this is asked only as a methods check against published repertoires.

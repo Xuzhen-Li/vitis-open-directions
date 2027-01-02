@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/15-graph-introg
 **Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED`. Wang 2026 estimates that about 14% of the genome on average comes from introgression across 639 accessions of 48 *Vitis* species, and Guo 2025 already did a haplotype-aware hybridisation history. The updated plan says: leave archived. The hybrid-rootstock haplotype part moves to project 30.
 课题页上的审查分类是 `SCOOPED_OR_CROWDED`。Wang 2026 估计，在 48 个 *Vitis* 物种的 639 份材料中，平均约 14% 的基因组来自渗入；Guo 2025 已经做了单倍型分辨的杂交历史。更新后的计划写明保持归档。杂交砧木单倍型部分移到课题 30。
 
+**Status decision (2027-01-02).** Closed. The project stays closed. The steps below are kept as a record.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭。下面的步骤作为记录保留。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Which introgressed segments carry structural variants that SNP-based maps miss, and how are donor species arranged along the genomes of hybrid cultivars and rootstocks?

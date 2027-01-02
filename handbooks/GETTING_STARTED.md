@@ -59,7 +59,7 @@ A practical first choice, if you have no preference:
 | Work from public run metadata | 31 or 32 | Day 1 is an ENA metadata query, no genome download |
 | Avoid a paused or archived line | Read the project `STATUS.md` first | Some pages still carry an older banner; see below |
 
-Some project pages still show **Archived / Closed (2026-12-16)**, while the 2026-12-28 catalogue gives those projects a later class. Project 18 stays paused, and the STR caller for project 31 is not settled. These points are listed in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) and are not decided here. Read the latest `STATUS.md` and do not treat a handbook as permission to reopen a project.
+Some project pages still show **Archived / Closed (2026-12-16)**, while the 2026-12-28 catalogue gives those projects a later class. Project 18 stays paused, and the STR caller for project 31 is not settled. These points are listed in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). They were decided on 2027-01-02: 01, 02 and 10 are reopened, and their 2026-12-16 markers are kept only as records; 04, 07, 09, 15, 21 and 22 stay closed, with 09 kept as a teaching example; 11, 12, 20 and 26 stay closed and can restart only after they are reframed; 06 is closed as scooped; 18 stays paused. Project 31 compares HipSTR and ConSTRain instead of committing to one short-read tool. The current status of all 38 projects is the last column of the catalogue in [README.md](../README.md). Read the latest `STATUS.md` and do not treat a handbook as permission to reopen a project.
 
 ## 3. First day
 
@@ -128,7 +128,7 @@ awk 'NR==1' study.filereport.tsv
 | 只做公开 run 的元数据 | 31 或 32 | 第一天是 ENA 元数据查询，不用下载基因组 |
 | 避开暂停或归档的路线 | 先读课题的 `STATUS.md` | 有些页面仍保留较早的横幅，见下 |
 
-有些课题页仍写着 **Archived / Closed (2026-12-16)**，而 2026-12-28 的目录给这些课题标了后来的分类。课题 18 保持暂停，课题 31 的 STR 分型工具也还没有定。这些事项列在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)，本页不做决定。请阅读最新的 `STATUS.md`，不要把手册当成重新开放某个课题的许可。
+有些课题页仍写着 **Archived / Closed (2026-12-16)**，而 2026-12-28 的目录给这些课题标了后来的分类。课题 18 保持暂停，课题 31 的 STR 分型工具也还没有定。这些事项列在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)。它们已于 2027-01-02 决定：01、02、10 重新开放，其 2026-12-16 标记仅作为记录保留；04、07、09、15、21、22 保持关闭，09 作为教学示例保留；11、12、20、26 保持关闭，只有在重新定位之后才能重新启动；06 因已被抢先而关闭；18 保持暂停。课题 31 比较 HipSTR 和 ConSTRain，不预先选定一个短读长工具。38 个课题的当前状态见 [README.zh.md](../README.zh.md) 目录的最后一列。请阅读最新的 `STATUS.md`，不要把手册当成重新开放某个课题的许可。
 
 ## 3. 第一天
 

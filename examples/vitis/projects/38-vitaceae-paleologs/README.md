@@ -2,6 +2,9 @@
 
 中文：葡萄科古三倍化来源基因的保留与驯化
 
+> **Novelty audit (2027-01-02).** Open. Wang 2026 (Nature Plants, [10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)) reconstructed karyotype evolution across Vitaceae; its abstract describes chromosome rearrangements and NLR evolution and does not report paleolog retention or enrichment of paleologs among domestication candidates. McKibben 2026 (bioRxiv, [10.64898/2026.03.09.710542](https://doi.org/10.64898/2026.03.09.710542)) tested paleolog enrichment among domestication candidates in 22 crops; the full text names no Vitis species and mentions Vitaceae only as one family in a comparison of paleolog retention. These are precedents, not the same analysis in grape.
+> **新颖性审查（2027-01-02）。** 开放。Wang 2026（Nature Plants，[10.1038/s41477-026-02442-1](https://doi.org/10.1038/s41477-026-02442-1)）重建了葡萄科的核型演化；摘要描述染色体重排和 NLR 演化，没有报告古多倍化基因的保留，也没有报告古多倍化基因在驯化候选基因中的富集。McKibben 2026（bioRxiv，[10.64898/2026.03.09.710542](https://doi.org/10.64898/2026.03.09.710542)）在 22 种作物中检验古多倍化基因在驯化候选基因中的富集；全文没有提到任何 Vitis 物种，只在古多倍化基因保留的比较中把葡萄科作为一个科提到。这些是先例，不是在葡萄中做过的同一分析。
+
 先试点量化葡萄科分化后 γ 古三倍化基因的谱系特异丢失，再用 LD 聚簇后的独立选择位点或环形块移位置换检验驯化富集，并控制转录因子等剂量敏感功能类别。
 
 Not scored · Layer: new Q1 direction (2026-12-28) · Origin: new · Status: plan, 2026-12-28 · Progress: [STATUS.md](STATUS.md)

@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/01-telomere-and
 **Status / 状态.** The project page carries an **Archived / Closed (2026-12-16)** banner: the confirmatory telomere scan is closed because the decoy-motif control did not pass, and the folder is continued by project 18 only for an interstitial-telomere check after that project passes its gate. The later audit on the same page is `OPEN` and says to keep the scan closed until a new preregistered pilot passes. This handbook follows that pilot. It does not reopen the closed scan.
 课题页顶部有 **Archived / Closed (2026-12-16)** 标记：确证性端粒扫描已关闭，原因是诱饵基序对照没有通过；该文件夹只由课题 18 在其门槛通过后，用于间质端粒检查。同一页后面的审查标为 `OPEN`，并要求在新的预注册试点通过之前保持扫描关闭。本手册按该试点写，不重新打开已关闭的扫描。
 
+**Status decision (2027-01-02).** Reopened. The 2026-12-28 audit class is OPEN. The 2026-12-16 closed marker on the project page is kept as a record and no longer applies. The earlier confirmatory scan stays closed as a result; this handbook follows the new preregistered pilot.
+**状态决定（2027-01-02）。** 已重新开放。2026-12-28 审查分类为 OPEN。课题页上 2026-12-16 的关闭标记作为记录保留，不再适用。此前的确认性扫描作为结果仍保持关闭；本手册按新的预注册试点进行。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** How much do telomere array lengths and the positions of interstitial telomeric sequences (ITS) vary among grape haplotypes, and are ITS clusters found where karyotype changes are known, such as the *Vitis* chr7 fusion point?

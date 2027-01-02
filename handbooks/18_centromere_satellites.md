@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/18-vitis-muscad
 **Status / 状态.** The project stays paused. The failed TRASH installation stays in the STATUS history. The updated plan drops the chr7 fusion as the main line and studies mutation dynamics of centromeric satellite arrays on T2T haplotypes and clonal long reads. No gap-free *Muscadinia* assembly is in NCBI. Week 1 below is the gate check, not a restart.
 本课题保持暂停。TRASH 安装失败的记录保留在 STATUS 历史中。更新后的计划不再把 chr7 融合作为主线，改为在 T2T 单倍型和克隆长读长上研究着丝粒卫星阵列的突变动态。NCBI 中没有无缺口的 *Muscadinia* 组装。下面的第一周是门槛检查，不是重新启动。
 
+**Status decision (2027-01-02).** Paused. TRASH could not be installed, so the project stays paused. Week 1 below stays a gate check.
+**状态决定（2027-01-02）。** 暂停。TRASH 未能安装，因此本课题保持暂停。下面的第一周仍是门槛检查。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** On T2T haplotypes and clonal long reads, how do centromeric satellite arrays change, and can those changes be measured without treating the *Vitis* chr7 fusion as the main question?

@@ -2,6 +2,9 @@
 
 中文：芪合酶与香气基因家族（STS、TPS、CCD、LOX）的拷贝数与生灭
 
+> **Status decision (2027-01-02).** Closed. The project stays closed.
+> **状态决定（2027-01-02）。** 已关闭。本课题保持关闭。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: The STS permutation test did not meet its pre-set threshold and stays exploratory, and the aroma draft is frozen with its power simulation unrun (see the STATUS page). Local aroma drafts and the STS trial stay in their original directories and are not promoted.

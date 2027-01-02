@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/22-sex-region-p
 **Status / 状态.** The project stays demoted and archived. Massonnet 2025 already compared the sex-determining region across Vitaceae genera. The question kept is population-level: how many times, and from which wild male lineages, the hermaphrodite haplotype of cultivated grape arose. Gate: the project starts only if the inventory of sexed wild samples reaches the preregistered minimum; otherwise it stays parked.
 本课题保持降级和归档。Massonnet 2025 已经比较了葡萄科各属的性别决定区域。保留的问题是群体水平的：栽培葡萄的两性花单倍型起源了几次，来自哪些野生雄性谱系。门槛：只有带性别记录的野生样本清单达到预注册的最低数量，课题才开始；否则继续暂停。
 
+**Status decision (2027-01-02).** Closed. The project stays closed. The steps below are kept as a record.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭。下面的步骤作为记录保留。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** How many times, and from which wild male lineages, did the hermaphrodite haplotype of cultivated grape arise, and how diverse are wild male and female haplotypes across the range?

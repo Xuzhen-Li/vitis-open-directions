@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/09-berry-colour
 **Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived and keep as a teaching example for graph genotyping. The colour locus is well studied, most recently Reynard 2025.
 课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明：保持归档，作为图分型的教学示例。颜色位点已被充分研究，最近的是 Reynard 2025。
 
+**Status decision (2027-01-02).** Closed. The project stays closed and is kept as a teaching example for graph genotyping.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭，作为图分型的教学示例保留。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Can graph genotyping recover colour-locus haplotypes from short reads well enough to predict berry colour?

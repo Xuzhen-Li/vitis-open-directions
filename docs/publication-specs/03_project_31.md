@@ -85,3 +85,9 @@ Calibrated against 72 paired long- and short-read grapevine genomes, a genome-wi
 - **体细胞 STR 信号与 PCR stutter 噪声的极限博弈**：公开短读长 WGS 多数为 PCR-amplified Illumina 文库（10–20×），在单碱基（1 bp）和二碱基（2 bp）STR 上 PCR stutter 极易伪装为体细胞突变。即使要求 ≥ 20× 且双工具一致，1 bp 均聚物仍必须剔除出体细胞比较，仅在 2–6 bp 基序（优先 3–6 bp）上做体细胞推断。
 - **候选 eSTR 在高 LD 品种中无法仅靠统计证明因果**：条件于 ±50 kb 最高 LD SNP 只能排除单 SNP 混杂，无法完全排除未分型的局部 SV/TE 连锁；因此全文措辞严格限定为「candidate eSTRs associated with ASE」。
 - **短读长 `< 80 bp` 截断的系统盲区**：长微卫星（尤其是多态性最高的二碱基长阵列）只能由 72 份长读长组装覆盖，无法在千人短读长群体中完整追踪。
+
+## Decision on the short-read caller (2027-01-02) · 短读长分型工具的决定（2027-01-02）
+
+The short-read step compares HipSTR and ConSTRain on the paired long-read and short-read samples, and does not commit to one tool. The HipSTR and ExpansionHunter text above is kept unchanged; ExpansionHunter can be reported alongside as a third caller.
+
+短读长步骤在配对的长读长和短读长样本上比较 HipSTR 和 ConSTRain，不预先选定一个工具。上面关于 HipSTR 和 ExpansionHunter 的文字保持不变；ExpansionHunter 可以作为第三个分型工具一并报告。

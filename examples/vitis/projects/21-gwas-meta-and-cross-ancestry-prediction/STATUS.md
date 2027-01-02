@@ -1,5 +1,8 @@
 # Status: Meta-analysis of public GWAS, cross-ancestry genomic prediction and SV markers
 
+> **Status decision (2027-01-02).** Closed. The project stays closed.
+> **状态决定（2027-01-02）。** 已关闭。本课题保持关闭。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Closed. No public phenotype table aligned to the resequencing panel was available, and the feasibility score was 1. The inventory step is not scheduled in this round.
