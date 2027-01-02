@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/11-sequence-to-
 **Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. An IVES poster (2026-06-22) retrained DeepCRE on 163 public grapevine RNA-seq samples. The updated plan drops the standalone transfer benchmark and uses plant DNA foundation models only as a shared scoring module.
 课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。一份 IVES 海报（2026-06-22）在 163 个公开葡萄 RNA-seq 样本上重新训练了 DeepCRE。更新后的计划不再做独立的迁移基准，只把植物 DNA 基础模型作为共用打分模块。
 
+**Status decision (2027-01-02).** Closed. The project stays closed and can restart only after it is reframed.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭，只有在重新定位之后才能重新启动。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Do models trained on other plants score grape sequence in a way that beats a grape-only model and a simple k-mer baseline, when splits keep paralogues together?

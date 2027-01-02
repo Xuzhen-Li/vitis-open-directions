@@ -3,6 +3,9 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/36-vitis-mutation-spectra/README.md) · Depends on / 依赖: [handbook 08](08_harmonised_sample_panel.md), [handbook 28](28_hq_genome_inclusion_panels.md), project 13, [handbook 35](35_vitis_gene_conversion.md)
 
+**Novelty audit (2027-01-02).** Open. Searches of grapevine with mutation spectrum, mutation rate, de novo mutation or mutagenesis from 2023 to 2027 returned grapevine clonal-diversity studies, not methylation-associated spectra. The cross-eukaryote study of methylation-associated mutagenesis (PNAS 2026, [10.1073/pnas.2516368123](https://doi.org/10.1073/pnas.2516368123)) covers 108 species; its abstract does not name grapevine, and the full text on PubMed Central contains no mention of Vitis or grape. Wang 2026 (bioRxiv, [10.64898/2026.11.23.768609](https://doi.org/10.64898/2026.11.23.768609)) modelled trinucleotide composition from mutation spectra in 25 plants, without a grapevine-specific methylation test in the abstract. Details: [novelty audit](../examples/vitis/NOVELTY_AUDIT_31_38_20270102.md).
+**新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年以葡萄加突变谱、突变率、新生突变或诱变检索，得到的是葡萄无性系多样性研究，不是甲基化相关突变谱。跨真核生物的甲基化相关突变研究（PNAS 2026，[10.1073/pnas.2516368123](https://doi.org/10.1073/pnas.2516368123)）覆盖 108 个物种；摘要没有提到葡萄，PubMed Central 上的全文也没有出现 Vitis 或 grape。Wang 2026（bioRxiv，[10.64898/2026.11.23.768609](https://doi.org/10.64898/2026.11.23.768609)）用 25 种植物的突变谱建模三核苷酸组成，摘要中没有针对葡萄的甲基化检验。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Does local CG and CHG methylation measured by V. vinifera WGBS predict the within-genome mutation rate of each sequence context?

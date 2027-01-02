@@ -24,48 +24,50 @@
 
 群体分析使用三档面板：`panel_dedup_clone`、`panel_unrelated_2nd`（KING kinship < 0.0884）和 `panel_single_callset`。经过 MAF 过滤的 PRJEB123002 变异集不与重新 calling 的 WGS 合并。核验过的来源见 [SOURCES_CHECKED_20261228.tsv](../../docs/SOURCES_CHECKED_20261228.tsv)，关联仓库说明见 [CROSS_REPO_INTEGRATION.md](../../docs/CROSS_REPO_INTEGRATION.md)。
 
+**2027-01-02 状态。** 最后一列是当前状态。38 个课题中，开放 26 个，关闭 11 个，暂停 1 个。开放（26）：01、02、10 重新开放，因为 2026-12-28 的审查把它们归为 OPEN；31 开放但部分已被抢先；其余开放，其中归为 PARTIAL_OVERLAP_REFRAME 的课题继续按重新定位后的计划进行。关闭（11）：04、07、09、15、21、22 保持关闭，09 作为教学示例保留；06 因已被抢先而关闭；11、12、20、26 保持关闭，只有在重新定位之后才能重新启动。暂停（1）：18，因为 TRASH 未能安装。课题 31–38 的新颖性审查见 [examples/vitis/NOVELTY_AUDIT_31_38_20270102.md](NOVELTY_AUDIT_31_38_20270102.md)。下面较早的带日期说明作为记录保留。
+
 ### 项目目录
 
-| # | 项目 | 2026-12-28 分类 |
-|---|---|---|
-| 01 | [近完整葡萄单倍型的端粒与间质端粒重复](projects/01-telomere-and-interstitial-telomeric-repeats/README.md) | OPEN |
-| 02 | [近完整葡萄组装中的 45S/5S rDNA 阵列](projects/02-rdna-arrays/README.md) | OPEN |
-| 03 | [葡萄泛基因组中的内源 florendovirus](projects/03-endogenous-florendoviruses/README.md) | OPEN |
-| 04 | [在全部公开葡萄测序数据中找病毒](projects/04-virus-discovery-in-public-data/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 05 | [统一流程下的葡萄基因有/无：哪些是真的](projects/05-gene-pav-across-pangenomes/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 06 | [带塌缩核查和整合结构域的葡萄属泛 NLR 组](projects/06-vitis-pan-nlrome/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 07 | [芪合酶与香气基因家族（STS、TPS、CCD、LOX）的拷贝数与生灭](projects/07-metabolic-gene-families/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 08 | [公开重测序群体的统一样本身份表](projects/08-harmonised-sample-panel/README.md) | OPEN |
-| 09 | [果皮颜色位点的图基因组分型](projects/09-berry-colour-locus-graph/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 10 | [数百样本级祖先重组图（ARG）与驯化定年](projects/10-arg-domestication-timing/README.md) | OPEN |
-| 11 | [葡萄序列到表达模型与植物基础模型的跨物种迁移评估](projects/11-sequence-to-function-models/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 12 | [葡萄与其他作物统一流程的趋同驯化比较](projects/12-convergent-domestication-cross-crop/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 13 | [跨品种体细胞突变谱（有日期时估速率）](projects/13-somatic-mutation-spectra-across-cultivars/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 14 | [栽培葡萄的图泛基因组 TE 插入多态（含 solo-LTR）](projects/14-te-insertion-polymorphisms-cultivated/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 15 | [图泛基因组上的野生到栽培渗入与杂交品种单倍型着色](projects/15-graph-introgression/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 16 | [图上分型的结构变异：有性起源继承的与克隆期新增的半合子 SV 分布与负担](projects/16-graph-sv-load/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 17 | [大倒位：组装发现、群体分型与重组抑制](projects/17-large-inversions-in-populations/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 18 | [Vitis 与 Muscadinia 着丝粒比较及 chr7 融合点核查](projects/18-vitis-muscadinia-centromeres/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 19 | [跨物种等位特异表达与顺式/反式调控分化](projects/19-public-rnaseq-on-t2t/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 20 | [古葡萄种子：图参照比对与低覆盖填补](projects/20-ancient-seeds-on-graph/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 21 | [公开 GWAS 荟萃、跨祖先基因组预测与 SV 标记](projects/21-gwas-meta-and-cross-ancestry-prediction/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 22 | [性别决定区的群体层面演化（降级）](projects/22-sex-region-population-level/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） |
-| 23 | [公开葡萄记录上的亲子与亲缘关系质控](projects/23-family-parentage/README.md) | OPEN |
-| 24 | [葡萄的系谱与连锁不平衡重组图谱](projects/24-recombination-maps/README.md) | OPEN |
-| 25 | [转座子注释方法、文库整理与自动化](projects/25-te-annotation-methods/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 26 | [葡萄线粒体基因组、核内线粒体插入与异质](projects/26-mitochondrial-genomes/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 27 | [基于模型的葡萄科参考基因组转座元件与串联重复序列演化分析](projects/27-model-based-te-and-tandem-repeats/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 28 | [葡萄科公开高质量基因组的纳入标准与版本化面板](projects/28-hq-genome-inclusion-panels/README.md) | OPEN |
-| 29 | [同一葡萄基因型再发布组装的一致性与流程噪声](projects/29-assembly-republish-concordance/README.md) | OPEN |
-| 30 | [葡萄杂交砧木已知抗性位点的单倍型结构目录](projects/30-rootstock-resistance-haplotypes/README.md) | PARTIAL_OVERLAP_REFRAME |
-| 31 | [葡萄全基因组短串联重复变异：突变谱、群体结构与等位特异效应](projects/31-vitis-str-variation/README.md) | 新增 |
-| 32 | [葡萄属从头起源基因的产生与周转](projects/32-vitis-de-novo-genes/README.md) | 新增 |
-| 33 | [葡萄细胞类型分辨的演化约束](projects/33-vitis-celltype-constraint/README.md) | 新增 |
-| 34 | [葡萄重复基因的序列分辨拷贝数单倍型](projects/34-vitis-paralog-resolved-cnv/README.md) | 新增 |
-| 35 | [葡萄基因组中的等位与异位基因转换](projects/35-vitis-gene-conversion/README.md) | 新增 |
-| 36 | [葡萄序列背景依赖的突变谱与甲基化相关突变](projects/36-vitis-mutation-spectra/README.md) | 新增 |
-| 37 | [基于蛋白质结构的葡萄编码变异约束](projects/37-vitis-structural-constraint/README.md) | 新增 |
-| 38 | [葡萄科古三倍化来源基因的保留与驯化](projects/38-vitaceae-paleologs/README.md) | 新增 |
+| # | 项目 | 2026-12-28 分类 | 2027-01-02 状态 |
+|---|---|---|---|
+| 01 | [近完整葡萄单倍型的端粒与间质端粒重复](projects/01-telomere-and-interstitial-telomeric-repeats/README.md) | OPEN | 已重新开放 |
+| 02 | [近完整葡萄组装中的 45S/5S rDNA 阵列](projects/02-rdna-arrays/README.md) | OPEN | 已重新开放 |
+| 03 | [葡萄泛基因组中的内源 florendovirus](projects/03-endogenous-florendoviruses/README.md) | OPEN | 开放 |
+| 04 | [在全部公开葡萄测序数据中找病毒](projects/04-virus-discovery-in-public-data/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭 |
+| 05 | [统一流程下的葡萄基因有/无：哪些是真的](projects/05-gene-pav-across-pangenomes/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 06 | [带塌缩核查和整合结构域的葡萄属泛 NLR 组](projects/06-vitis-pan-nlrome/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭 / 已被抢先 |
+| 07 | [芪合酶与香气基因家族（STS、TPS、CCD、LOX）的拷贝数与生灭](projects/07-metabolic-gene-families/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭 |
+| 08 | [公开重测序群体的统一样本身份表](projects/08-harmonised-sample-panel/README.md) | OPEN | 开放 |
+| 09 | [果皮颜色位点的图基因组分型](projects/09-berry-colour-locus-graph/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭；教学示例 |
+| 10 | [数百样本级祖先重组图（ARG）与驯化定年](projects/10-arg-domestication-timing/README.md) | OPEN | 已重新开放 |
+| 11 | [葡萄序列到表达模型与植物基础模型的跨物种迁移评估](projects/11-sequence-to-function-models/README.md) | PARTIAL_OVERLAP_REFRAME | 已关闭；重新定位后才能重启 |
+| 12 | [葡萄与其他作物统一流程的趋同驯化比较](projects/12-convergent-domestication-cross-crop/README.md) | PARTIAL_OVERLAP_REFRAME | 已关闭；重新定位后才能重启 |
+| 13 | [跨品种体细胞突变谱（有日期时估速率）](projects/13-somatic-mutation-spectra-across-cultivars/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 14 | [栽培葡萄的图泛基因组 TE 插入多态（含 solo-LTR）](projects/14-te-insertion-polymorphisms-cultivated/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 15 | [图泛基因组上的野生到栽培渗入与杂交品种单倍型着色](projects/15-graph-introgression/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭 |
+| 16 | [图上分型的结构变异：有性起源继承的与克隆期新增的半合子 SV 分布与负担](projects/16-graph-sv-load/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 17 | [大倒位：组装发现、群体分型与重组抑制](projects/17-large-inversions-in-populations/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 18 | [Vitis 与 Muscadinia 着丝粒比较及 chr7 融合点核查](projects/18-vitis-muscadinia-centromeres/README.md) | PARTIAL_OVERLAP_REFRAME | 暂停 |
+| 19 | [跨物种等位特异表达与顺式/反式调控分化](projects/19-public-rnaseq-on-t2t/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 20 | [古葡萄种子：图参照比对与低覆盖填补](projects/20-ancient-seeds-on-graph/README.md) | PARTIAL_OVERLAP_REFRAME | 已关闭；重新定位后才能重启 |
+| 21 | [公开 GWAS 荟萃、跨祖先基因组预测与 SV 标记](projects/21-gwas-meta-and-cross-ancestry-prediction/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭 |
+| 22 | [性别决定区的群体层面演化（降级）](projects/22-sex-region-population-level/README.md) | SCOOPED_OR_CROWDED（拥挤，建议转向） | 已关闭 |
+| 23 | [公开葡萄记录上的亲子与亲缘关系质控](projects/23-family-parentage/README.md) | OPEN | 开放 |
+| 24 | [葡萄的系谱与连锁不平衡重组图谱](projects/24-recombination-maps/README.md) | OPEN | 开放 |
+| 25 | [转座子注释方法、文库整理与自动化](projects/25-te-annotation-methods/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 26 | [葡萄线粒体基因组、核内线粒体插入与异质](projects/26-mitochondrial-genomes/README.md) | PARTIAL_OVERLAP_REFRAME | 已关闭；重新定位后才能重启 |
+| 27 | [基于模型的葡萄科参考基因组转座元件与串联重复序列演化分析](projects/27-model-based-te-and-tandem-repeats/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 28 | [葡萄科公开高质量基因组的纳入标准与版本化面板](projects/28-hq-genome-inclusion-panels/README.md) | OPEN | 开放 |
+| 29 | [同一葡萄基因型再发布组装的一致性与流程噪声](projects/29-assembly-republish-concordance/README.md) | OPEN | 开放 |
+| 30 | [葡萄杂交砧木已知抗性位点的单倍型结构目录](projects/30-rootstock-resistance-haplotypes/README.md) | PARTIAL_OVERLAP_REFRAME | 开放；已重新定位 |
+| 31 | [葡萄全基因组短串联重复变异：突变谱、群体结构与等位特异效应](projects/31-vitis-str-variation/README.md) | 新增 | 开放；部分已被抢先 |
+| 32 | [葡萄属从头起源基因的产生与周转](projects/32-vitis-de-novo-genes/README.md) | 新增 | 开放 |
+| 33 | [葡萄细胞类型分辨的演化约束](projects/33-vitis-celltype-constraint/README.md) | 新增 | 开放 |
+| 34 | [葡萄重复基因的序列分辨拷贝数单倍型](projects/34-vitis-paralog-resolved-cnv/README.md) | 新增 | 开放 |
+| 35 | [葡萄基因组中的等位与异位基因转换](projects/35-vitis-gene-conversion/README.md) | 新增 | 开放 |
+| 36 | [葡萄序列背景依赖的突变谱与甲基化相关突变](projects/36-vitis-mutation-spectra/README.md) | 新增 | 开放 |
+| 37 | [基于蛋白质结构的葡萄编码变异约束](projects/37-vitis-structural-constraint/README.md) | 新增 | 开放 |
+| 38 | [葡萄科古三倍化来源基因的保留与驯化](projects/38-vitaceae-paleologs/README.md) | 新增 | 开放 |
 
 ## 这里有什么
 

@@ -1,5 +1,8 @@
 # Status: Centromeres of Vitis and Muscadinia, and a check of the chr7 fusion point
 
+> **Status decision (2027-01-02).** Paused. TRASH could not be installed, so the project stays paused.
+> **状态决定（2027-01-02）。** 暂停。TRASH 未能安装，因此本课题保持暂停。
+
 > **Scope update (2026-12-16).** Still paused. The gate is the N proportion in candidate centromere intervals of 13 muscadine T2 assemblies (12 in rule D, plus Noble) and two public Chardonnay CENH3 ChIP-seq runs. Until that gate passes, satellites stay candidates. Full rules: [README.md](README.md).
 
 **Status: Paused** (as of 2026-11-20, UTC+8). Plan: [README.md](README.md). Entry file: [START_HERE.md](../../../../START_HERE.md).

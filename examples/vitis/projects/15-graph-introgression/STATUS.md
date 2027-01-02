@@ -1,5 +1,8 @@
 # Status: Introgression on a graph pangenome: wild-to-cultivated and hybrid cultivars
 
+> **Status decision (2027-01-02).** Closed. The project stays closed.
+> **状态决定（2027-01-02）。** 已关闭。本课题保持关闭。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: The original plan, graph introgression from wild into cultivated grape and multi-species painting of hybrid cultivars, was not started and is closed. The donor panels that plan needed are not in this round.

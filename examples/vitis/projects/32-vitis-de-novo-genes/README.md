@@ -2,6 +2,9 @@
 
 中文：葡萄属从头起源基因的产生与周转
 
+> **Novelty audit (2027-01-02).** Open. Searches of grapevine with de novo gene, orphan gene and taxonomically restricted gene from 2023 to 2027 returned no grapevine de novo gene study. The closest plant studies are in Brassicaceae: Owoyemi 2026 (bioRxiv, [10.64898/2026.10.13.758884](https://doi.org/10.64898/2026.10.13.758884)) traced de novo genes across 21 Brassicaceae genomes, and Patiou 2025 (bioRxiv, [10.1101/2025.09.04.674254](https://doi.org/10.1101/2025.09.04.674254)) studied translation of intergenic ORFs and de novo gene emergence in Arabidopsis. These are method precedents, not grapevine results.
+> **新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年以葡萄加 de novo gene、orphan gene、taxonomically restricted gene 检索，没有找到葡萄从头起源基因研究。最接近的植物研究在十字花科：Owoyemi 2026（bioRxiv，[10.64898/2026.10.13.758884](https://doi.org/10.64898/2026.10.13.758884)）在 21 个十字花科基因组中追踪从头起源基因，Patiou 2025（bioRxiv，[10.1101/2025.09.04.674254](https://doi.org/10.1101/2025.09.04.674254)）研究拟南芥基因间 ORF 的翻译和从头起源基因的出现。这些是方法先例，不是葡萄的结果。
+
 在约 15 个有 RNA-seq 覆盖的葡萄属物种上，依托项目 05 的统一注释与组装错误掩膜识别从头起源的转录 ORF，用局部基因树过滤约 14% 的种间渗入，并以类别聚合的 ΣπN/ΣπS 检验其群体选择状态。
 
 Not scored · Layer: new Q1 direction (2026-12-28) · Origin: new · Status: plan, 2026-12-28 · Progress: [STATUS.md](STATUS.md)

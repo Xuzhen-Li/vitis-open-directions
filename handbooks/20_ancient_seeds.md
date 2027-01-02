@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/20-ancient-seed
 **Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. Noraz 2026 (49 ancient seeds from France) and Pérez-Jordà 2026 (28 seeds from Iberia and Sardinia) are published. If restarted, the updated plan genotypes complex loci in low-coverage ancient samples with COSIGT, estimates ancient–modern kinship with mixKIN, and evaluates by simulation. A stronger biological option is a time series of diversity and clonal accumulation across the combined ancient seed sets.
 课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。Noraz 2026（法国 49 粒古代种子）和 Pérez-Jordà 2026（伊比利亚和撒丁岛 28 粒种子）已经发表。如果重新启动，更新后的计划用 COSIGT 对低覆盖古代样本的复杂位点分型，用 mixKIN 估计古代与现代的亲缘关系，并用模拟评估。更强的生物学选项是在合并的古代种子集上做多样性和克隆积累的时间序列。
 
+**Status decision (2027-01-02).** Closed. The project stays closed and can restart only after it is reframed.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭，只有在重新定位之后才能重新启动。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** If this project is restarted, can complex loci be genotyped and ancient–modern kinship be estimated in low-coverage ancient grape seeds, and do the combined seed sets support a time series of diversity and clonal accumulation?

@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/12-convergent-d
 **Status / 状态.** Audit class on the project page: `PARTIAL_OVERLAP_REFRAME`. The updated plan says: leave archived. The paleopolyploid-gene part of the cross-crop comparison is taken up by project 38.
 课题页上的审查分类是 `PARTIAL_OVERLAP_REFRAME`。更新后的计划写明保持归档。跨作物比较中的古多倍化基因部分由课题 38 承接。
 
+**Status decision (2027-01-02).** Closed. The project stays closed and can restart only after it is reframed.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭，只有在重新定位之后才能重新启动。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Do grape and other crops share selected genes or pathways more often than expected under a matched null?

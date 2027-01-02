@@ -17,6 +17,30 @@ The repository holds **30 projects: 17 active/gated + 13 archived**. No old fold
 
 The bullets above are the layer membership. The tables restate each layer with the 2026-12-16 rule. Paths in the bullets and in the tables are the same folders.
 
+## Status decision (2027-01-02) · 状态决定（2027-01-02）
+
+Current status of the 38 projects: 26 open, 11 closed, 1 paused. The status of each project is the last column of the catalogue in [projects/README.md](projects/README.md).
+
+- Reopened: 01, 02 and 10. The 2026-12-28 audit classed them OPEN. Their 2026-12-16 closed markers are kept as records and no longer apply. For 01 the earlier confirmatory scan stays closed as a result, and for 10 direct dating stays closed; the reopened work follows the updated plans.
+- Closed, unchanged: 04, 07, 09, 15, 21 and 22. 09 is kept as a teaching example.
+- Closed / scooped: 06, the genus-wide NLR catalogue.
+- Closed, restart only after reframing: 11, 12, 20 and 26.
+- Paused: 18, because TRASH could not be installed.
+- 31 is open but partly scooped. Its short-read step compares HipSTR and ConSTRain. The novelty audit of 31–38 is in [NOVELTY_AUDIT_31_38_20270102.md](NOVELTY_AUDIT_31_38_20270102.md).
+
+The 2026-12-16 archived tables below are kept as records. Where they list 01, 02 or 10 as archived, the 2027-01-02 decision above applies.
+
+38 个课题的当前状态：开放 26 个，关闭 11 个，暂停 1 个。每个课题的状态见 [projects/README.md](projects/README.md) 目录的最后一列。
+
+- 重新开放：01、02、10。2026-12-28 的审查把它们归为 OPEN。它们 2026-12-16 的关闭标记作为记录保留，不再适用。01 此前的确认性扫描作为结果仍保持关闭，10 的直接定年仍保持关闭；重新开放的工作按更新后的计划进行。
+- 保持关闭：04、07、09、15、21、22。09 作为教学示例保留。
+- 已关闭 / 已被抢先：06，葡萄属范围的 NLR 目录。
+- 保持关闭，只有在重新定位之后才能重新启动：11、12、20、26。
+- 暂停：18，因为 TRASH 未能安装。
+- 31 开放但部分已被抢先，其短读长步骤比较 HipSTR 和 ConSTRain。31–38 的新颖性审查见 [NOVELTY_AUDIT_31_38_20270102.md](NOVELTY_AUDIT_31_38_20270102.md)。
+
+下面 2026-12-16 的归档表作为记录保留。其中把 01、02 或 10 列为归档的地方，以上面 2027-01-02 的决定为准。
+
 ## Tier 0. Data base
 
 | # | Project | 2026-12-16 role |

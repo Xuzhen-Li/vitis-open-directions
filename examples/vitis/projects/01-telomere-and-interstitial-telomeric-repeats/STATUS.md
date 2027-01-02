@@ -1,6 +1,8 @@
 # Status: Telomeres and interstitial telomeric repeats across near-complete grape haplotypes
 
-> **Archived / Closed (2026-12-16)**
+> **Reopened (2027-01-02).** The 2026-12-28 audit class is OPEN. The 2026-12-16 closed marker below is kept as a record and no longer applies. The earlier confirmatory scan stays closed as a result; the reopened work is the new preregistered pilot and the telomere and ITS plan.
+> **已重新开放（2027-01-02）。** 2026-12-28 审查分类为 OPEN。下面 2026-12-16 的关闭标记仅作为记录保留，不再适用。此前的确认性扫描作为结果仍保持关闭；重新开放的是新的预注册试点以及端粒和 ITS 计划。
+> Earlier marker, kept as a record / 早先的标记，作为记录保留: **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: The confirmatory telomere scan is closed. The earlier scan was already closed as descriptive: its decoy-motif negative control did not pass, and some thresholds were changed after results had been seen (see the STATUS page). The local directory `atlas_its` keeps that failed scan as a lesson and is not a public result.
 > Continued by: [Project 18](../18-vitis-muscadinia-centromeres/README.md), and only for an interstitial-telomere check after that project passes its gate. No other successor.

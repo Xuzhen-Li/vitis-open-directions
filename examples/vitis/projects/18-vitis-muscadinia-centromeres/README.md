@@ -2,6 +2,9 @@
 
 中文：Vitis 与 Muscadinia 着丝粒比较及 chr7 融合点核查
 
+> **Status decision (2027-01-02).** Paused. TRASH could not be installed, so the project stays paused.
+> **状态决定（2027-01-02）。** 暂停。TRASH 未能安装，因此本课题保持暂停。
+
 Rank 18 of 22 (score F 2 + N 2 + E 2 = 6; see docs/RANKING.md) · Tier: Medium (E = 2, effort range ending after 6 weeks and by 4 months) · Origin: continued: started earlier and restarted here from public data under a new preregistration · Status: draft v0.3.2, 2026-11-14
 
 ## 2026-12-28 Overhaul & Overlap Audit

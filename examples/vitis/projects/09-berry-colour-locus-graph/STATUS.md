@@ -1,5 +1,8 @@
 # Status: Graph genotyping of the berry colour locus
 
+> **Status decision (2027-01-02).** Closed. The project stays closed and is kept as a teaching example for graph genotyping.
+> **状态决定（2027-01-02）。** 已关闭。本课题保持关闭，作为图分型的教学示例保留。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Novelty was scored 1, and the colour locus is too well studied to carry a main-line paper. The folder is kept as a teaching and test example for graph genotyping.

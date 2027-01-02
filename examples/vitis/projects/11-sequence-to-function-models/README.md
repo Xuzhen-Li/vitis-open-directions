@@ -2,6 +2,9 @@
 
 中文：葡萄序列到表达模型与植物基础模型的跨物种迁移评估
 
+> **Status decision (2027-01-02).** Closed. The project can restart only after it is reframed.
+> **状态决定（2027-01-02）。** 已关闭。只有在重新定位之后，本课题才能重新启动。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Sequence-to-expression models have left the main line. The plan depended on project 19, and GPU access plus leakage control were the high-risk steps. No analysis was started.

@@ -2,7 +2,9 @@
 
 中文：数百样本级祖先重组图（ARG）与驯化定年
 
-> **Archived / Closed (2026-12-16)**
+> **Reopened (2027-01-02).** The 2026-12-28 audit class is OPEN. The 2026-12-16 closed marker below is kept as a record and no longer applies. Direct dating stays closed because its calibration failed; the reopened work asks about relative time and structure, as support for project 17.
+> **已重新开放（2027-01-02）。** 2026-12-28 审查分类为 OPEN。下面 2026-12-16 的关闭标记仅作为记录保留，不再适用。直接定年因校准失败仍保持关闭；重新开放的工作研究相对时间和结构，作为课题 17 的支持。
+> Earlier marker, kept as a record / 早先的标记，作为记录保留: **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Direct dating is closed. The simulation calibration did not pass, a later calibration rule was written after that result was seen, and real-data dates from that rule were not found (see the STATUS page). The failed-calibration record in the local directory `arg_dating` is not a public dating result.
 > Continued by: No successor project.

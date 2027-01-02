@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/21-gwas-meta-an
 **Status / 状态.** Audit class on the project page: `SCOOPED_OR_CROWDED` and says: leave archived; no new run is planned. Grapevine genomic prediction and GWAS are crowded, including VitisGP (1,197 cultivars, 26 phenotype tasks).
 课题页上的审查分类是 `SCOOPED_OR_CROWDED`，并写明：保持归档，不计划新的运行。葡萄基因组预测和 GWAS 已经很拥挤，其中包括 VitisGP（1,197 个品种，26 个表型任务）。
 
+**Status decision (2027-01-02).** Closed. The project stays closed. The steps below are kept as a record.
+**状态决定（2027-01-02）。** 已关闭。本课题保持关闭。下面的步骤作为记录保留。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Is there enough public phenotype and summary-statistic data for a grape GWAS meta-analysis and for cross-ancestry prediction?

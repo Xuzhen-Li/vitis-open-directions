@@ -2,6 +2,9 @@
 
 中文：葡萄基因组中的等位与异位基因转换
 
+> **Novelty audit (2027-01-02).** Open. A search of grapevine or Vitaceae with gene conversion from 2023 to 2027 returned no grapevine gene-conversion study, and an abstract search for gene conversion in grapevine returned none. Plant precedents are in other groups: Jiang 2026 (Nature Communications, [10.1038/s41467-026-75279-z](https://doi.org/10.1038/s41467-026-75279-z)) reported GC-biased gene conversion in rice, and a Planta 2026 survey of 495 angiosperm genomes ([10.1007/s00425-026-05005-y](https://doi.org/10.1007/s00425-026-05005-y)) linked GC content to GC-biased gene conversion across families.
+> **新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年以葡萄或葡萄科加基因转换检索，没有找到葡萄基因转换研究；在摘要中检索葡萄与基因转换也没有结果。植物先例在其他类群：Jiang 2026（Nature Communications，[10.1038/s41467-026-75279-z](https://doi.org/10.1038/s41467-026-75279-z)）报告了水稻中的 GC 偏好基因转换，Planta 2026 对 495 个被子植物基因组的调查（[10.1007/s00425-026-05005-y](https://doi.org/10.1007/s00425-026-05005-y)）在科一级把 GC 含量与 GC 偏好基因转换联系起来。
+
 在野生异交葡萄群体和葡萄属物种树上检验减数分裂 GC 偏向基因转换，用四类突变联合极大似然模型同时估计转换强度与祖先状态误判率，并在 T2T 单倍型上检测串联旁系基因间的异位转换。
 
 Not scored · Layer: new Q1 direction (2026-12-28) · Origin: new · Status: plan, 2026-12-28 · Progress: [STATUS.md](STATUS.md)

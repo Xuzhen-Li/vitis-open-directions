@@ -3,6 +3,9 @@
 
 Project page / 课题页: [README.md](../examples/vitis/projects/37-vitis-structural-constraint/README.md) · Depends on / 依赖: [handbook 08](08_harmonised_sample_panel.md), [handbook 28](28_hq_genome_inclusion_panels.md)
 
+**Novelty audit (2027-01-02).** Open. Grapevine load studies measure deleterious variants without protein structure. The Nature Communications 2025 study of reproductive systems ([10.1038/s41467-025-56817-7](https://doi.org/10.1038/s41467-025-56817-7)) compares deleterious and structural burdens among crossing, selfing and cloning, and the Vitis arizonica study (New Phytologist 2025, [10.1111/nph.70238](https://doi.org/10.1111/nph.70238)) estimates mutational load across a species range. Neither abstract uses predicted protein structures. A structure-aware study of natural variation exists in yeast and across eukaryotes (bioRxiv 2025, [10.64898/2025.12.19.695599](https://doi.org/10.64898/2025.12.19.695599)). No proteome-wide structural constraint analysis in grapevine was found. Details: [novelty audit](../examples/vitis/NOVELTY_AUDIT_31_38_20270102.md).
+**新颖性审查（2027-01-02）。** 开放。葡萄的负荷研究在不使用蛋白质结构的情况下衡量有害变异：Nature Communications 2025 关于繁殖方式的研究（[10.1038/s41467-025-56817-7](https://doi.org/10.1038/s41467-025-56817-7)）比较杂交、自交和无性繁殖下的有害负荷和结构变异负荷，Vitis arizonica 的研究（New Phytologist 2025，[10.1111/nph.70238](https://doi.org/10.1111/nph.70238)）估计物种分布范围内的突变负荷。两篇摘要都没有使用预测的蛋白质结构。基于结构的自然变异研究见于酵母和跨真核生物的比较（bioRxiv 2025，[10.64898/2025.12.19.695599](https://doi.org/10.64898/2025.12.19.695599)）。没有找到葡萄全蛋白质组的结构约束分析。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Does outgroup-polarised load at structurally constrained missense sites (R_X/Y) differ between wild and cultivated grape, and do clonal cultivars carry a larger masked (heterozygous) share of that load than realised (homozygous) load?

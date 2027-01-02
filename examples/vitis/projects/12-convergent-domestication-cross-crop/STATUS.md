@@ -1,5 +1,8 @@
 # Status: Convergent domestication: grape compared with other crops in one pipeline
 
+> **Status decision (2027-01-02).** Closed. The project can restart only after it is reframed.
+> **状态决定（2027-01-02）。** 已关闭。只有在重新定位之后，本课题才能重新启动。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Cross-crop convergent domestication has left the main line. The null model and the orthology were not in place, DS21 is not downloaded, and a domestication SNP study of grape is already published (Dong et al. 2023).

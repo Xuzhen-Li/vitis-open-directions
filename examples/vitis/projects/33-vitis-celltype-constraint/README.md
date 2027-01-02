@@ -2,6 +2,9 @@
 
 中文：葡萄细胞类型分辨的演化约束
 
+> **Novelty audit (2027-01-02).** Open. Grapevine single-cell and single-nucleus studies from 2023 to 2027 describe development and disease, including the multi-organ atlas of Bonarota 2026 (Plant Journal, [10.1111/tpj.71277](https://doi.org/10.1111/tpj.71277)), whose abstract covers cell identity across organs and does not report evolutionary constraint. A search combining grapevine, cell type and evolution, selection or constraint returned no grapevine cell-type constraint study.
+> **新颖性审查（2027-01-02）。** 开放。2023 年至 2027 年的葡萄单细胞和单核研究描述发育和病害，包括 Bonarota 2026（Plant Journal，[10.1111/tpj.71277](https://doi.org/10.1111/tpj.71277)）的多器官图谱；其摘要讨论跨器官的细胞身份，没有报告演化约束。把葡萄、细胞类型与进化、选择或约束组合检索，没有找到葡萄细胞类型层面的约束研究。
+
 把 Pixie 多器官单核图谱与群体和比较基因组结合，检验细胞类型特异基因集的演化约束和驯化选择富集。分析以器官×样本伪批量为单位，剔除赤霉素/DELLA 靶基因做敏感性检验，并只用未接种对照叶片复现。
 
 Not scored · Layer: new Q1 direction (2026-12-28) · Origin: new · Status: plan, 2026-12-28 · Progress: [STATUS.md](STATUS.md)

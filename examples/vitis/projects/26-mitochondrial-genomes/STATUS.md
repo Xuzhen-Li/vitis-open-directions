@@ -1,5 +1,8 @@
 # Status: Grapevine mitochondrial genomes, nuclear mitochondrial insertions and heteroplasmy
 
+> **Status decision (2027-01-02).** Closed. The project can restart only after it is reframed.
+> **状态决定（2027-01-02）。** 已关闭。只有在重新定位之后，本课题才能重新启动。
+
 > **Archived / Closed (2026-12-16)**
 > This folder has left the main recommended list. The folder, the preregistration and the failure record stay here for audit.
 > Closed because: Kept downgraded and closed. The defining question was never chosen among options (a), (b) and (d) on the STATUS page, and maternal phylogeny is already out of scope. Chloroplast work stays in the separate [grapevine-plastid](https://github.com/Xuzhen-Li/grapevine-plastid) repository.

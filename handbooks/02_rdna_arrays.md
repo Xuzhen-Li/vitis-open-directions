@@ -6,6 +6,9 @@ Project page / 课题页: [README.md](../examples/vitis/projects/02-rdna-arrays/
 **Status / 状态.** The project page carries an **Archived / Closed (2026-12-16)** banner: the standalone rDNA paper is paused and closed, and the page names no successor. The later audit on the same page is `OPEN` and says paired long reads now cover the earlier gap. This handbook gives the week-1 steps for that later plan. It does not treat the closed banner as lifted.
 课题页顶部有 **Archived / Closed (2026-12-16)** 标记：独立的 rDNA 论文已暂停并关闭，该页没有写后续课题。同一页后面的审查标为 `OPEN`，并说配对长读长补上了之前的缺口。本手册给出这一后续计划的第一周步骤，不把关闭标记当作已经解除。
 
+**Status decision (2027-01-02).** Reopened. The 2026-12-28 audit class is OPEN, and paired long reads now cover the earlier gap. The 2026-12-16 closed marker on the project page is kept as a record and no longer applies.
+**状态决定（2027-01-02）。** 已重新开放。2026-12-28 审查分类为 OPEN，配对长读长已补上之前的缺口。课题页上 2026-12-16 的关闭标记作为记录保留，不再适用。
+
 ## 1. Question in one sentence / 一句话科学问题
 
 **EN.** Where are the 45S and 5S rDNA arrays in grape haplotypes, how often are they fully assembled, and are their positions conserved across Vitaceae?
